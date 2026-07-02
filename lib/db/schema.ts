@@ -23,6 +23,7 @@ import {
   serial,
   text,
   timestamp,
+  unique,
   varchar,
 } from "drizzle-orm/pg-core";
 
@@ -82,15 +83,25 @@ export const questions = pgTable("questions", {
 // Cascades on question delete so orphan options are never left behind.
 // ---------------------------------------------------------------------------
 /** QuestionOption: one answer choice for a MCQ question; isCorrect marks the key. */
-export const questionOptions = pgTable("question_options", {
-  id: serial("id").primaryKey(),
-  questionId: integer("question_id")
-    .notNull()
-    .references(() => questions.id, { onDelete: "cascade" }),
-  letter: varchar("letter", { length: 1 }).notNull(),
-  text: text("text").notNull(),
-  isCorrect: boolean("is_correct").notNull().default(false),
-});
+export const questionOptions = pgTable(
+  "question_options",
+  {
+    id: serial("id").primaryKey(),
+    questionId: integer("question_id")
+      .notNull()
+      .references(() => questions.id, { onDelete: "cascade" }),
+    letter: varchar("letter", { length: 1 }).notNull(),
+    text: text("text").notNull(),
+    isCorrect: boolean("is_correct").notNull().default(false),
+  },
+  (t) => [
+    // Stable upsert key: one option per letter per question (D-02).
+    unique("question_options_question_id_letter_unique").on(
+      t.questionId,
+      t.letter,
+    ),
+  ],
+);
 
 // ---------------------------------------------------------------------------
 // examAttempts

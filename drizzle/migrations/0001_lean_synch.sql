@@ -1,0 +1,1 @@
+ALTER TABLE "question_options" ADD CONSTRAINT "question_options_question_id_letter_unique" UNIQUE("question_id","letter");

@@ -33,9 +33,21 @@
       "stem": "When driving behind a bus, you should",
       "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q01.jpg",
       "options": [
-        { "letter": "A", "text": "Keep a longer following distance.", "isCorrect": true },
-        { "letter": "B", "text": "Keep the normal following distance.", "isCorrect": false },
-        { "letter": "C", "text": "Keep more to the right to have a better view.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Keep a longer following distance.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Keep the normal following distance.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Keep more to the right to have a better view.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -44,9 +56,21 @@
       "stem": "When you are driving along a main road, you should",
       "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q02.jpg",
       "options": [
-        { "letter": "A", "text": "Stop at every road junction before proceeding.", "isCorrect": false },
-        { "letter": "B", "text": "Accelerate through each junction.", "isCorrect": false },
-        { "letter": "C", "text": "Check every side road before you drive past them.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Stop at every road junction before proceeding.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Accelerate through each junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Check every side road before you drive past them.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -55,9 +79,21 @@
       "stem": "You notice a vehicle trying to pull out between a row of stationary vehicles. You should",
       "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q03.jpg",
       "options": [
-        { "letter": "A", "text": "Drive on regardless of danger ahead.", "isCorrect": false },
-        { "letter": "B", "text": "Sound the horn and maintain your speed.", "isCorrect": false },
-        { "letter": "C", "text": "Slow down and be prepared to stop.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Drive on regardless of danger ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Sound the horn and maintain your speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and be prepared to stop.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -88,9 +124,21 @@
       "stem": "Some of the common vehicle defects that can cause accidents are",
       "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q06.jpg",
       "options": [
-        { "letter": "A", "text": "Faulty seat belts, seats, child restraint and alarm system.", "isCorrect": false },
-        { "letter": "B", "text": "Faulty tyres, brakes, shock absorbers and windscreen wipers.", "isCorrect": true },
-        { "letter": "C", "text": "Dull paint, dented bumpers and old seats.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Faulty seat belts, seats, child restraint and alarm system.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Faulty tyres, brakes, shock absorbers and windscreen wipers.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Dull paint, dented bumpers and old seats.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -99,9 +147,21 @@
       "stem": "The handbrake of a car acts",
       "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q07.jpg",
       "options": [
-        { "letter": "A", "text": "Only on the rear wheels.", "isCorrect": true },
-        { "letter": "B", "text": "Only on the front wheels.", "isCorrect": false },
-        { "letter": "C", "text": "On both the front and rear wheels.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Only on the rear wheels.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Only on the front wheels.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "On both the front and rear wheels.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -110,9 +170,21 @@
       "stem": "When passing the stationary bus at the bus-stop, you should",
       "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q08.jpg",
       "options": [
-        { "letter": "A", "text": "Sound the horn to warn the bus driver of your presence.", "isCorrect": false },
-        { "letter": "B", "text": "Speed up to overtake the bus before it moves off.", "isCorrect": false },
-        { "letter": "C", "text": "Slow down and be ready to stop for pedestrian who may cross the road in front of the bus.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Sound the horn to warn the bus driver of your presence.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Speed up to overtake the bus before it moves off.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and be ready to stop for pedestrian who may cross the road in front of the bus.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -121,9 +193,21 @@
       "stem": "Both the van and the car are entering a car park, the car should not overtake the van",
       "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q09.jpg",
       "options": [
-        { "letter": "A", "text": "Because of the centre white line.", "isCorrect": false },
-        { "letter": "B", "text": "Because of the double yellow line.", "isCorrect": false },
-        { "letter": "C", "text": "Because it is not safe to do so.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Because of the centre white line.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Because of the double yellow line.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Because it is not safe to do so.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -132,9 +216,21 @@
       "stem": "How does alcohol affect you?",
       "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q10.jpg",
       "options": [
-        { "letter": "A", "text": "It reduces your concentration.", "isCorrect": true },
-        { "letter": "B", "text": "It increases your awareness.", "isCorrect": false },
-        { "letter": "C", "text": "It improves your co-ordination.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "It reduces your concentration.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "It increases your awareness.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "It improves your co-ordination.",
+          "isCorrect": false
+        }
       ]
     }
   ]
