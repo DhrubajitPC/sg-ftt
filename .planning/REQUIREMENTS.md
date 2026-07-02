@@ -9,9 +9,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Data & Content
 
-- [ ] **DATA-01**: Persistence layer (Postgres + ORM) is configured with a schema covering Topic, Flashcard, Question, ExamAttempt, ExamAttemptAnswer, and FlashcardReview
+- [x] **DATA-01**: Persistence layer (Postgres + ORM) is configured with a schema covering Topic, Flashcard, Question, ExamAttempt, ExamAttemptAnswer, and FlashcardReview
 - [ ] **DATA-02**: FTT content is authored from the source PDF and ~200 past-question images into a structured seed dataset (topics, flashcards, multiple-choice questions)
-- [ ] **DATA-03**: The seed dataset loads into the database via a single repeatable command
+- [x] **DATA-03**: The seed dataset loads into the database via a single repeatable command
 - [ ] **DATA-04**: Content is organized by topic so every flashcard and question belongs to a topic in the FTT syllabus
 
 ### Topic Browsing
@@ -80,9 +80,9 @@ Which phases cover which requirements. Populated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| DATA-01 | Phase 1 | Pending |
+| DATA-01 | Phase 1 | Complete |
 | DATA-02 | Phase 2 | Pending |
-| DATA-03 | Phase 1 | Pending |
+| DATA-03 | Phase 1 | Complete |
 | DATA-04 | Phase 2 | Pending |
 | TOPIC-01 | Phase 3 | Pending |
 | TOPIC-02 | Phase 3 | Pending |
@@ -102,6 +102,7 @@ Which phases cover which requirements. Populated during roadmap creation.
 | PROG-02 | Phase 9 | Pending |
 
 **Coverage:**
+
 - v1 requirements: 20 total
 - Mapped to phases: 20
 - Unmapped: 0 ✓

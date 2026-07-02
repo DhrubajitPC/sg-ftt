@@ -3,17 +3,17 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 current_phase: 1
-current_phase_name: Persistence Foundation
+current_phase_name: persistence-foundation
 status: executing
-stopped_at: Phase 1 context gathered
-last_updated: "2026-07-02T04:19:02.789Z"
+stopped_at: "Completed 01-01: Wave 0 test infrastructure and tooling wiring"
+last_updated: "2026-07-02T06:09:51.873Z"
 last_activity: 2026-07-02
-last_activity_desc: Roadmap created (9 phases, 20/20 requirements mapped)
+last_activity_desc: Phase 1 execution started
 progress:
   total_phases: 9
   completed_phases: 0
-  total_plans: 0
-  completed_plans: 0
+  total_plans: 4
+  completed_plans: 1
   percent: 0
 ---
 
@@ -24,14 +24,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-07-02)
 
 **Core value:** Topic-wise learning and quizzes — pick a topic, study its flashcards, and immediately test yourself, quickly seeing what you know and where you're weak.
-**Current focus:** Phase 1 — Persistence Foundation
+**Current focus:** Phase 1 — persistence-foundation
 
 ## Current Position
 
-Phase: 1 of 9 (Persistence Foundation)
-Plan: 0 of TBD in current phase
+Phase: 1 (persistence-foundation) — EXECUTING
+Plan: 2 of 4
 Status: Ready to execute
-Last activity: 2026-07-02 — Roadmap created (9 phases, 20/20 requirements mapped)
+Last activity: 2026-07-02 — Phase 1 execution started
 
 Progress: [░░░░░░░░░░] 0%
 
@@ -55,6 +55,7 @@ Progress: [░░░░░░░░░░] 0%
 - Trend: -
 
 *Updated after each plan completion*
+| Phase 01-persistence-foundation P01 | 6 | 2 tasks | 13 files |
 
 ## Accumulated Context
 
@@ -67,6 +68,9 @@ Recent decisions affecting current work:
 - Author the question bank offline from the FTT PDF + ~200 past-question images (no runtime AI generation); source assets live in `content/raw/`.
 - Persistence = Postgres via Prisma or Drizzle (ORM choice open, to be made in Phase 1); single source of truth.
 - No auth in V1 — single shared access.
+- [Phase 01-persistence-foundation]: Schema test guarded by DATABASE_URL in Wave 0 because lib/db/schema does not exist until Wave 1 — prevents vitest collection failures — Without this guard vitest exits non-zero even with --passWithNoTests when a file-level import fails at collection time
+- [Phase 01-persistence-foundation]: biome.json uses !drizzle not !drizzle/** per Biome 2.2.0 semantics — Biome 2.2.0 lint rule useBiomeIgnoreFolder flags the /** suffix as deprecated
+- [Phase 01-persistence-foundation]: tsconfig.json @/* alias corrected to ./* (repo root) so Vitest alias and test imports are consistent — Original src/ directory was removed; alias pointed at deleted location
 
 ### Pending Todos
 
@@ -88,6 +92,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-07-02T03:50:28.461Z
-Stopped at: Phase 1 context gathered
-Resume file: .planning/phases/01-persistence-foundation/01-CONTEXT.md
+Last session: 2026-07-02T06:09:51.860Z
+Stopped at: Completed 01-01: Wave 0 test infrastructure and tooling wiring
+Resume file: None
