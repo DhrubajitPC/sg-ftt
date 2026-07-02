@@ -1,0 +1,51 @@
+{
+  "topics": [
+    {
+      "slug": "vehicle-controls",
+      "name": "Operation of Vehicle Controls",
+      "description": "Names, functions and proper use of vehicle controls including the steering wheel, gear lever, pedals, handbrake, switches, meters and warning indicators, seat and seat belts, and mirrors."
+    },
+    {
+      "slug": "basic-driving-techniques",
+      "name": "Basic Driving Techniques",
+      "description": "Fundamental driving skills including before-driving checks, moving off and stopping, changing gears, negotiating bends, changing lanes, driving through junctions and roundabouts, overtaking, reversing, parking procedures, emergency stops, and narrow courses."
+    },
+    {
+      "slug": "driving-in-traffic",
+      "name": "Driving in Traffic",
+      "description": "Safe defensive driving techniques for real road conditions including driving on slopes, interacting with other road users such as pedestrians, cyclists, motorcyclists, emergency vehicles and large vehicles, expressway driving, handling vehicle emergencies, and accident procedures."
+    },
+    {
+      "slug": "the-driving-test",
+      "name": "The Driving Test",
+      "description": "Information about booking the practical driving test, required documents, and the test format including the circuit skills assessment and on-road driving assessment with the demerit points system."
+    },
+    {
+      "slug": "learner-driver-restrictions",
+      "name": "Restrictions on Learner Drivers",
+      "description": "Prohibited areas and time restrictions for learner drivers in Singapore, including restricted park and recreation areas, the restricted central area, and restricted driving hours on weekdays and Saturdays."
+    },
+    {
+      "slug": "vehicle-maintenance",
+      "name": "Vehicle Maintenance",
+      "description": "Essential vehicle checks including daily inspections of lights, tyres and registration plates, weekly checks of fluid levels and tyre pressure, and periodic professional servicing of engine oil, filters, brakes and suspension."
+    },
+    {
+      "slug": "light-goods-vehicles",
+      "name": "Light Goods Vehicles",
+      "description": "Safety considerations for operating pick-ups and panel-vans including causes of accidents such as excessive speed and unsafe passenger carriage, and required safety devices like speed warning devices and railings."
+    },
+    {
+      "slug": "traffic-enforcement-cameras",
+      "name": "Traffic Light Surveillance Camera",
+      "description": "Enforcement cameras used by the Traffic Police including red light cameras at junctions, fixed speed cameras, mobile speed cameras, and the associated demerit points and fines for traffic violations."
+    },
+    {
+      "slug": "courteous-driving",
+      "name": "Courteous Driving",
+      "description": "Considerate driving practices covering appropriate speed, signalling, horn use, lane discipline, behaviour at junctions and in traffic queues, overtaking etiquette, following distance, and proper stopping and parking."
+    }
+  ],
+  "flashcards": [],
+  "questions": []
+}
