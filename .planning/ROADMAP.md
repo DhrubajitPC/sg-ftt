@@ -65,12 +65,14 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Running the Phase 1 seed command loads the full authored content bank into the database.
   4. Each MCQ records its correct answer and answer options so it can be scored and reviewed later.
 
-**Plans**: 15 plans
+**Plans**: 1/15 plans executed
 **Wave 1** *(independent — infrastructure + taxonomy)*
-- [ ] 02-01-PLAN.md — Seed pipeline glob/transaction/RETURNING + compose.yml + Wave 0 test files
+
+- [x] 02-01-PLAN.md — Seed pipeline glob/transaction/RETURNING + compose.yml + Wave 0 test files
 - [ ] 02-02-PLAN.md — Topic taxonomy from handbook PDF (content/seed/topics.json)
 
 **Wave 2** *(depends on Wave 1 — content authoring, all parallel)*
+
 - [ ] 02-03-PLAN.md — Questions Test 1 (re-homes 10 existing + 40 new)
 - [ ] 02-04-PLAN.md — Questions Test 2
 - [ ] 02-05-PLAN.md — Questions Test 3
@@ -85,6 +87,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [ ] 02-14-PLAN.md — Flashcards Part 2 (second-half topics)
 
 **Wave 3** *(depends on all Wave 1-2 plans)*
+
 - [ ] 02-15-PLAN.md — Aggregate QA + make seed + full test suite + spot-check + make verify
 
 ### Phase 3: Topic Browsing
@@ -204,7 +207,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Persistence Foundation | 4/4 | Complete    | 2026-07-02 |
-| 2. Content Bank Authoring | 0/15 | Not started | - |
+| 2. Content Bank Authoring | 1/15 | In Progress|  |
 | 3. Topic Browsing | 0/TBD | Not started | - |
 | 4. Flashcard Learning | 0/TBD | Not started | - |
 | 5. Topic Quiz | 0/TBD | Not started | - |
