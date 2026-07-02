@@ -1,0 +1,141 @@
+{
+  "topics": [
+    {
+      "slug": "safe-driving",
+      "name": "Safe Driving Practices",
+      "description": "Principles of safe and responsible driving behaviour on Singapore roads, including following distance, hazard awareness, vehicle maintenance, and the effects of alcohol."
+    }
+  ],
+  "flashcards": [
+    {
+      "slug": "safe-driving-following-distance",
+      "topicSlug": "safe-driving",
+      "front": "Why should you keep a longer following distance when driving behind a bus?",
+      "back": "Buses are larger and block your view of the road ahead. A longer following distance gives you more time to react to sudden stops or hazards."
+    },
+    {
+      "slug": "safe-driving-handbrake-function",
+      "topicSlug": "safe-driving",
+      "front": "On which wheels does the handbrake of a car act?",
+      "back": "The handbrake acts only on the rear wheels. It is a parking/emergency brake and should not be used as the primary braking system while driving."
+    },
+    {
+      "slug": "safe-driving-alcohol-effects",
+      "topicSlug": "safe-driving",
+      "front": "How does alcohol affect a driver?",
+      "back": "Alcohol reduces concentration and impairs judgement, coordination, and reaction time, significantly increasing the risk of accidents."
+    }
+  ],
+  "questions": [
+    {
+      "slug": "ftt_p1_q01",
+      "topicSlug": "safe-driving",
+      "stem": "When driving behind a bus, you should",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q01.jpg",
+      "options": [
+        { "letter": "A", "text": "Keep a longer following distance.", "isCorrect": true },
+        { "letter": "B", "text": "Keep the normal following distance.", "isCorrect": false },
+        { "letter": "C", "text": "Keep more to the right to have a better view.", "isCorrect": false }
+      ]
+    },
+    {
+      "slug": "ftt_p1_q02",
+      "topicSlug": "safe-driving",
+      "stem": "When you are driving along a main road, you should",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q02.jpg",
+      "options": [
+        { "letter": "A", "text": "Stop at every road junction before proceeding.", "isCorrect": false },
+        { "letter": "B", "text": "Accelerate through each junction.", "isCorrect": false },
+        { "letter": "C", "text": "Check every side road before you drive past them.", "isCorrect": true }
+      ]
+    },
+    {
+      "slug": "ftt_p1_q03",
+      "topicSlug": "safe-driving",
+      "stem": "You notice a vehicle trying to pull out between a row of stationary vehicles. You should",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q03.jpg",
+      "options": [
+        { "letter": "A", "text": "Drive on regardless of danger ahead.", "isCorrect": false },
+        { "letter": "B", "text": "Sound the horn and maintain your speed.", "isCorrect": false },
+        { "letter": "C", "text": "Slow down and be prepared to stop.", "isCorrect": true }
+      ]
+    },
+    {
+      "slug": "ftt_p1_q04",
+      "topicSlug": "safe-driving",
+      "stem": "As vehicle speed increases, your field of vision would be",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q04.jpg",
+      "options": [
+        { "letter": "A", "text": "Reduced.", "isCorrect": true },
+        { "letter": "B", "text": "Remained the same.", "isCorrect": false },
+        { "letter": "C", "text": "Increased.", "isCorrect": false }
+      ]
+    },
+    {
+      "slug": "ftt_p1_q05",
+      "topicSlug": "safe-driving",
+      "stem": "When driving, your arms should be",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q05.jpg",
+      "options": [
+        { "letter": "A", "text": "Straighten.", "isCorrect": false },
+        { "letter": "B", "text": "Slightly bent.", "isCorrect": true },
+        { "letter": "C", "text": "Bent at 90 degree.", "isCorrect": false }
+      ]
+    },
+    {
+      "slug": "ftt_p1_q06",
+      "topicSlug": "safe-driving",
+      "stem": "Some of the common vehicle defects that can cause accidents are",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q06.jpg",
+      "options": [
+        { "letter": "A", "text": "Faulty seat belts, seats, child restraint and alarm system.", "isCorrect": false },
+        { "letter": "B", "text": "Faulty tyres, brakes, shock absorbers and windscreen wipers.", "isCorrect": true },
+        { "letter": "C", "text": "Dull paint, dented bumpers and old seats.", "isCorrect": false }
+      ]
+    },
+    {
+      "slug": "ftt_p1_q07",
+      "topicSlug": "safe-driving",
+      "stem": "The handbrake of a car acts",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q07.jpg",
+      "options": [
+        { "letter": "A", "text": "Only on the rear wheels.", "isCorrect": true },
+        { "letter": "B", "text": "Only on the front wheels.", "isCorrect": false },
+        { "letter": "C", "text": "On both the front and rear wheels.", "isCorrect": false }
+      ]
+    },
+    {
+      "slug": "ftt_p1_q08",
+      "topicSlug": "safe-driving",
+      "stem": "When passing the stationary bus at the bus-stop, you should",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q08.jpg",
+      "options": [
+        { "letter": "A", "text": "Sound the horn to warn the bus driver of your presence.", "isCorrect": false },
+        { "letter": "B", "text": "Speed up to overtake the bus before it moves off.", "isCorrect": false },
+        { "letter": "C", "text": "Slow down and be ready to stop for pedestrian who may cross the road in front of the bus.", "isCorrect": true }
+      ]
+    },
+    {
+      "slug": "ftt_p1_q09",
+      "topicSlug": "safe-driving",
+      "stem": "Both the van and the car are entering a car park, the car should not overtake the van",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q09.jpg",
+      "options": [
+        { "letter": "A", "text": "Because of the centre white line.", "isCorrect": false },
+        { "letter": "B", "text": "Because of the double yellow line.", "isCorrect": false },
+        { "letter": "C", "text": "Because it is not safe to do so.", "isCorrect": true }
+      ]
+    },
+    {
+      "slug": "ftt_p1_q10",
+      "topicSlug": "safe-driving",
+      "stem": "How does alcohol affect you?",
+      "imageRef": "FTT/FTT Test 1/FTT_E_P1_Q10.jpg",
+      "options": [
+        { "letter": "A", "text": "It reduces your concentration.", "isCorrect": true },
+        { "letter": "B", "text": "It increases your awareness.", "isCorrect": false },
+        { "letter": "C", "text": "It improves your co-ordination.", "isCorrect": false }
+      ]
+    }
+  ]
+}
