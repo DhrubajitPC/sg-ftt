@@ -19,13 +19,13 @@ Topic-wise learning and quizzes: a learner can pick a topic, study its flashcard
 - ✓ Tailwind CSS 4 styling pipeline — existing
 - ✓ Biome formatting/linting configured — existing
 - ✓ Deterministic verification entrypoint (`make verify` → lint + build) — existing
+- ✓ Persistence layer: Postgres + Drizzle ORM, 7-table learning schema (Topic, Flashcard, Question, QuestionOption, ExamAttempt, ExamAttemptAnswer, FlashcardReview), migrations, and a single idempotent `make seed` command — Phase 1 (DATA-01, DATA-03)
 
 ### Active
 
 <!-- V1 scope. Hypotheses until shipped and validated. -->
 
-- [ ] Content bank authored from the FTT PDF + ~200 past-question images (topics, flashcards, questions) as a structured seed dataset
-- [ ] Persistence layer (Postgres + ORM) with the core content/learning schema
+- [ ] Content bank authored from the FTT PDF + past-question images (topics, flashcards, questions) as a structured seed dataset
 - [ ] Topic browsing — browse the theory syllabus by topic
 - [ ] Flashcard learning — study flashcards in a topic; mark known / not known
 - [ ] Topic quiz — short quiz for a single topic with review of incorrect answers
@@ -49,8 +49,8 @@ Topic-wise learning and quizzes: a learner can pick a topic, study its flashcard
 ## Context
 
 - **Product docs** already exist and drive scope: `docs/product.md`, `docs/architecture.md`, `docs/testing.md`.
-- **Codebase map** at `.planning/codebase/` — the repo is currently a near-fresh scaffold; learning flows, `lib/`, `components/`, DB, and tests are not yet built.
-- **Content sources**: the learner will drop the official FTT PDF and ~200 past-question images (4 sets of 50) into `content/raw/`. Claude authors the structured question/flashcard bank from these at build time.
+- **Codebase map** at `.planning/codebase/` — Phase 1 added the persistence layer (`lib/db/`, Drizzle schema + migrations, `scripts/seed.ts`, Vitest test infra, `compose.yml`); learning-flow UI, `components/`, and routes are not yet built.
+- **Content sources**: the FTT PDF and **500 past-question images (10 sets of 50)** live in `content/raw/`; the images include marked correct answers. Claude authors the structured question/flashcard bank from these at build time (a 10-question starter slice from "FTT Test 1" is seeded as of Phase 1; bulk authoring is Phase 2).
 - **Target user**: a learner preparing for the Singapore FTT who wants faster theory study, question practice, and quick identification of weak areas.
 - ⚠ **Framework knowledge risk**: `AGENTS.md` warns this Next.js version (16.2.10) has breaking changes vs. common knowledge; authoritative docs live in `node_modules/next/dist/docs/` and must be read before writing framework code.
 
@@ -91,4 +91,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-07-02 after initialization*
+*Last updated: 2026-07-02 after Phase 1 (Persistence Foundation) completion*
