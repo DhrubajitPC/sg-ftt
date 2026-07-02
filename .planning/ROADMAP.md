@@ -73,7 +73,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 **Wave 2** *(depends on Wave 1 — content authoring, all parallel)*
 
-- [ ] 02-03-PLAN.md — Questions Test 1 (re-homes 10 existing + 40 new)
+- [x] 02-03-PLAN.md — Questions Test 1 (re-homes 10 existing + 40 new)
 - [ ] 02-04-PLAN.md — Questions Test 2
 - [ ] 02-05-PLAN.md — Questions Test 3
 - [ ] 02-06-PLAN.md — Questions Test 4

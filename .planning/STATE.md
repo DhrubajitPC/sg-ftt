@@ -5,16 +5,16 @@ milestone_name: milestone
 current_phase: 2
 current_phase_name: content-bank-authoring
 status: executing
-stopped_at: Phase 2 context gathered
-last_updated: "2026-07-02T13:00:38.044Z"
+stopped_at: Completed 02-03 question extraction
+last_updated: "2026-07-02T21:07:00.000Z"
 last_activity: 2026-07-02
-last_activity_desc: Phase 2 execution started
+last_activity_desc: Completed 02-03 FTT Test 1 question extraction
 progress:
   total_phases: 9
   completed_phases: 1
   total_plans: 19
-  completed_plans: 6
-  percent: 32
+  completed_plans: 7
+  percent: 11
 ---
 
 # Project State
@@ -29,7 +29,7 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 ## Current Position
 
 Phase: 2 (content-bank-authoring) — EXECUTING
-Plan: 3 of 15
+Plan: 4 of 15
 Status: Ready to execute
 Last activity: 2026-07-02 — Phase 2 execution started
 
@@ -39,19 +39,20 @@ Progress: [███░░░░░░░] 32%
 
 **Velocity:**
 
-- Total plans completed: 4
-- Average duration: - min
-- Total execution time: 0 hours
+- Total plans completed: 7
+- Average duration: 8m
+- Total execution time: 8 minutes
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1 | 4 | - | - |
+| 2 | 3 | 8m | 8m |
 
 **Recent Trend:**
 
-- Last 5 plans: -
+- Last 5 plans: 8m, 5m, 5m, ~2h, -
 - Trend: -
 
 *Updated after each plan completion*
@@ -62,6 +63,7 @@ Progress: [███░░░░░░░] 32%
 | Phase 2 P1 | 5m | - tasks | - files |
 | Phase 2 P1 | 5m | 2 tasks | 5 files |
 | Phase 2 P2 | ~2h | 3 tasks | 1 file |
+| Phase 2 P3 | 8m | 1 task | 2 files |
 
 ## Accumulated Context
 
@@ -85,6 +87,8 @@ Recent decisions affecting current work:
 - [Phase ?]: Required for onConflictDoUpdate target; generated migration 0001_lean_synch.sql
 - [Phase ?]: Real FTT Test 1 images use 3-option format; authored from actual content per D-03
 - [Phase 02-02]: FTT topic taxonomy extracted from handbook PDF — 9 topics in TOC order; no standalone "safe-driving" topic (handbook has no such chapter); Phase 1 questions using that slug need remapping in a future plan
+- [Phase 02-03]: 50 FTT Test 1 questions extracted via OCR into questions-test1.json; Phase 1 questions re-homed from safe-driving to real topicSlugs; Phase 1 flashcards also re-homed to driving-in-traffic/vehicle-controls
+- [Phase 02-03]: Used tesseract OCR for image transcription (Read tool could not render JPGs); minor digit artifacts corrected manually
 
 ### Pending Todos
 
@@ -106,6 +110,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-07-02T13:00:38.032Z
-Stopped at: Phase 2 context gathered
-Resume file: .planning/phases/02-content-bank-authoring/02-CONTEXT.md
+Last session: 2026-07-02T21:07:00.000Z
+Stopped at: Completed 02-03 question extraction
+Resume file: .planning/phases/02-content-bank-authoring/02-03-SUMMARY.md
