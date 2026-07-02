@@ -1,7 +1,7 @@
 /**
  * scripts/seed.ts
  *
- * Idempotent seed runner — reads content/seed/seed.json and upserts all rows
+ * Idempotent seed runner — reads all content/seed/*.json and upserts all rows
  * into the live Postgres database by stable slug keys (D-02).
  *
  * FK insertion order (Pitfall 5):
@@ -22,10 +22,9 @@ import { loadEnvConfig } from "@next/env";
 
 loadEnvConfig(process.cwd());
 
-import { readFileSync } from "node:fs";
-import { resolve } from "node:path";
+import { readdirSync, readFileSync } from "node:fs";
+import { join, resolve } from "node:path";
 
-import { eq } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 
@@ -93,125 +92,118 @@ export async function seed(): Promise<void> {
     throw new Error("DATABASE_URL environment variable is not set");
   }
 
-  // Load seed.json via fs.readFileSync — safe fallback if static JSON import
-  // does not resolve under tsx (RESEARCH.md Open Question 2).
-  const seedPath = resolve(process.cwd(), "content/seed/seed.json");
-  const seedData: SeedData = JSON.parse(
-    readFileSync(seedPath, "utf-8"),
-  ) as SeedData;
+  // Load all content/seed/*.json files and merge into single SeedData object
+  const seedDir = resolve(process.cwd(), "content/seed");
+  const seedFiles = readdirSync(seedDir)
+    .filter((f) => f.endsWith(".json"))
+    .sort();
+
+  const merged: SeedData = { topics: [], flashcards: [], questions: [] };
+  for (const file of seedFiles) {
+    const filePath = join(seedDir, file);
+    const data: SeedData = JSON.parse(
+      readFileSync(filePath, "utf-8"),
+    ) as SeedData;
+    merged.topics.push(...data.topics);
+    merged.flashcards.push(...data.flashcards);
+    merged.questions.push(...data.questions);
+  }
 
   // Application-layer validation: exactly one correct option per question.
-  validateSeedData(seedData);
+  validateSeedData(merged);
 
   const client = postgres(process.env.DATABASE_URL);
   const db = drizzle(client, { schema });
 
   try {
-    // 1. Upsert topics by slug
-    for (const topic of seedData.topics) {
-      await db
-        .insert(schema.topics)
-        .values({
-          slug: topic.slug,
-          name: topic.name,
-          description: topic.description ?? null,
-        })
-        .onConflictDoUpdate({
-          target: schema.topics.slug,
-          set: { name: topic.name, description: topic.description ?? null },
-        });
-    }
-
-    // 2. Build topicSlug → topicId map by querying all slugs we care about
-    const topicIdMap = new Map<string, number>();
-    for (const topicSeed of seedData.topics) {
-      const rows = await db
-        .select({ id: schema.topics.id })
-        .from(schema.topics)
-        .where(eq(schema.topics.slug, topicSeed.slug));
-      if (rows[0]) {
-        topicIdMap.set(topicSeed.slug, rows[0].id);
+    await db.transaction(async (tx) => {
+      // 1. Upsert topics by slug, building topicIdMap via RETURNING
+      const topicIdMap = new Map<string, number>();
+      for (const topic of merged.topics) {
+        const [row] = await tx
+          .insert(schema.topics)
+          .values({
+            slug: topic.slug,
+            name: topic.name,
+            description: topic.description ?? null,
+          })
+          .onConflictDoUpdate({
+            target: schema.topics.slug,
+            set: { name: topic.name, description: topic.description ?? null },
+          })
+          .returning({ id: schema.topics.id });
+        topicIdMap.set(topic.slug, row.id);
       }
-    }
 
-    // 3. Upsert flashcards by slug
-    for (const flashcard of seedData.flashcards) {
-      const topicId = topicIdMap.get(flashcard.topicSlug);
-      if (topicId === undefined) {
-        throw new Error(
-          `Seed error: flashcard "${flashcard.slug}" references unknown topicSlug "${flashcard.topicSlug}"`,
-        );
+      // 2. Upsert flashcards by slug
+      for (const flashcard of merged.flashcards) {
+        const topicId = topicIdMap.get(flashcard.topicSlug);
+        if (topicId === undefined) {
+          throw new Error(
+            `Seed error: flashcard "${flashcard.slug}" references unknown topicSlug "${flashcard.topicSlug}"`,
+          );
+        }
+        await tx
+          .insert(schema.flashcards)
+          .values({
+            slug: flashcard.slug,
+            topicId,
+            front: flashcard.front,
+            back: flashcard.back,
+          })
+          .onConflictDoUpdate({
+            target: schema.flashcards.slug,
+            set: { topicId, front: flashcard.front, back: flashcard.back },
+          });
       }
-      await db
-        .insert(schema.flashcards)
-        .values({
-          slug: flashcard.slug,
-          topicId,
-          front: flashcard.front,
-          back: flashcard.back,
-        })
-        .onConflictDoUpdate({
-          target: schema.flashcards.slug,
-          set: { topicId, front: flashcard.front, back: flashcard.back },
-        });
-    }
 
-    // 4. Upsert questions by slug
-    for (const question of seedData.questions) {
-      const topicId = topicIdMap.get(question.topicSlug);
-      if (topicId === undefined) {
-        throw new Error(
-          `Seed error: question "${question.slug}" references unknown topicSlug "${question.topicSlug}"`,
-        );
-      }
-      await db
-        .insert(schema.questions)
-        .values({
-          slug: question.slug,
-          topicId,
-          stem: question.stem,
-          imageRef: question.imageRef ?? null,
-        })
-        .onConflictDoUpdate({
-          target: schema.questions.slug,
-          set: {
+      // 3. Upsert questions by slug, then upsert options with RETURNING id
+      for (const question of merged.questions) {
+        const topicId = topicIdMap.get(question.topicSlug);
+        if (topicId === undefined) {
+          throw new Error(
+            `Seed error: question "${question.slug}" references unknown topicSlug "${question.topicSlug}"`,
+          );
+        }
+        const [questionRow] = await tx
+          .insert(schema.questions)
+          .values({
+            slug: question.slug,
             topicId,
             stem: question.stem,
             imageRef: question.imageRef ?? null,
-          },
-        });
-
-      // Resolve questionId for options upsert
-      const questionRows = await db
-        .select({ id: schema.questions.id })
-        .from(schema.questions)
-        .where(eq(schema.questions.slug, question.slug));
-      const questionId = questionRows[0]?.id;
-      if (questionId === undefined) {
-        throw new Error(
-          `Seed error: could not resolve id for question "${question.slug}" after upsert`,
-        );
-      }
-
-      // 5. Upsert options by (questionId, letter) — requires unique constraint
-      for (const option of question.options) {
-        await db
-          .insert(schema.questionOptions)
-          .values({
-            questionId,
-            letter: option.letter,
-            text: option.text,
-            isCorrect: option.isCorrect,
           })
           .onConflictDoUpdate({
-            target: [
-              schema.questionOptions.questionId,
-              schema.questionOptions.letter,
-            ],
-            set: { text: option.text, isCorrect: option.isCorrect },
-          });
+            target: schema.questions.slug,
+            set: {
+              topicId,
+              stem: question.stem,
+              imageRef: question.imageRef ?? null,
+            },
+          })
+          .returning({ id: schema.questions.id });
+        const questionId = questionRow.id;
+
+        // 4. Upsert options by (questionId, letter) — requires unique constraint
+        for (const option of question.options) {
+          await tx
+            .insert(schema.questionOptions)
+            .values({
+              questionId,
+              letter: option.letter,
+              text: option.text,
+              isCorrect: option.isCorrect,
+            })
+            .onConflictDoUpdate({
+              target: [
+                schema.questionOptions.questionId,
+                schema.questionOptions.letter,
+              ],
+              set: { text: option.text, isCorrect: option.isCorrect },
+            });
+        }
       }
-    }
+    });
 
     console.log("Seed completed successfully.");
   } finally {
