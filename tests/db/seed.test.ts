@@ -53,6 +53,9 @@ describe.skipIf(!hasDB)("DB seed", () => {
     const beforeQuestions = await db.execute(
       sql`SELECT COUNT(*)::int AS count FROM questions`,
     );
+    const beforeOptions = await db.execute(
+      sql`SELECT COUNT(*)::int AS count FROM question_options`,
+    );
 
     // Re-run the seed script
     execSync("pnpm tsx scripts/seed.ts", { stdio: "pipe" });
@@ -67,6 +70,9 @@ describe.skipIf(!hasDB)("DB seed", () => {
     const afterQuestions = await db.execute(
       sql`SELECT COUNT(*)::int AS count FROM questions`,
     );
+    const afterOptions = await db.execute(
+      sql`SELECT COUNT(*)::int AS count FROM question_options`,
+    );
 
     expect(Number(afterTopics[0].count)).toBe(Number(beforeTopics[0].count));
     expect(Number(afterFlashcards[0].count)).toBe(
@@ -75,5 +81,6 @@ describe.skipIf(!hasDB)("DB seed", () => {
     expect(Number(afterQuestions[0].count)).toBe(
       Number(beforeQuestions[0].count),
     );
+    expect(Number(afterOptions[0].count)).toBe(Number(beforeOptions[0].count));
   });
 });
