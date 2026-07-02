@@ -6,15 +6,15 @@ current_phase: 2
 current_phase_name: content-bank-authoring
 status: executing
 stopped_at: Phase 2 context gathered
-last_updated: "2026-07-02T12:55:11.769Z"
+last_updated: "2026-07-02T13:00:38.044Z"
 last_activity: 2026-07-02
 last_activity_desc: Phase 2 execution started
 progress:
   total_phases: 9
   completed_phases: 1
   total_plans: 19
-  completed_plans: 5
-  percent: 11
+  completed_plans: 6
+  percent: 32
 ---
 
 # Project State
@@ -29,11 +29,11 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 ## Current Position
 
 Phase: 2 (content-bank-authoring) — EXECUTING
-Plan: 2 of 15
+Plan: 3 of 15
 Status: Ready to execute
 Last activity: 2026-07-02 — Phase 2 execution started
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [███░░░░░░░] 32%
 
 ## Performance Metrics
 
@@ -61,6 +61,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 01-persistence-foundation P04 | 4 | 2 tasks | 6 files |
 | Phase 2 P1 | 5m | - tasks | - files |
 | Phase 2 P1 | 5m | 2 tasks | 5 files |
+| Phase 2 P2 | ~2h | 3 tasks | 1 file |
 
 ## Accumulated Context
 
@@ -83,6 +84,7 @@ Recent decisions affecting current work:
 - [Phase ?]: Added tests/__mocks__/server-only.ts + vitest.config.ts alias — server-only unconditionally throws in Vitest Node context; no-op mock allows integration test imports while production guard remains intact
 - [Phase ?]: Required for onConflictDoUpdate target; generated migration 0001_lean_synch.sql
 - [Phase ?]: Real FTT Test 1 images use 3-option format; authored from actual content per D-03
+- [Phase 02-02]: FTT topic taxonomy extracted from handbook PDF — 9 topics in TOC order; no standalone "safe-driving" topic (handbook has no such chapter); Phase 1 questions using that slug need remapping in a future plan
 
 ### Pending Todos
 
@@ -104,6 +106,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-07-02T12:54:53.304Z
+Last session: 2026-07-02T13:00:38.032Z
 Stopped at: Phase 2 context gathered
 Resume file: .planning/phases/02-content-bank-authoring/02-CONTEXT.md
