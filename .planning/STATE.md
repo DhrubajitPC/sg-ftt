@@ -6,14 +6,14 @@ current_phase: 1
 current_phase_name: persistence-foundation
 status: executing
 stopped_at: "Completed 01-01: Wave 0 test infrastructure and tooling wiring"
-last_updated: "2026-07-02T06:09:51.873Z"
+last_updated: "2026-07-02T08:15:41.102Z"
 last_activity: 2026-07-02
 last_activity_desc: Phase 1 execution started
 progress:
   total_phases: 9
   completed_phases: 0
   total_plans: 4
-  completed_plans: 1
+  completed_plans: 2
   percent: 0
 ---
 
@@ -29,7 +29,7 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 ## Current Position
 
 Phase: 1 (persistence-foundation) — EXECUTING
-Plan: 2 of 4
+Plan: 3 of 4
 Status: Ready to execute
 Last activity: 2026-07-02 — Phase 1 execution started
 
@@ -56,6 +56,7 @@ Progress: [░░░░░░░░░░] 0%
 
 *Updated after each plan completion*
 | Phase 01-persistence-foundation P01 | 6 | 2 tasks | 13 files |
+| Phase 01-persistence-foundation P02 | 3 | 2 tasks | 5 files |
 
 ## Accumulated Context
 
@@ -71,6 +72,9 @@ Recent decisions affecting current work:
 - [Phase 01-persistence-foundation]: Schema test guarded by DATABASE_URL in Wave 0 because lib/db/schema does not exist until Wave 1 — prevents vitest collection failures — Without this guard vitest exits non-zero even with --passWithNoTests when a file-level import fails at collection time
 - [Phase 01-persistence-foundation]: biome.json uses !drizzle not !drizzle/** per Biome 2.2.0 semantics — Biome 2.2.0 lint rule useBiomeIgnoreFolder flags the /** suffix as deprecated
 - [Phase 01-persistence-foundation]: tsconfig.json @/* alias corrected to ./* (repo root) so Vitest alias and test imports are consistent — Original src/ directory was removed; alias pointed at deleted location
+- [Phase ?]: Lazy Proxy pattern for DB client — DATABASE_URL not read at module load; pnpm build passes with no DB
+- [Phase ?]: drizzle.config.ts uses empty string fallback (process.env.DATABASE_URL ?? '') to satisfy Biome noNonNullAssertion
+- [Phase ?]: schema.test.ts DATABASE_URL guard removed in Wave 1 — schema is pure TS; 8 unit tests run unconditionally
 
 ### Pending Todos
 
@@ -92,6 +96,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-07-02T06:09:51.860Z
+Last session: 2026-07-02T08:15:28.774Z
 Stopped at: Completed 01-01: Wave 0 test infrastructure and tooling wiring
 Resume file: None
