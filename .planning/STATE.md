@@ -4,17 +4,17 @@ milestone: v1.0
 milestone_name: milestone
 current_phase: 1
 current_phase_name: persistence-foundation
-status: executing
-stopped_at: Completed 01-03-PLAN.md
-last_updated: "2026-07-02T08:23:01.285Z"
+status: verifying
+stopped_at: Completed 01-04-PLAN.md (Wave 3 — seed pipeline)
+last_updated: "2026-07-02T08:32:04.704Z"
 last_activity: 2026-07-02
 last_activity_desc: Phase 1 execution started
 progress:
   total_phases: 9
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 4
-  completed_plans: 3
-  percent: 0
+  completed_plans: 4
+  percent: 11
 ---
 
 # Project State
@@ -30,7 +30,7 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 
 Phase: 1 (persistence-foundation) — EXECUTING
 Plan: 4 of 4
-Status: Ready to execute
+Status: Phase complete — ready for verification
 Last activity: 2026-07-02 — Phase 1 execution started
 
 Progress: [░░░░░░░░░░] 0%
@@ -58,6 +58,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 01-persistence-foundation P01 | 6 | 2 tasks | 13 files |
 | Phase 01-persistence-foundation P02 | 3 | 2 tasks | 5 files |
 | Phase 01-persistence-foundation P03 | 4 | 2 tasks | 5 files |
+| Phase 01-persistence-foundation P04 | 4 | 2 tasks | 6 files |
 
 ## Accumulated Context
 
@@ -78,6 +79,8 @@ Recent decisions affecting current work:
 - [Phase ?]: schema.test.ts DATABASE_URL guard removed in Wave 1 — schema is pure TS; 8 unit tests run unconditionally
 - [Phase ?]: Used existing local Postgres (postgres_db container) instead of compose Postgres — port 5432 was already allocated; created sgftt user+database in existing container with identical result
 - [Phase ?]: Added tests/__mocks__/server-only.ts + vitest.config.ts alias — server-only unconditionally throws in Vitest Node context; no-op mock allows integration test imports while production guard remains intact
+- [Phase ?]: Required for onConflictDoUpdate target; generated migration 0001_lean_synch.sql
+- [Phase ?]: Real FTT Test 1 images use 3-option format; authored from actual content per D-03
 
 ### Pending Todos
 
@@ -99,6 +102,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-07-02T08:23:01.272Z
-Stopped at: Completed 01-03-PLAN.md
+Last session: 2026-07-02T08:32:04.692Z
+Stopped at: Completed 01-04-PLAN.md (Wave 3 — seed pipeline)
 Resume file: None

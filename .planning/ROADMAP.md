@@ -13,7 +13,7 @@ SG-FTT delivers a topic-wise study loop for the Singapore Final Theory Test: pic
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Persistence Foundation** - Postgres + ORM configured with the core learning schema and a single repeatable seed command
+- [x] **Phase 1: Persistence Foundation** - Postgres + ORM configured with the core learning schema and a single repeatable seed command (completed 2026-07-02)
 - [ ] **Phase 2: Content Bank Authoring** - Real FTT topics, flashcards, and MCQs authored from the PDF + past-question images, organized by topic and seeded into the DB
 - [ ] **Phase 3: Topic Browsing** - Learner can browse FTT topics and open a topic to see its study/practice options
 - [ ] **Phase 4: Flashcard Learning** - Learner can study a topic's flashcards, reveal answers, and mark known / not-known with marks persisted
@@ -38,7 +38,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. A single command (e.g. a seed script wired into the Makefile) loads a seed dataset into the database and is safely re-runnable.
   4. `make verify` passes with the ORM and schema in place.
 
-**Plans**: 3/4 plans executed
+**Plans**: 4/4 plans complete
 **Wave 1**
 
 - [x] 01-01-PLAN.md — Test infra + tooling wiring (deps, Vitest config, Wave 0 DB test files, Makefile/verify.sh/gitignore/.env.example)
@@ -50,7 +50,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 **Wave 3** *(blocked on Wave 2 completion)*
 
-- [ ] 01-04-PLAN.md — Idempotent seed pipeline + authored real starter content; make verify green end-to-end
+- [x] 01-04-PLAN.md — Idempotent seed pipeline + authored real starter content; make verify green end-to-end
 
 ### Phase 2: Content Bank Authoring
 
@@ -183,7 +183,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Persistence Foundation | 3/4 | In Progress|  |
+| 1. Persistence Foundation | 4/4 | Complete   | 2026-07-02 |
 | 2. Content Bank Authoring | 0/TBD | Not started | - |
 | 3. Topic Browsing | 0/TBD | Not started | - |
 | 4. Flashcard Learning | 0/TBD | Not started | - |
