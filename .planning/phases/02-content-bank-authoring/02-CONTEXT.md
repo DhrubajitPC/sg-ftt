@@ -27,7 +27,7 @@ Author the real FTT content bank — topics, flashcards, and multiple-choice que
 
 ### Scope (discussed)
 - **D-01:** Author the **FULL bank now — all 500 questions** (all 10 sets: `content/raw/FTT/FTT Test 1..10/`, files `FTT_E_P{set}_Q{nn}.jpg`). This is the maximal content push, intentionally (reverses an earlier "start small" consideration). Plan MUST batch it (e.g. per-set extraction runs) — it is the most token-heavy phase.
-- **D-02:** Note the roadmap text says "~200 images"; the real source is **500**. Plan for 500.
+- **D-02:** `[informational]` Note the roadmap text says "~200 images"; the real source is **500**. Plan for 500. (The 10 per-set plans already cover all 500; this is a factual correction record, not an action item.)
 
 ### Topic taxonomy (discussed)
 - **D-03:** Topics come from the **official FTT handbook syllabus** — derive the canonical topic list from the PDF's chapters/sections (`content/raw/FT ENG 9th Edition 130717.pdf`). This is the authoritative structure learners expect. Refine/merge lightly where the questions clearly warrant it, but the handbook is the spine.
