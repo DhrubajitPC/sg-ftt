@@ -34,7 +34,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Schema exists for Topic, Flashcard, Question, ExamAttempt, ExamAttemptAnswer, and FlashcardReview, applied via ORM migrations.
   3. A single command (e.g. a seed script wired into the Makefile) loads a seed dataset into the database and is safely re-runnable.
   4. `make verify` passes with the ORM and schema in place.
-**Plans**: TBD
+**Plans**: 4 plans
+- [ ] 01-01-PLAN.md — Test infra + tooling wiring (deps, Vitest config, Wave 0 DB test files, Makefile/verify.sh/gitignore/.env.example)
+- [ ] 01-02-PLAN.md — Drizzle schema (6 entities + QuestionOption), server-only lazy DB client, drizzle.config.ts, compose.yml
+- [ ] 01-03-PLAN.md — [BLOCKING] Generate migrations and apply the schema to a live Postgres
+- [ ] 01-04-PLAN.md — Idempotent seed pipeline + authored real starter content; make verify green end-to-end
 
 ### Phase 2: Content Bank Authoring
 **Goal**: The real FTT content bank — topics, flashcards, and multiple-choice questions — is authored from the source PDF and ~200 past-question images and loaded into the database, with every item organized under a topic.
@@ -143,7 +147,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Persistence Foundation | 0/TBD | Not started | - |
+| 1. Persistence Foundation | 0/4 | Not started | - |
 | 2. Content Bank Authoring | 0/TBD | Not started | - |
 | 3. Topic Browsing | 0/TBD | Not started | - |
 | 4. Flashcard Learning | 0/TBD | Not started | - |
