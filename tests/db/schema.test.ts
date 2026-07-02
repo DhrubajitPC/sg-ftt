@@ -2,23 +2,13 @@
 // Unit test: asserts the Drizzle schema exports all expected table objects
 // and that SQL table names match the spec.
 //
-// NOTE (Wave 0): @/lib/db/schema does not exist yet — created in Wave 1.
-// This test is guarded by DATABASE_URL so `make verify` stays green until
-// the schema module is in place. Remove the guard (or keep it) in Wave 1.
+// Wave 1: lib/db/schema.ts now exists — DATABASE_URL guard removed.
+// This is a pure TypeScript unit test with no database dependency.
 
 import { getTableName } from "drizzle-orm";
+import * as schema from "@/lib/db/schema";
 
-const hasDB = !!process.env.DATABASE_URL;
-
-describe.skipIf(!hasDB)("DB schema — table exports", () => {
-  // Use a dynamic import so a missing module fails inside the test body,
-  // not at collection time (avoids crashing the entire test suite in Wave 0).
-  let schema: typeof import("@/lib/db/schema");
-
-  beforeAll(async () => {
-    schema = await import("@/lib/db/schema");
-  });
-
+describe("DB schema — table exports", () => {
   it("exports all 7 table objects", () => {
     expect(schema.topics).toBeDefined();
     expect(schema.flashcards).toBeDefined();
