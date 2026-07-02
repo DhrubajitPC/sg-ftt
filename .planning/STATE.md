@@ -5,15 +5,15 @@ milestone_name: milestone
 current_phase: 1
 current_phase_name: persistence-foundation
 status: executing
-stopped_at: "Completed 01-01: Wave 0 test infrastructure and tooling wiring"
-last_updated: "2026-07-02T08:15:41.102Z"
+stopped_at: Completed 01-03-PLAN.md
+last_updated: "2026-07-02T08:23:01.285Z"
 last_activity: 2026-07-02
 last_activity_desc: Phase 1 execution started
 progress:
   total_phases: 9
   completed_phases: 0
   total_plans: 4
-  completed_plans: 2
+  completed_plans: 3
   percent: 0
 ---
 
@@ -29,7 +29,7 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 ## Current Position
 
 Phase: 1 (persistence-foundation) — EXECUTING
-Plan: 3 of 4
+Plan: 4 of 4
 Status: Ready to execute
 Last activity: 2026-07-02 — Phase 1 execution started
 
@@ -57,6 +57,7 @@ Progress: [░░░░░░░░░░] 0%
 *Updated after each plan completion*
 | Phase 01-persistence-foundation P01 | 6 | 2 tasks | 13 files |
 | Phase 01-persistence-foundation P02 | 3 | 2 tasks | 5 files |
+| Phase 01-persistence-foundation P03 | 4 | 2 tasks | 5 files |
 
 ## Accumulated Context
 
@@ -75,6 +76,8 @@ Recent decisions affecting current work:
 - [Phase ?]: Lazy Proxy pattern for DB client — DATABASE_URL not read at module load; pnpm build passes with no DB
 - [Phase ?]: drizzle.config.ts uses empty string fallback (process.env.DATABASE_URL ?? '') to satisfy Biome noNonNullAssertion
 - [Phase ?]: schema.test.ts DATABASE_URL guard removed in Wave 1 — schema is pure TS; 8 unit tests run unconditionally
+- [Phase ?]: Used existing local Postgres (postgres_db container) instead of compose Postgres — port 5432 was already allocated; created sgftt user+database in existing container with identical result
+- [Phase ?]: Added tests/__mocks__/server-only.ts + vitest.config.ts alias — server-only unconditionally throws in Vitest Node context; no-op mock allows integration test imports while production guard remains intact
 
 ### Pending Todos
 
@@ -96,6 +99,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-07-02T08:15:28.774Z
-Stopped at: Completed 01-01: Wave 0 test infrastructure and tooling wiring
+Last session: 2026-07-02T08:23:01.272Z
+Stopped at: Completed 01-03-PLAN.md
 Resume file: None
