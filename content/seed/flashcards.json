@@ -1,0 +1,796 @@
+{
+  "flashcards": [
+    {
+      "slug": "vehicle-controls-steering-wheel-function",
+      "topicSlug": "vehicle-controls",
+      "front": "What is the function of the steering wheel?",
+      "back": "The steering wheel controls the direction of travel. It operates only on the two front wheels."
+    },
+    {
+      "slug": "vehicle-controls-steering-grip",
+      "topicSlug": "vehicle-controls",
+      "front": "What are the two recommended hand positions for holding the steering wheel?",
+      "back": "The 'ten-to-two' position or the 'quarter-to-three' position. Choose whichever is more comfortable."
+    },
+    {
+      "slug": "vehicle-controls-steering-reversing",
+      "topicSlug": "vehicle-controls",
+      "front": "How does vehicle response to the steering differ when reversing compared to driving forward?",
+      "back": "When reversing, the vehicle response to the steering wheel is not as sensitive as when driving forward, so learner drivers tend to oversteer when reversing."
+    },
+    {
+      "slug": "vehicle-controls-gear-lever-function",
+      "topicSlug": "vehicle-controls",
+      "front": "What is the function of the gear lever in a manual transmission vehicle?",
+      "back": "The gear lever helps select the gears to move the vehicle forward or backward. The gear-box usually houses five forward gears and a reverse gear, controlling the speed and power of the vehicle."
+    },
+    {
+      "slug": "vehicle-controls-neutral-position",
+      "topicSlug": "vehicle-controls",
+      "front": "What does the Neutral (N) position on a gear lever mean?",
+      "back": "With the lever in Neutral, the vehicle is not in gear and will not move when you accelerate, because power from the engine is not transmitted to the wheels."
+    },
+    {
+      "slug": "vehicle-controls-first-gear-use",
+      "topicSlug": "vehicle-controls",
+      "front": "What is the speed range and use of 1st gear?",
+      "back": "1st gear has the lowest speed range (10 km/h to 20 km/h). It is used for moving a vehicle from a stationary position, driving on steep slopes, and travelling at very slow speeds."
+    },
+    {
+      "slug": "vehicle-controls-second-gear-use",
+      "topicSlug": "vehicle-controls",
+      "front": "What is the speed range and use of 2nd gear?",
+      "back": "2nd gear has a speed range of 15 km/h to 35 km/h. It is used for travelling at low speeds, negotiating sharp corners, and driving on steep slopes."
+    },
+    {
+      "slug": "vehicle-controls-third-gear-use",
+      "topicSlug": "vehicle-controls",
+      "front": "What is the speed range and use of 3rd gear?",
+      "back": "3rd gear has a moderate speed range of 30 km/h to 45 km/h. It is used for negotiating bends and driving on low gradient slopes."
+    },
+    {
+      "slug": "vehicle-controls-fourth-gear-use",
+      "topicSlug": "vehicle-controls",
+      "front": "What is the use of 4th gear?",
+      "back": "4th gear has the highest speed range, from 40 km/h and upwards. It is used for cruising."
+    },
+    {
+      "slug": "vehicle-controls-fifth-gear-overdrive",
+      "topicSlug": "vehicle-controls",
+      "front": "What is 5th gear also known as, and when is it used?",
+      "back": "5th gear is known as 'overdrive'. It is used when the vehicle is cruising at speeds above 70 km/h."
+    },
+    {
+      "slug": "vehicle-controls-handbrake-function",
+      "topicSlug": "vehicle-controls",
+      "front": "What is the function of the handbrake and which wheels does it operate on?",
+      "back": "The handbrake (parking brake) keeps the vehicle in a stationary position. It operates only on the two rear wheels and should not be used to stop the vehicle while driving, except in an emergency such as footbrake failure."
+    },
+    {
+      "slug": "vehicle-controls-handbrake-apply-release",
+      "topicSlug": "vehicle-controls",
+      "front": "How do you apply and release the handbrake?",
+      "back": "To apply: depress the footbrake, press the button at the top of the lever to release the catch, and pull the lever upward. To release: depress the footbrake, pull the lever slightly upward, press the button, and lower it fully down."
+    },
+    {
+      "slug": "vehicle-controls-accelerator-sensitivity",
+      "topicSlug": "vehicle-controls",
+      "front": "Why is the accelerator described as the most 'sensitive' pedal?",
+      "back": "A slight change of pressure on the accelerator pedal brings about a big change in engine revolution, because it controls the supply of fuel-air mixture to the engine. Accurate control is essential for a smooth start and comfortable journey."
+    },
+    {
+      "slug": "vehicle-controls-brake-intermittent",
+      "topicSlug": "vehicle-controls",
+      "front": "What is the intermittent braking (ON/OFF) technique and what are its advantages?",
+      "back": "Intermittent braking involves depressing and releasing the brake pedal 2 or 3 times before bringing the vehicle to a complete stop. Advantages: (a) gives adequate warning to motorists behind, (b) prevents wheels from locking and skidding, (c) dries the brakes after passing through flood."
+    },
+    {
+      "slug": "vehicle-controls-clutch-pedal-use",
+      "topicSlug": "vehicle-controls",
+      "front": "When should you depress the clutch pedal?",
+      "back": "Depress the clutch pedal when: (a) engaging 1st or reverse gear when starting from rest, (b) changing to another gear when the vehicle is in motion, (c) coming to a stop."
+    },
+    {
+      "slug": "vehicle-controls-automatic-transmission-basics",
+      "topicSlug": "vehicle-controls",
+      "front": "What are the four basic selector positions on most automatic transmissions?",
+      "back": "The four basic positions are: P (Park), R (Reverse), N (Neutral), and D (Drive), usually arranged in that order."
+    },
+    {
+      "slug": "vehicle-controls-kick-down-function",
+      "topicSlug": "vehicle-controls",
+      "front": "What is the 'kick-down' feature in an automatic transmission?",
+      "back": "Kick-down is a form of foot control where a short, sharp pressure right down on the accelerator past the fully open position causes a quick change down to the next lower gear, useful for quick acceleration such as when overtaking."
+    },
+    {
+      "slug": "vehicle-controls-ignition-switch-positions",
+      "topicSlug": "vehicle-controls",
+      "front": "What are the five positions on an ignition switch and their functions?",
+      "back": "LOCK - steering wheel locked when key is not inserted; OFF - engine and accessories off, steering free; ACC - current flows to accessory fixtures; ON - current flows to ignition system; START - starter motor rotates, key returns to ON once engine starts."
+    },
+    {
+      "slug": "vehicle-controls-headlight-requirements",
+      "topicSlug": "vehicle-controls",
+      "front": "When are drivers required to switch on their headlights?",
+      "back": "All drivers are required to switch on their headlights while driving from 7.00 pm to 7.00 am, and also during the day in reduced daylight to make themselves more conspicuous to other motorists."
+    },
+    {
+      "slug": "vehicle-controls-blind-spots",
+      "topicSlug": "vehicle-controls",
+      "front": "What are 'blind spots' in a vehicle?",
+      "back": "Blind spots are two areas on the right and left of the vehicle which cannot be viewed from the mirrors. You must turn your head and look over your shoulder to check for traffic in the blind spots before changing lane, overtaking, or turning."
+    },
+    {
+      "slug": "vehicle-controls-seat-position",
+      "topicSlug": "vehicle-controls",
+      "front": "How should you adjust your seat for proper driving posture?",
+      "back": "Sit upright and lean against the backrest, with arms slightly bent holding the steering. Adjust the seat so your left leg is almost straightened when the clutch pedal is fully depressed. Use a cushion if necessary."
+    },
+    {
+      "slug": "vehicle-controls-headrest-adjustment",
+      "topicSlug": "vehicle-controls",
+      "front": "How should the headrest be adjusted?",
+      "back": "Adjust the headrest so that it forms a straight line with your ear and eye. This prevents neck injuries in a collision from the rear."
+    },
+    {
+      "slug": "vehicle-controls-brake-fluid-warning",
+      "topicSlug": "vehicle-controls",
+      "front": "What does it mean when the brake warning light stays on after the handbrake is released?",
+      "back": "It means that the brake fluid in the brake fluid reservoir is below the prescribed level."
+    },
+    {
+      "slug": "vehicle-controls-oil-pressure-warning",
+      "topicSlug": "vehicle-controls",
+      "front": "What does it mean if the oil pressure warning light fails to go off after the engine is started?",
+      "back": "It indicates that the lubricating oil in the engine is below the prescribed level."
+    },
+    {
+      "slug": "vehicle-controls-battery-warning-light",
+      "topicSlug": "vehicle-controls",
+      "front": "What does it mean if the battery warning light fails to go off after the engine is started?",
+      "back": "It means the battery charging system is faulty."
+    },
+    {
+      "slug": "basic-driving-before-driving-checks",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What checks should a responsible driver perform before driving?",
+      "back": "Walk around the vehicle to check: (a) for any damage to the body, registration plates, and light fittings; (b) that the tyres are properly inflated and there are no punctured tyres."
+    },
+    {
+      "slug": "basic-driving-opening-door",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What precautions should you take when opening the door of your vehicle?",
+      "back": "Pay attention to vehicles approaching from behind; do not open the door too widely; if traffic is heavy, use the kerb-side door; once inside, lock the doors."
+    },
+    {
+      "slug": "basic-driving-moving-off-steps",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What are the key steps to move off from a stationary position?",
+      "back": "Check gear is in Neutral (manual) or P (auto); start engine; look out for hazards; signal intention; depress clutch and engage 1st gear; find the 'biting point' (half-clutch); check blind spots; release handbrake; accelerate while slowly releasing clutch."
+    },
+    {
+      "slug": "basic-driving-half-clutch-biting-point",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is the 'biting point' or 'half-clutch' position?",
+      "back": "When the clutch pedal is released about half-way, there is a slight drop in engine revolution indicating the clutch is beginning to engage. This is the 'biting point'. Maintaining the clutch at this position is known as 'half-clutch'."
+    },
+    {
+      "slug": "basic-driving-look-ahead-distance",
+      "topicSlug": "basic-driving-techniques",
+      "front": "How far ahead should you look when driving?",
+      "back": "The distance (in meters) you should look at must be at least three times the speed (in km/h) at which you are travelling."
+    },
+    {
+      "slug": "basic-driving-engine-vibrates-cause",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What causes the engine to vibrate violently when moving off?",
+      "back": "The accelerator pedal is insufficiently depressed and/or the clutch pedal is over-released (incorrect half-clutch position)."
+    },
+    {
+      "slug": "basic-driving-stopping-procedure",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What are the steps for bringing a vehicle to a proper stop?",
+      "back": "Check traffic ahead and behind; signal intention; check left blind spot; release accelerator; move to left edge; gently depress brake; fully depress clutch when about to stop; keep both clutch and brake pedals depressed; pull up handbrake; shift to Neutral."
+    },
+    {
+      "slug": "basic-driving-clutch-depression-timing",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What happens if you depress the clutch pedal too late or too early when stopping?",
+      "back": "If too late, the engine will stall. If too early (clutch depressed before the engine begins to vibrate), the vehicle will 'free-wheel', which is dangerous especially when stopping at high speeds or cornering."
+    },
+    {
+      "slug": "basic-driving-guidelines-changing-gears",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is a common bad habit learner drivers have when changing gears?",
+      "back": "Learner drivers tend to look down at the gear lever, pedals, and feet while trying to coordinate them. This is dangerous because it takes your eyes away from the road, even for a little while."
+    },
+    {
+      "slug": "basic-driving-engine-brake",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is 'engine-brake' and when does it become ineffective?",
+      "back": "When pressure on the accelerator is suddenly released, the reduction in engine revolution produces a braking effect on the wheels, known as engine-brake. It becomes ineffective when the clutch pedal is depressed."
+    },
+    {
+      "slug": "basic-driving-engine-brake-advantages",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What are the advantages of using the engine-brake?",
+      "back": "(a) More effective braking when used together with the footbrake; (b) the vehicle is unlikely to skid when braking; (c) brake-linings will not 'fade' when braking down a long steep slope."
+    },
+    {
+      "slug": "basic-driving-correct-braking-gradual-bend",
+      "topicSlug": "basic-driving-techniques",
+      "front": "How should you negotiate a gradual bend?",
+      "back": "Before the bend: release accelerator and change to a lower gear (usually 3rd). During the bend: lightly depress accelerator to maintain steady speed, stay in centre of lane. After the bend: look far ahead, accelerate as steering returns, change to a higher gear."
+    },
+    {
+      "slug": "basic-driving-negotiate-sharp-bend",
+      "topicSlug": "basic-driving-techniques",
+      "front": "How should you negotiate a sharp bend?",
+      "back": "Before bend: release accelerator, brake if needed, change down to 3rd or 2nd. During bend: lightly accelerate to maintain speed, do not brake, adjust path (keep left on right-hand bend, near centre on left-hand bend). After bend: accelerate when front wheels straighten, change up."
+    },
+    {
+      "slug": "basic-driving-changing-lanes-procedure",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is the procedure for changing lanes safely?",
+      "back": "(a) Check mirrors; (b) signal intention; (c) check blind spots; (d) adjust speed (slow down or speed up depending on traffic behind); (e) when safe, accelerate smoothly and steer gently into the intended lane; (f) cancel signal and resume normal speed."
+    },
+    {
+      "slug": "basic-driving-two-three-lane-rules",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What are the lane rules for two-lane and three-lane roads?",
+      "back": "On two-lane roads: left lane is for normal driving, right lane for overtaking and turning right. On three-lane roads: left lane for slower vehicles, centre for faster vehicles, and right lane for overtaking and turning right."
+    },
+    {
+      "slug": "basic-driving-missed-turn",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What should you do if you miss a turn?",
+      "back": "Do not stop suddenly, reverse, or swerve sharply into the desired lane. Proceed and leave by the next turn."
+    },
+    {
+      "slug": "basic-driving-left-turn-procedure",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is the procedure for turning left at a junction?",
+      "back": "Check front and rear; signal early; check left blind spot and keep left; reduce speed; check traffic light; look right and ahead; give way to pedestrians; turn into the nearest lane; increase speed after turning."
+    },
+    {
+      "slug": "basic-driving-right-turn-procedure",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is the procedure for turning right at a signalised junction?",
+      "back": "Signal early; check right blind spot; take up appropriate lane; reduce speed; check traffic light; drive cautiously towards centre of junction; give way to oncoming vehicles; wait for green arrow or safe gap; turn swiftly to correct lane; give way to pedestrians."
+    },
+    {
+      "slug": "basic-driving-amber-light",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What should you do when the traffic light turns amber?",
+      "back": "If you are far enough from the stop line, slow down and stop. If you are too near the stop line and cannot stop safely before it, you may proceed."
+    },
+    {
+      "slug": "basic-driving-roundabout-rules",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What are the rules for driving through a roundabout?",
+      "back": "Reduce speed and choose the correct lane early. Give way to traffic on your right in the roundabout (unless markings indicate otherwise). Do not enter if your exit is blocked. Signal left when you are about to leave."
+    },
+    {
+      "slug": "basic-driving-overtaking-precautions",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What precautions should you take before overtaking?",
+      "back": "Check for signs or markings forbidding overtaking; pay attention to the vehicle in front's signals; maintain safe following distance; look for oncoming traffic; check mirrors for anyone trying to overtake you; signal early; check blind spots; tap horn while passing."
+    },
+    {
+      "slug": "basic-driving-overtaking-return",
+      "topicSlug": "basic-driving-techniques",
+      "front": "When is it safe to return to the left lane after overtaking?",
+      "back": "When you can spot the vehicle that you have overtaken in your rear view mirror, it is safe to keep left."
+    },
+    {
+      "slug": "basic-driving-no-overtaking-places",
+      "topicSlug": "basic-driving-techniques",
+      "front": "Where should you not overtake?",
+      "back": "Do not overtake: near or around a sharp bend; near a pedestrian crossing; near a road junction; on a narrow bridge; on a steep slope or incline. Also do not overtake more than one vehicle at a time."
+    },
+    {
+      "slug": "basic-driving-being-overtaken",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What should you do when being overtaken?",
+      "back": "Slow down and make it easy for the overtaking vehicle; keep close to the side if necessary; do not try to overtake others when you are being overtaken; do not race with the passing vehicle."
+    },
+    {
+      "slug": "basic-driving-moving-off-slope",
+      "topicSlug": "basic-driving-techniques",
+      "front": "How do you move off on a slope?",
+      "back": "Engage 1st gear; hand on handbrake; depress accelerator; use half-clutch to find the biting point (vehicle will feel like it wants to move forward); check mirrors; release handbrake while maintaining half-clutch; depress accelerator further and release clutch gradually."
+    },
+    {
+      "slug": "basic-driving-engine-stalls-slope",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What should you do if the engine stalls while moving off on an incline?",
+      "back": "Immediately step on the brake pedal to prevent the vehicle from rolling backwards; pull up the handbrake; shift to Neutral; depress accelerator slightly and re-start the engine."
+    },
+    {
+      "slug": "basic-driving-reversing-posture",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is the correct posture for reversing?",
+      "back": "Do not sit in a forward-driving posture and rely on the rear view mirror. Instead, turn your body to your left and turn your head to look through the rear windscreen."
+    },
+    {
+      "slug": "basic-driving-vertical-parking",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is the key technique for reversing into a vertical parking lot?",
+      "back": "Position vehicle about half a vehicle length ahead of the lot and 1.5 metres from the kerb. When the corner of the lot is sighted in line with the rear left tyre, turn the steering wheel 'full lock' to the left and reverse slowly. When almost parallel to the kerb, straighten the steering."
+    },
+    {
+      "slug": "basic-driving-parallel-parking",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What are the key steps for parallel parking?",
+      "back": "Position parallel to kerb with 0.5-1m gap; reverse until back bumper is 0.5m past the corner of the lot; turn 'full lock' left; at 45 degrees to kerb, straighten and continue reversing; when halfway in, turn 'full lock' right; when almost parallel, turn left; straighten and centre the vehicle."
+    },
+    {
+      "slug": "basic-driving-emergency-stop",
+      "topicSlug": "basic-driving-techniques",
+      "front": "How should you perform an emergency stop?",
+      "back": "Keep both hands firmly on the steering wheel in a straight course; avoid braking too hard to prevent wheels from locking and skidding; always depress the brake pedal first, followed by the clutch pedal when the vehicle is close to a complete stop."
+    },
+    {
+      "slug": "basic-driving-stopping-distance-formula",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What two distances make up the total stopping distance of a vehicle?",
+      "back": "The total stopping distance comprises the reaction distance (distance from when a hazard is identified to when the brake is applied) plus the braking distance."
+    },
+    {
+      "slug": "basic-driving-stopping-distances",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is the approximate stopping distance at 50 km/h and at 80 km/h?",
+      "back": "At 50 km/h, the stopping distance is approximately 32 metres (14m reaction + 18m braking). At 80 km/h, it is approximately 76 metres (22m reaction + 54m braking)."
+    },
+    {
+      "slug": "basic-driving-narrow-courses",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What happens to the rear wheels when turning compared to the front wheels?",
+      "back": "When a vehicle turns left, the rear left-wheel takes a path closer to the kerb than the front left-wheel. When turning right, the rear right-wheel goes closer to the kerb than the front right-wheel. Position your vehicle to compensate before turning."
+    },
+    {
+      "slug": "basic-driving-directional-change",
+      "topicSlug": "basic-driving-techniques",
+      "front": "What is a directional change (three-point turn)?",
+      "back": "A driving technique to turn the vehicle to face the opposite direction. Position the vehicle forward as far as possible; reverse slowly with full-lock steering; then drive forward with full-lock in the opposite direction to complete the turn."
+    },
+    {
+      "slug": "driving-in-traffic-defensive-driving",
+      "topicSlug": "driving-in-traffic",
+      "front": "What is defensive/safe driving technique?",
+      "back": "Driving safely demands total involvement of most of your senses and cultivating awareness of the environment. A good driver can interpret, anticipate, and act unhesitatingly under adverse driving conditions."
+    },
+    {
+      "slug": "driving-in-traffic-adverse-conditions",
+      "topicSlug": "driving-in-traffic",
+      "front": "What are the five categories of adverse driving conditions?",
+      "back": "(a) Driver conditions (vision, health, mental state, alcohol/drugs); (b) weather conditions (rain, flood, strong winds); (c) light conditions (sun-glare, darkness); (d) road conditions (width, surface, contour); (e) traffic conditions (congestion, speed variations)."
+    },
+    {
+      "slug": "driving-in-traffic-eye-movement",
+      "topicSlug": "driving-in-traffic",
+      "front": "How should you use your eyes while driving?",
+      "back": "Eighty percent of information perceived while driving comes through the eyes. Do not fix your eyes on a particular object for longer than necessary. Keep moving your eyes every two seconds and take regular glances at mirrors every five to ten seconds."
+    },
+    {
+      "slug": "driving-in-traffic-alcohol-limit",
+      "topicSlug": "driving-in-traffic",
+      "front": "What is the legal blood alcohol concentration (BAC) limit for driving in Singapore?",
+      "back": "A person with a BAC exceeding 80mg per 100ml of blood is presumed incapable of controlling their vehicle properly. It is an offence to drive under the influence of alcohol."
+    },
+    {
+      "slug": "driving-in-traffic-wet-road-stopping",
+      "topicSlug": "driving-in-traffic",
+      "front": "How does a wet road affect stopping distance?",
+      "back": "On a wet road, the stopping distance increases to about twice that on a dry road due to less friction between the tyres and the wet road surface."
+    },
+    {
+      "slug": "driving-in-traffic-aquaplaning",
+      "topicSlug": "driving-in-traffic",
+      "front": "What is aquaplaning and how should you counter it?",
+      "back": "On a rainy day, a thin layer of water forms on the road. As speed increases, surface water builds up under the tyres and the vehicle glides on the surface - this is aquaplaning. It causes loss of steering control and braking efficiency. Slow down by braking intermittently to regain control."
+    },
+    {
+      "slug": "driving-in-traffic-drying-brakes",
+      "topicSlug": "driving-in-traffic",
+      "front": "How do you dry the brakes after driving through water?",
+      "back": "After passing through water, brakes become ineffective. To dry them, pump the brake pedal repeatedly until braking action returns. Alternatively, gently depress the brake pedal with your left foot while pressing the accelerator with your right foot."
+    },
+    {
+      "slug": "driving-in-traffic-oncoming-dazzle",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do when the headlight of an oncoming vehicle dazzles you?",
+      "back": "Look to your left to avoid the glare and use the edge of the road to guide your vehicle. If the light is blinding, slow down and stop by the side of the road."
+    },
+    {
+      "slug": "driving-in-traffic-headlight-range",
+      "topicSlug": "driving-in-traffic",
+      "front": "Why should you not out-drive your headlight range?",
+      "back": "It is safer not to out-drive your normal headlight range, as the average headlight on high-beam is about 100 metres. You must be able to stop within the distance you can see clearly."
+    },
+    {
+      "slug": "driving-in-traffic-skid-correction",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if the rear of your vehicle skids sideways?",
+      "back": "Remove your foot from the accelerator at once. Never apply the brakes during a skid correction. Steer in the direction of the skid."
+    },
+    {
+      "slug": "driving-in-traffic-centrifugal-force",
+      "topicSlug": "driving-in-traffic",
+      "front": "What is centrifugal force and how does it affect driving?",
+      "back": "When driving round a bend or sharp corner at high speed, a force called centrifugal force pushes the vehicle out of its path of travel. The greater the speed or the sharper the curve, the more the vehicle will be pushed off its path."
+    },
+    {
+      "slug": "driving-in-traffic-driving-uphill",
+      "topicSlug": "driving-in-traffic",
+      "front": "How should you drive uphill?",
+      "back": "Accelerate to a speed higher than on a flat road before going up the hill. If the vehicle loses speed, quickly change to a lower gear. If the hill is steep, shift to 2nd or 1st gear before going up. Do not drive too close to the vehicle in front."
+    },
+    {
+      "slug": "driving-in-traffic-hill-crest-caution",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you be careful of when approaching the top of a hill?",
+      "back": "Be very careful as you cannot see what is approaching from the other side. Keep to the left and proceed carefully. Do not drive too close to the vehicle in front."
+    },
+    {
+      "slug": "driving-in-traffic-driving-downhill",
+      "topicSlug": "driving-in-traffic",
+      "front": "How should you drive downhill?",
+      "back": "Choose an appropriate gear before descending. Use 3rd or 2nd gear on a low hill, 2nd or 1st on a steep hill. Use engine-brake rather than foot-brake over long distances to prevent brakes from overheating and fading. When descending, the ascending vehicle has the right of way."
+    },
+    {
+      "slug": "driving-in-traffic-parking-on-slope",
+      "topicSlug": "driving-in-traffic",
+      "front": "How should you park on a slope?",
+      "back": "Park close to the edge and pull the handbrake fully up. When facing uphill, turn front wheels outward. When facing downhill, turn front wheels inward. Engage 1st gear if facing uphill, reverse gear if facing downhill."
+    },
+    {
+      "slug": "driving-in-traffic-two-second-rule",
+      "topicSlug": "driving-in-traffic",
+      "front": "What is the 'two-second rule' for maintaining a safe following distance?",
+      "back": "As the vehicle in front passes a stationary object, start counting 'one-thousand-and-one, one-thousand-and-two'. If you reach the same spot before finishing, you are following too closely and need to slow down."
+    },
+    {
+      "slug": "driving-in-traffic-following-distance-rule",
+      "topicSlug": "driving-in-traffic",
+      "front": "What rule of thumb should you use for safe following distance?",
+      "back": "Allow at least one car length for every 16 km/h of your speed."
+    },
+    {
+      "slug": "driving-in-traffic-tailgating-risks",
+      "topicSlug": "driving-in-traffic",
+      "front": "What are the risks of tailgating (following the vehicle in front too closely)?",
+      "back": "Your range of vision will be blocked by the vehicle in front. If the vehicle stops suddenly, an accident is unavoidable as you will not have enough reaction time and distance to brake."
+    },
+    {
+      "slug": "driving-in-traffic-oncoming-signal",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if an oncoming vehicle from an adjacent lane signals to change lane?",
+      "back": "Do not accelerate. Instead, slow down and leave a gap for the vehicle to enter your lane."
+    },
+    {
+      "slug": "driving-in-traffic-traffic-jam-tips",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do in a traffic jam?",
+      "back": "Be patient; stay in your lane and do not weave in and out of slow-moving traffic; show courtesy to vehicles in minor roads by allowing them to join the main traffic stream."
+    },
+    {
+      "slug": "driving-in-traffic-stationary-vehicles",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do when passing stationary vehicles on the left lane?",
+      "back": "Do not weave in and out. Use the next lane on the right and move back to the left lane after passing them. On a two-way road, give way to oncoming vehicles from the opposite direction."
+    },
+    {
+      "slug": "driving-in-traffic-parked-vehicle-gap",
+      "topicSlug": "driving-in-traffic",
+      "front": "What gap should you keep when passing parked vehicles?",
+      "back": "Keep a safe gap of about 1 metre between you and parked vehicles, and look out for drivers or passengers opening their doors."
+    },
+    {
+      "slug": "driving-in-traffic-obstacle-gaps",
+      "topicSlug": "driving-in-traffic",
+      "front": "What gaps should you maintain when passing obstacles?",
+      "back": "When passing fixed obstacles, keep a gap of at least 0.5 metres. When passing moving vehicles, keep a gap of at least 1.5 metres."
+    },
+    {
+      "slug": "driving-in-traffic-children-caution",
+      "topicSlug": "driving-in-traffic",
+      "front": "Why should you be especially careful when driving near children?",
+      "back": "Young children below 15 are impulsive, playful, curious, and unaware of road dangers. Be careful near schools, playgrounds, residential areas, ice-cream sellers, and roadside vendors. Children may run or dash across the road unexpectedly."
+    },
+    {
+      "slug": "driving-in-traffic-elderly-pedestrians",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you consider when driving near elderly pedestrians?",
+      "back": "After age 50, a person's vision fades, hearing is impaired, and reflexes slow down. Elderly and handicapped persons are slow in reacting to traffic situations. Give them plenty of room and stop if necessary for them to cross."
+    },
+    {
+      "slug": "driving-in-traffic-zebra-crossing-rules",
+      "topicSlug": "driving-in-traffic",
+      "front": "What are the rules at a Zebra Crossing?",
+      "back": "Pedestrians have the right of way at a Zebra Crossing. Zig-zag lines give advance warning. Slow down and look out for pedestrians. Do not park, overtake, or accelerate within the area marked by zig-zag lines."
+    },
+    {
+      "slug": "driving-in-traffic-cyclist-warnings",
+      "topicSlug": "driving-in-traffic",
+      "front": "What indicates a cyclist may change direction?",
+      "back": "If a cyclist glances behind, it is an indication they may change direction at any moment. Be ready to slow down or stop."
+    },
+    {
+      "slug": "driving-in-traffic-motorcyclist-risks",
+      "topicSlug": "driving-in-traffic",
+      "front": "Why are motorcyclists particularly vulnerable road users?",
+      "back": "Motorcyclists are small and fast, making them not clearly visible. They are easily injured if they fall. They may also lose control on sandy or wet patches, and may glide into your path at bends."
+    },
+    {
+      "slug": "driving-in-traffic-emergency-vehicles",
+      "topicSlug": "driving-in-traffic",
+      "front": "How should you react to emergency vehicles?",
+      "back": "Emergency vehicles such as fire-engines, ambulances, and police vehicles on call must be given priority. When you hear sirens or see flashing lights, move to the left, slow down, or stop if necessary."
+    },
+    {
+      "slug": "driving-in-traffic-large-vehicle-risks",
+      "topicSlug": "driving-in-traffic",
+      "front": "What factors should you bear in mind when driving near large vehicles?",
+      "back": "Large vehicles are high, long, and bulky, blocking your view. They need plenty of space to turn, and their speed is restricted due to their size and load. Keep a greater following distance and do not pass them on the side they intend to turn into."
+    },
+    {
+      "slug": "driving-in-traffic-expressway-prohibited",
+      "topicSlug": "driving-in-traffic",
+      "front": "What types of vehicles are prohibited on expressways?",
+      "back": "Prohibited vehicles include bicycles, tricycles, invalid carriages, trishaws, motorcycles with side-cars, vehicles driven by learner drivers, road rollers, concrete trucks, mobile cranes, forklifts, excavators, tractors, bulldozers, and electric bicycles (E-bikes)."
+    },
+    {
+      "slug": "driving-in-traffic-joining-expressway",
+      "topicSlug": "driving-in-traffic",
+      "front": "How should you join an expressway?",
+      "back": "Signal your intention once on the slip road. Build up your speed to that of vehicles on the expressway so that you can merge smoothly into the traffic stream."
+    },
+    {
+      "slug": "driving-in-traffic-expressway-lane-discipline",
+      "topicSlug": "driving-in-traffic",
+      "front": "What is the lane discipline on an expressway?",
+      "back": "Do not use the right outermost lane unless overtaking. Return to the inner lane as soon as it is safe. Slower vehicles should keep left and not 'hog' the centre lanes."
+    },
+    {
+      "slug": "driving-in-traffic-expressway-breakdown",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if your vehicle breaks down on the expressway?",
+      "back": "Switch on hazard lights. Move off the carriageway onto the road shoulder if possible. Do not step onto the expressway. Place a breakdown triangle 20 metres or more behind the vehicle. Keep passengers behind impact guardrails while waiting for rescue."
+    },
+    {
+      "slug": "driving-in-traffic-leaving-expressway",
+      "topicSlug": "driving-in-traffic",
+      "front": "How should you leave an expressway?",
+      "back": "Plan your exit early, signal left, and move into the left inner lane. Once on the deceleration lane, slow down to a suitable speed. If you miss an exit, do not reverse - carry on to the next exit."
+    },
+    {
+      "slug": "driving-in-traffic-loose-bonnet",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if the bonnet flies open while driving?",
+      "back": "Remain calm. Slow down by braking smoothly and progressively. Stop by the side of the road to close the bonnet."
+    },
+    {
+      "slug": "driving-in-traffic-shattered-windscreen",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if your windscreen shatters while driving?",
+      "back": "Remain calm. Turn on hazard lights. Slow down and move to the side of the road. Remove shattered glass using a rag or cloth (not bare hands). Drive slowly to the workshop."
+    },
+    {
+      "slug": "driving-in-traffic-engine-overheating",
+      "topicSlug": "driving-in-traffic",
+      "front": "What are the signs of engine overheating and what should you do?",
+      "back": "Signs: very fast idling speed, temperature indicator moving into the red section. Switch on hazard lights, slow down, stop safely by the roadside. Wait for the engine to cool before opening the radiator cap - never open it on a hot engine as steam will gush out."
+    },
+    {
+      "slug": "driving-in-traffic-vehicle-fire",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if your vehicle catches fire?",
+      "back": "Stop quickly by the side of the road. Get all passengers out in an orderly manner and move them far away. Use a fire extinguisher to put out the fire. If unable, call the Fire Brigade at 995."
+    },
+    {
+      "slug": "driving-in-traffic-stuck-accelerator",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if the accelerator pedal gets stuck?",
+      "back": "Try to lift the pedal up with the toe of your shoe without taking attention off the road. If you cannot free it, turn on hazard lights, move safely to the side of the road, stop, and switch off the ignition."
+    },
+    {
+      "slug": "driving-in-traffic-brake-failure",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if the foot-brake fails?",
+      "back": "Turn on hazard lights and move safely to the side of the road. Apply the handbrake. Change down quickly to a lower gear (preferably 2nd) and release the clutch to use the engine brake. Switch off the engine."
+    },
+    {
+      "slug": "driving-in-traffic-tyre-blow-out",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if a tyre blows out while driving?",
+      "back": "There will be a strong pull towards the side of the blown tyre (greater for front wheels). Tighten your grip on the steering wheel and steer against the pull. Brake gently and progressively. Stop by the side of the road."
+    },
+    {
+      "slug": "driving-in-traffic-accident-no-injury",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if involved in an accident with no injuries?",
+      "back": "Switch on hazard lights. Move vehicles quickly and safely to the roadside. Both parties should settle the matter among themselves. If it cannot be settled, inform respective insurance companies. It is not necessary to report to the police."
+    },
+    {
+      "slug": "driving-in-traffic-accident-with-injury",
+      "topicSlug": "driving-in-traffic",
+      "front": "What should you do if involved in an accident with injuries?",
+      "back": "Seek help from passers-by to warn other road users. Call for police and ambulance. Do not move or remove the vehicle without police authority unless the injured person needs hospital transport or to extricate a trapped person. Inform your insurance company."
+    },
+    {
+      "slug": "courteous-driving-speed-adjust",
+      "topicSlug": "courteous-driving",
+      "front": "How should you adjust your speed for courteous driving?",
+      "back": "Adjust your speed to the speed of the traffic around you so as not to slow down traffic behind you."
+    },
+    {
+      "slug": "courteous-driving-signalling",
+      "topicSlug": "courteous-driving",
+      "front": "What is the courteous way to use signals?",
+      "back": "Give appropriate signals early to allow others to act on them in time. Cancel your signals when they are not in use so as not to confuse others."
+    },
+    {
+      "slug": "courteous-driving-horn-use",
+      "topicSlug": "courteous-driving",
+      "front": "When should you use the horn?",
+      "back": "Sound the horn only to warn other road users of dangers such as a likely collision. Do not use it to express anger or frustration, or to demand the right-of-way through crowded places."
+    },
+    {
+      "slug": "courteous-driving-lane-discipline",
+      "topicSlug": "courteous-driving",
+      "front": "What is courteous lane discipline?",
+      "back": "Keep to the left of the road and leave other lanes for faster vehicles. Keep within your lane - do not straddle lanes. Do not weave in and out of traffic lanes. Cutting into the path of other vehicles is discourteous and likely to cause an accident."
+    },
+    {
+      "slug": "courteous-driving-junction-positioning",
+      "topicSlug": "courteous-driving",
+      "front": "How should you position your vehicle at junctions for courtesy?",
+      "back": "Move into the correct lane early to let others know your intended direction. When making right turns, position your vehicle properly so it does not hinder oncoming vehicles."
+    },
+    {
+      "slug": "courteous-driving-traffic-queues",
+      "topicSlug": "courteous-driving",
+      "front": "What is courteous behaviour in traffic queues?",
+      "back": "Stay in queue during traffic hold-ups. Do not jump queue as it aggravates the jam. Leave a gap at a junction to enable vehicles from the opposite direction to turn right and vehicles from the side road to move out."
+    },
+    {
+      "slug": "courteous-driving-overtaking-etiquette",
+      "topicSlug": "courteous-driving",
+      "front": "What is courteous behaviour when overtaking?",
+      "back": "Overtake only when absolutely necessary and when no other vehicles are trying to pass you. When being overtaken, slow down and keep left to allow the overtaking vehicle to pass quickly. Accelerating when others are overtaking you is unsafe and not gracious."
+    },
+    {
+      "slug": "courteous-driving-following-distance",
+      "topicSlug": "courteous-driving",
+      "front": "What is courteous following distance?",
+      "back": "Keep a safe following distance from the vehicle in front to allow room to stop safely. Do not harass the vehicle in front by tailgating. Flashing headlights or blasting the horn at slower-moving vehicles in front is rude."
+    },
+    {
+      "slug": "courteous-driving-stopping-parking",
+      "topicSlug": "courteous-driving",
+      "front": "What are courteous stopping and parking practices?",
+      "back": "Stop or park close to the edge of the road only where it does not inconvenience others. Do not stop under shade away from a junction while waiting for signals. Park parallel to and in the centre of the lot. Wait your turn when looking for a parking lot."
+    },
+    {
+      "slug": "courteous-driving-pedestrians-cyclists",
+      "topicSlug": "courteous-driving",
+      "front": "How should you treat pedestrians and cyclists courteously?",
+      "back": "Give pedestrians and cyclists plenty of room as they may change direction suddenly. Do not sound the horn close to pedestrians as it may scare them. Do not obstruct pedestrian crossings. On wet roads, slow down near pedestrians and cyclists to avoid splashing water on them."
+    },
+    {
+      "slug": "courteous-driving-headlight-courtesy",
+      "topicSlug": "courteous-driving",
+      "front": "When should you dip your headlights?",
+      "back": "Dip your headlights when following other vehicles or facing oncoming vehicles to prevent dazzling the drivers of other vehicles. Do not drive if any headlamps, tail-lamps, or direction indicators are not working."
+    },
+    {
+      "slug": "courteous-driving-patience",
+      "topicSlug": "courteous-driving",
+      "front": "What is the most important attitude for courteous driving?",
+      "back": "Always be patient. Do not rush or lose your cool on the road. Do not show provocative gestures when other drivers make mistakes. No one deliberately gets involved in an accident."
+    },
+    {
+      "slug": "courteous-driving-apologise",
+      "topicSlug": "courteous-driving",
+      "front": "What should you do when you have caused inconvenience to others?",
+      "back": "Indicate that you are sorry when you have caused inconvenience to others. This will soothe the other driver. 'To err is human: apologise and forgive.'"
+    },
+    {
+      "slug": "vehicle-maintenance-daily-checks",
+      "topicSlug": "vehicle-maintenance",
+      "front": "What daily checks should you perform before driving?",
+      "back": "Check: (a) registration plates are clean; (b) for punctured tyres; (c) all lights are working; (d) windscreens are clean; (e) for oil or water leakage under the vehicle; (f) warning lights and gauges with ignition ON; (g) for strange noises, vibrations, and brake operation when moving off."
+    },
+    {
+      "slug": "vehicle-maintenance-number-plate-offence",
+      "topicSlug": "vehicle-maintenance",
+      "front": "Is it an offence to drive without registration plates?",
+      "back": "Yes. It is an offence to drive without registration plates - one in front and another at the rear of the vehicle."
+    },
+    {
+      "slug": "vehicle-maintenance-light-offence",
+      "topicSlug": "vehicle-maintenance",
+      "front": "Is it an offence to drive with faulty lights?",
+      "back": "Yes. It is an offence to drive a vehicle if any headlamps, rear lamps, stop lamps, reversing lamps, number plate lamps, direction indicators, or reflectors are not working."
+    },
+    {
+      "slug": "vehicle-maintenance-weekly-checks",
+      "topicSlug": "vehicle-maintenance",
+      "front": "What weekly checks should you perform on your vehicle?",
+      "back": "Check: (a) radiator coolant level and cap is tight; (b) windscreen cleaning liquid level; (c) sufficient engine oil; (d) battery terminals are tight and water level is correct; (e) brake fluid level; (f) air pressure of all tyres including spare; (g) spare tyre, jack, handle, and wheel-nut wrench are in the boot."
+    },
+    {
+      "slug": "vehicle-maintenance-periodic-servicing",
+      "topicSlug": "vehicle-maintenance",
+      "front": "What items should be serviced periodically at an authorised service station?",
+      "back": "At recommended intervals by the manufacturer, have these checked and replaced: engine oil, oil filter, gear-box oil, air cleaner, chassis, ignition system, suspension, and brake-linings."
+    },
+    {
+      "slug": "vehicle-maintenance-tyre-parts-in-boot",
+      "topicSlug": "vehicle-maintenance",
+      "front": "What should you have in the boot of your vehicle?",
+      "back": "You should have a spare tyre, a jack and handle, and a wheel-nut wrench inside the boot."
+    },
+    {
+      "slug": "vehicle-maintenance-brake-test",
+      "topicSlug": "vehicle-maintenance",
+      "front": "How can you test whether your brakes are working properly?",
+      "back": "After starting the engine and moving off slowly, step on the foot brake. The vehicle should not pull to the left or right. The steering wheel should not feel exceptionally heavy."
+    },
+    {
+      "slug": "vehicle-maintenance-engine-oil-check",
+      "topicSlug": "vehicle-maintenance",
+      "front": "Why is checking engine oil level important?",
+      "back": "Insufficient engine oil can cause severe engine damage. The oil lubricates moving parts and should be checked weekly as part of routine maintenance."
+    },
+    {
+      "slug": "vehicle-maintenance-brake-fluid-check",
+      "topicSlug": "vehicle-maintenance",
+      "front": "Why is checking brake fluid important?",
+      "back": "Brake fluid transmits the force from the brake pedal to the brakes. If the level is too low, the brakes may not work properly, compromising your ability to stop safely."
+    },
+    {
+      "slug": "vehicle-maintenance-windscreen-cleaning",
+      "topicSlug": "vehicle-maintenance",
+      "front": "Why should windscreens be kept clean?",
+      "back": "Both the front and rear windscreens must be kept clean because a dirty windscreen reduces your visibility, increasing the risk of accidents."
+    },
+    {
+      "slug": "vehicle-maintenance-leak-detection",
+      "topicSlug": "vehicle-maintenance",
+      "front": "What should you look for under the vehicle during daily checks?",
+      "back": "Look under the vehicle for signs of leakage of oil or water, which could indicate a mechanical problem that needs attention."
+    },
+    {
+      "slug": "vehicle-maintenance-battery-water",
+      "topicSlug": "vehicle-maintenance",
+      "front": "What should you check regarding the battery weekly?",
+      "back": "Check that the battery terminals are tightly connected and the water in the battery is at the correct level."
+    },
+    {
+      "slug": "vehicle-maintenance-tyre-pressure",
+      "topicSlug": "vehicle-maintenance",
+      "front": "How often should tyre pressure be checked and why?",
+      "back": "Tyre pressure should be checked weekly. Correct tyre pressure ensures proper handling, fuel efficiency, and tyre longevity. Don't forget to check the spare tyre as well."
+    },
+    {
+      "slug": "vehicle-maintenance-warning-lights-check",
+      "topicSlug": "vehicle-maintenance",
+      "front": "How do you check if warning lights are working?",
+      "back": "Turn the ignition key to the 'ON' position (without starting the engine). Check that all warning lights and gauges on the instrument panel light up, confirming they are in working order."
+    },
+    {
+      "slug": "vehicle-maintenance-radiator-cap-safety",
+      "topicSlug": "vehicle-maintenance",
+      "front": "Why must the radiator cap be tightly closed?",
+      "back": "A loose radiator cap can cause coolant to leak or the system to lose pressure, leading to engine overheating. Ensure it is tightly closed after checking the coolant level."
+    },
+    {
+      "slug": "vehicle-maintenance-periodic-service-importance",
+      "topicSlug": "vehicle-maintenance",
+      "front": "Why is periodic professional servicing important?",
+      "back": "Periodic servicing at recommended intervals ensures that critical components like engine oil, filters, brakes, and suspension are inspected and maintained by professionals, prolonging the vehicle's life and ensuring safety."
+    }
+  ]
+}
