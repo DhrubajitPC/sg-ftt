@@ -3,16 +3,16 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 current_phase: 4
-current_phase_name: Flashcard Learning
+current_phase_name: flashcard-learning
 status: executing
-last_updated: "2026-07-04T10:59:02.865Z"
+last_updated: "2026-07-04T11:06:43.700Z"
 last_activity: 2026-07-04
-last_activity_desc: Phase 3 complete, transitioned to Phase 4
+last_activity_desc: Phase 4 execution started
 progress:
   total_phases: 9
   completed_phases: 3
-  total_plans: 22
-  completed_plans: 22
+  total_plans: 24
+  completed_plans: 23
   percent: 33
 ---
 
@@ -23,14 +23,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-07-02)
 
 **Core value:** Topic-wise learning and quizzes — pick a topic, study its flashcards, and immediately test yourself, quickly seeing what you know and where you're weak.
-**Current focus:** Phase 3 — topic-browsing
+**Current focus:** Phase 4 — flashcard-learning
 
 ## Current Position
 
-Phase: 4 — Flashcard Learning
-Plan: Not started
+Phase: 4 (flashcard-learning) — EXECUTING
+Plan: 2 of 2
 Status: Ready to execute
-Last activity: 2026-07-04 — Phase 3 complete, transitioned to Phase 4
+Last activity: 2026-07-04 — Phase 4 execution started
 
 Progress: [████████░░] 84%
 
@@ -87,6 +87,9 @@ Recent decisions affecting current work:
 - [Phase ?]: TopicCard wraps entire card in a Next.js Link for full-card clickability
 - [Phase ?]: SkeletonCard uses static SKELETON_KEYS array for stable map keys to satisfy Biome noArrayIndexKey lint
 - [Phase 03-03]: Used Button render prop (not asChild) for polymorphic link wrapping (shadcn v4 @base-ui/react)
+- [Phase ?]: Use two-query approach for getFlashcardSession ordering — simpler to read, safe given small per-topic card counts (<50)
+- [Phase ?]: COUNT(*) FILTER (WHERE ...) for getLastSessionSummary — single-pass aggregation over raw sql template
+- [Phase ?]: Server Action returns error object instead of throwing — preserves Next.js 16 single-roundtrip RSC response pattern (RESEARCH.md Pitfall 5)
 
 ### Pending Todos
 
@@ -114,7 +117,7 @@ Items acknowledged and carried forward from previous milestone close:
 
 **Resume file:** .planning/phases/04-flashcard-learning/04-CONTEXT.md
 
-Last session: 2026-07-04T10:44:08.498Z
+Last session: 2026-07-04T11:06:43.684Z
 Stopped at:
 Phase 4 context gathered
 None

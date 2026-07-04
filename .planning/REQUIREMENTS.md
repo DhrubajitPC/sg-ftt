@@ -21,10 +21,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Flashcard Learning
 
-- [ ] **CARD-01**: User can study a topic's flashcards one at a time
+- [x] **CARD-01**: User can study a topic's flashcards one at a time
 - [ ] **CARD-02**: User can reveal the answer/back of a flashcard
-- [ ] **CARD-03**: User can mark a flashcard as "known" or "not known"
-- [ ] **CARD-04**: A user's known / not-known marks for a topic are saved and reflected on return
+- [x] **CARD-03**: User can mark a flashcard as "known" or "not known"
+- [x] **CARD-04**: A user's known / not-known marks for a topic are saved and reflected on return
 
 ### Topic Quiz
 
@@ -86,10 +86,10 @@ Which phases cover which requirements. Populated during roadmap creation.
 | DATA-04 | Phase 2 | Complete |
 | TOPIC-01 | Phase 3 | Complete |
 | TOPIC-02 | Phase 3 | Complete |
-| CARD-01 | Phase 4 | Pending |
+| CARD-01 | Phase 4 | Complete |
 | CARD-02 | Phase 4 | Pending |
-| CARD-03 | Phase 4 | Pending |
-| CARD-04 | Phase 4 | Pending |
+| CARD-03 | Phase 4 | Complete |
+| CARD-04 | Phase 4 | Complete |
 | QUIZ-01 | Phase 5 | Pending |
 | QUIZ-02 | Phase 5 | Pending |
 | QUIZ-03 | Phase 5 | Pending |
