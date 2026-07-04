@@ -14,7 +14,7 @@ SG-FTT delivers a topic-wise study loop for the Singapore Final Theory Test: pic
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Persistence Foundation** - Postgres + ORM configured with the core learning schema and a single repeatable seed command (completed 2026-07-02)
-- [ ] **Phase 2: Content Bank Authoring** - Real FTT topics, flashcards, and MCQs authored from the PDF + past-question images, organized by topic and seeded into the DB
+- [x] **Phase 2: Content Bank Authoring** - Real FTT topics, flashcards, and MCQs authored from the PDF + past-question images, organized by topic and seeded into the DB
 - [ ] **Phase 3: Topic Browsing** - Learner can browse FTT topics and open a topic to see its study/practice options
 - [ ] **Phase 4: Flashcard Learning** - Learner can study a topic's flashcards, reveal answers, and mark known / not-known with marks persisted
 - [ ] **Phase 5: Topic Quiz** - Learner can take a short per-topic multiple-choice quiz and see their score
@@ -65,7 +65,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Running the Phase 1 seed command loads the full authored content bank into the database.
   4. Each MCQ records its correct answer and answer options so it can be scored and reviewed later.
 
-**Plans**: 11/15 plans executed
+**Plans**: 15/15 plans complete
 **Wave 1** *(independent — infrastructure + taxonomy)*
 
 - [x] 02-01-PLAN.md — Seed pipeline glob/transaction/RETURNING + compose.yml + Wave 0 test files
@@ -88,7 +88,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 **Wave 3** *(depends on all Wave 1-2 plans)*
 
-- [ ] 02-15-PLAN.md — Aggregate QA + make seed + full test suite + spot-check + make verify
+- [x] 02-15-PLAN.md — Aggregate QA + make seed + full test suite + spot-check + make verify
 
 ### Phase 3: Topic Browsing
 
@@ -207,7 +207,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Persistence Foundation | 4/4 | Complete    | 2026-07-02 |
-| 2. Content Bank Authoring | 11/15 | In Progress|  |
+| 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
 | 3. Topic Browsing | 0/TBD | Not started | - |
 | 4. Flashcard Learning | 0/TBD | Not started | - |
 | 5. Topic Quiz | 0/TBD | Not started | - |

@@ -4,17 +4,17 @@ milestone: v1.0
 milestone_name: milestone
 current_phase: 2
 current_phase_name: content-bank-authoring
-status: executing
-stopped_at: "Phase 2 Wave 2: 02-12 complete (Tests 7-10)"
-last_updated: "2026-07-04T08:14:58.016Z"
+status: complete
+stopped_at: ""
+last_updated: "2026-07-04T08:20:00.000Z"
 last_activity: 2026-07-04
-last_activity_desc: Plans 02-09 through 02-12 completed
+last_activity_desc: Phase 2 complete — all 15 plans executed, full content bank loaded (500 questions, 132 flashcards, 9 topics)
 progress:
   total_phases: 9
-  completed_phases: 1
+  completed_phases: 2
   total_plans: 19
-  completed_plans: 14
-  percent: 11
+  completed_plans: 19
+  percent: 22
 ---
 
 # Project State
@@ -28,10 +28,10 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 
 ## Current Position
 
-Phase: 2 (content-bank-authoring) — EXECUTING
-Plan: 14 of 15
-Status: Ready to execute
-Last activity: 2026-07-04 — Plans 02-09 through 02-12 completed
+Phase: 2 (content-bank-authoring) — COMPLETE
+Plan: 15 of 15
+Status: Complete
+Last activity: 2026-07-04 — Phase 2 complete (all 15 plans executed, full content bank loaded)
 
 Progress: [████████░░] 84%
 
@@ -39,32 +39,18 @@ Progress: [████████░░] 84%
 
 **Velocity:**
 
-- Total plans completed: 7
-- Average duration: 8m
-- Total execution time: 8 minutes
-
-**By Phase:**
-
-| Phase | Plans | Total | Avg/Plan |
-|-------|-------|-------|----------|
-| 1 | 4 | - | - |
-| 2 | 3 | 8m | 8m |
+- Total plans completed: 19 (Phase 1: 4, Phase 2: 15)
+- Average duration: Varies by plan complexity
 
 **Recent Trend:**
 
-- Last 5 plans: 8m, 5m, 5m, ~2h, -
-- Trend: -
+- Phase 2: 15 plans completed across W1-W3 (02-01 through 02-15)
 
 *Updated after each plan completion*
-| Phase 01-persistence-foundation P01 | 6 | 2 tasks | 13 files |
-| Phase 01-persistence-foundation P02 | 3 | 2 tasks | 5 files |
-| Phase 01-persistence-foundation P03 | 4 | 2 tasks | 5 files |
-| Phase 01-persistence-foundation P04 | 4 | 2 tasks | 6 files |
-| Phase 2 P1 | 5m | - tasks | - files |
-| Phase 2 P1 | 5m | 2 tasks | 5 files |
-| Phase 2 P2 | ~2h | 3 tasks | 1 file |
-| Phase 2 P3 | 8m | 1 task | 2 files |
-| Phase 02-content-bank-authoring P13 | 25min | 1 tasks | 1 files |
+| Phase | Plans | Notes |
+|-------|-------|-------|
+| Phase 01-persistence-foundation | 4 plans | Seed pipeline, schema, migration, content |
+| Phase 02-content-bank-authoring | 15 plans | Topic taxonomy, 10 question sets, 2 flashcard sets, aggregate QA |
 
 ## Accumulated Context
 
@@ -91,6 +77,10 @@ Recent decisions affecting current work:
 - [Phase 02-03]: 50 FTT Test 1 questions extracted via OCR into questions-test1.json; Phase 1 questions re-homed from safe-driving to real topicSlugs; Phase 1 flashcards also re-homed to driving-in-traffic/vehicle-controls
 - [Phase 02-03]: Used tesseract OCR for image transcription (Read tool could not render JPGs); minor digit artifacts corrected manually
 - [Phase ?]: Authored 132 flashcards for 5 largest FTT topics from handbook PDF
+- [Phase 02-15]: Legacy Phase 1 seed.json removed (ad-hoc safe-driving topic) to prevent duplicate content on seed load
+- [Phase 02-15]: All seed JSON files now include top-level topics/flashcards/questions arrays for compatibility with seed runner's array-spreading logic
+- [Phase 02-15]: Biome formatting applied to all 12 seed JSON files for consistent 2-space indentation
+- [Phase 02-15]: Phase 2 complete — 500 questions (10 test sets × 50), 132 flashcards, 9 topics, 1500 question_options loaded and verified idempotent
 
 ### Pending Todos
 
@@ -112,6 +102,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-07-04T08:14:51.547Z
-Stopped at: Phase 2 Wave 2: 02-12 complete (Tests 7-10)
-Resume file: .planning/phases/02-content-bank-authoring/02-09-SUMMARY.md
+Last session: 2026-07-04T08:20:00.000Z
+Stopped at:
+Resume file:
