@@ -1,21 +1,28 @@
 "use client";
 
-import { startTransition, useCallback, useState } from "react";
 import { useRouter } from "next/navigation";
+import { startTransition, useCallback, useState } from "react";
+import { Button } from "@/components/ui/button";
 import { saveQuizAttempt } from "@/lib/actions/quiz";
+import type { QuizQuestion } from "@/lib/db/queries/questions";
 import { QuestionCard } from "./QuestionCard";
 import { ScoreSummary } from "./ScoreSummary";
-import { Button } from "@/components/ui/button";
 
-type Option = { id: number; letter: string; text: string; isCorrect: boolean };
-type QuizQuestion = { id: number; slug: string; stem: string; options: Option[] };
 type QuizPhase = "answering" | "feedback" | "complete";
 
-export function QuizSession({ questions, topicId }: { questions: QuizQuestion[]; topicId: number }) {
+export function QuizSession({
+  questions,
+  topicSlug,
+}: {
+  questions: QuizQuestion[];
+  topicSlug: string;
+}) {
   const router = useRouter();
   const [idx, setIdx] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
-  const [feedback, setFeedback] = useState<"correct" | "incorrect" | null>(null);
+  const [feedback, setFeedback] = useState<"correct" | "incorrect" | null>(
+    null,
+  );
   const [score, setScore] = useState(0);
   const [phase, setPhase] = useState<QuizPhase>("answering");
   const [saving, setSaving] = useState(false);
@@ -38,7 +45,12 @@ export function QuizSession({ questions, topicId }: { questions: QuizQuestion[];
       setPhase("complete");
       setSaving(true);
       startTransition(async () => {
-        await saveQuizAttempt({ topicId, totalQuestions: questions.length, correctCount: score, answers: [] });
+        await saveQuizAttempt({
+          topicSlug,
+          totalQuestions: questions.length,
+          score,
+          answers: [],
+        });
         setSaving(false);
       });
     } else {
@@ -50,19 +62,39 @@ export function QuizSession({ questions, topicId }: { questions: QuizQuestion[];
   }
 
   if (phase === "complete") {
-    return <ScoreSummary score={score} total={questions.length} isPending={saving} onTryAgain={() => router.refresh()} />;
+    return (
+      <ScoreSummary
+        score={score}
+        total={questions.length}
+        onTryAgain={() => router.refresh()}
+      />
+    );
   }
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
       <div className="flex justify-between text-sm text-zinc-500">
-        <span>Question {idx + 1} of {questions.length}</span>
+        <span>
+          Question {idx + 1} of {questions.length}
+        </span>
         <span>{score} correct</span>
       </div>
-      <QuestionCard question={q} selectedOptionId={selected} feedback={feedback} onSelect={select} disabled={phase === "feedback" || saving} />
+      <QuestionCard
+        stem={q.stem}
+        options={q.options}
+        selectedOptionId={selected}
+        onSelect={select}
+        disabled={phase === "feedback" || saving}
+      />
       {phase === "feedback" && (
         <div className="flex justify-end">
-          <Button onClick={next} disabled={saving} className="bg-blue-600 hover:bg-blue-700 text-white">{isLast ? "See Results" : "Next"}</Button>
+          <Button
+            onClick={next}
+            disabled={saving}
+            className="bg-blue-600 hover:bg-blue-700 text-white"
+          >
+            {isLast ? "See Results" : "Next"}
+          </Button>
         </div>
       )}
     </div>
