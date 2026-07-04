@@ -1,4 +1,5 @@
 {
+  "topics": [],
   "flashcards": [
     {
       "slug": "vehicle-controls-steering-wheel-function",
@@ -792,5 +793,6 @@
       "front": "Why is periodic professional servicing important?",
       "back": "Periodic servicing at recommended intervals ensures that critical components like engine oil, filters, brakes, and suspension are inspected and maintained by professionals, prolonging the vehicle's life and ensuring safety."
     }
-  ]
+  ],
+  "questions": []
 }
