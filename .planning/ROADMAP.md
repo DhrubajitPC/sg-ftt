@@ -102,8 +102,15 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Learner can open a topic and land on a topic page.
   3. The topic page shows the available options for that topic (study flashcards, take quiz), reflecting the content that exists for it.
 
-**Plans**: TBD
+**Plans**: 3 plans
 **UI hint**: yes
+
+**Wave 0** *(foundation)*
+- [ ] 03-01-PLAN.md — Foundation: shadcn init, DB queries (getTopicsWithCounts, getTopicBySlug), RTL + test scaffolds, layout nav bar
+
+**Wave 1** *(parallel — depends on Wave 0)*
+- [ ] 03-02-PLAN.md — Home page SG-FTT welcome + Browse Topics CTA; /topics page with responsive card grid, TopicCard/TopicGrid/SkeletonCard components, loading skeleton
+- [ ] 03-03-PLAN.md — Topic detail page /topics/[slug] with breadcrumb, stats, CTAs; ComingSoon placeholders for /flashcards and /quiz routes; loading skeleton; not-found page
 
 ### Phase 4: Flashcard Learning
 
@@ -208,7 +215,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 |-------|----------------|--------|-----------|
 | 1. Persistence Foundation | 4/4 | Complete    | 2026-07-02 |
 | 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
-| 3. Topic Browsing | 0/TBD | Not started | - |
+| 3. Topic Browsing | 0/3 | Planning | - |
 | 4. Flashcard Learning | 0/TBD | Not started | - |
 | 5. Topic Quiz | 0/TBD | Not started | - |
 | 6. Quiz Mistake Review | 0/TBD | Not started | - |
