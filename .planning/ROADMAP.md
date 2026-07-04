@@ -16,7 +16,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Persistence Foundation** - Postgres + ORM configured with the core learning schema and a single repeatable seed command (completed 2026-07-02)
 - [x] **Phase 2: Content Bank Authoring** - Real FTT topics, flashcards, and MCQs authored from the PDF + past-question images, organized by topic and seeded into the DB
 - [x] **Phase 3: Topic Browsing** - Learner can browse FTT topics and open a topic to see its study/practice options (completed 2026-07-04)
-- [ ] **Phase 4: Flashcard Learning** - Learner can study a topic's flashcards, reveal answers, and mark known / not-known with marks persisted
+- [x] **Phase 4: Flashcard Learning** - Learner can study a topic's flashcards, reveal answers, and mark known / not-known with marks persisted (completed 2026-07-04)
 - [ ] **Phase 5: Topic Quiz** - Learner can take a short per-topic multiple-choice quiz and see their score
 - [ ] **Phase 6: Quiz Mistake Review** - Learner can review the quiz questions they got wrong with correct answers shown
 - [ ] **Phase 7: Mock Exam** - Learner can take a full-length mock exam from a generated question set and see a pass/fail score
@@ -127,7 +127,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Learner can mark a flashcard as "known" or "not known".
   4. Known / not-known marks for a topic persist and are reflected when the learner returns to that topic.
 
-**Plans**: 1/2 plans executed
+**Plans**: 2/2 plans complete
 **UI hint**: yes
 **Wave 0** *(foundation)*
 
@@ -135,7 +135,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 **Wave 1** *(depends on Wave 0 — UI layer)*
 
-- [ ] 04-02-PLAN.md — FlashcardCard, FlashcardSession, SessionSummary components; page.tsx replacement with return state, empty state, component tests
+- [x] 04-02-PLAN.md — FlashcardCard, FlashcardSession, SessionSummary components; page.tsx replacement with return state, empty state, component tests
 
 ### Phase 5: Topic Quiz
 
@@ -225,7 +225,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | 1. Persistence Foundation | 4/4 | Complete    | 2026-07-02 |
 | 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
 | 3. Topic Browsing | 3/3 | Complete    | 2026-07-04 |
-| 4. Flashcard Learning | 1/2 | In Progress|  |
+| 4. Flashcard Learning | 2/2 | Complete   | 2026-07-04 |
 | 5. Topic Quiz | 0/TBD | Not started | - |
 | 6. Quiz Mistake Review | 0/TBD | Not started | - |
 | 7. Mock Exam | 0/TBD | Not started | - |
