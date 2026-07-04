@@ -17,7 +17,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 2: Content Bank Authoring** - Real FTT topics, flashcards, and MCQs authored from the PDF + past-question images, organized by topic and seeded into the DB
 - [x] **Phase 3: Topic Browsing** - Learner can browse FTT topics and open a topic to see its study/practice options (completed 2026-07-04)
 - [x] **Phase 4: Flashcard Learning** - Learner can study a topic's flashcards, reveal answers, and mark known / not-known with marks persisted (completed 2026-07-04)
-- [ ] **Phase 5: Topic Quiz** - Learner can take a short per-topic multiple-choice quiz and see their score
+- [x] **Phase 5: Topic Quiz** - Learner can take a short per-topic multiple-choice quiz and see their score (completed 2026-07-04)
 - [ ] **Phase 6: Quiz Mistake Review** - Learner can review the quiz questions they got wrong with correct answers shown
 - [ ] **Phase 7: Mock Exam** - Learner can take a full-length mock exam from a generated question set and see a pass/fail score
 - [ ] **Phase 8: Exam Mistake Review** - Learner can review incorrect mock-exam answers with correct answers shown
@@ -150,7 +150,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Learner sees their score when the quiz ends.
   4. Quiz scoring logic lives in `lib/` (out of route components) and is unit-testable.
 
-**Plans**: 1/2 plans executed
+**Plans**: 2/2 plans complete
 **UI hint**: yes
 
 **Wave 0** *(foundation)*
@@ -159,7 +159,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 **Wave 1** *(depends on Wave 0 — UI layer)*
 
-- [ ] 05-02-PLAN.md — QuestionCard, ScoreSummary, QuizSession components; page.tsx replacement; component tests
+- [x] 05-02-PLAN.md — QuestionCard, ScoreSummary, QuizSession components; page.tsx replacement; component tests
 
 ### Phase 6: Quiz Mistake Review
 
@@ -234,7 +234,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
 | 3. Topic Browsing | 3/3 | Complete    | 2026-07-04 |
 | 4. Flashcard Learning | 2/2 | Complete    | 2026-07-04 |
-| 5. Topic Quiz | 1/2 | In Progress|  |
+| 5. Topic Quiz | 2/2 | Complete   | 2026-07-04 |
 | 6. Quiz Mistake Review | 0/TBD | Not started | - |
 | 7. Mock Exam | 0/TBD | Not started | - |
 | 8. Exam Mistake Review | 0/TBD | Not started | - |
