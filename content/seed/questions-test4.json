@@ -21,7 +21,11 @@
       "options": [
         { "letter": "A", "text": "Any place.", "isCorrect": true },
         { "letter": "B", "text": "Straight road only.", "isCorrect": false },
-        { "letter": "C", "text": "Junctions and on bends only.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Junctions and on bends only.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -30,9 +34,21 @@
       "stem": "How does a school warden signals you to stop?",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q03.jpg",
       "options": [
-        { "letter": "A", "text": "By displaying a stop sign.", "isCorrect": true },
-        { "letter": "B", "text": "By giving you a hand signal.", "isCorrect": false },
-        { "letter": "C", "text": "By pointing to children on the opposite pavement.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "By displaying a stop sign.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "By giving you a hand signal.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "By pointing to children on the opposite pavement.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -41,7 +57,11 @@
       "stem": "If you cannot steer straight because the road surface is not even, you should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q04.jpg",
       "options": [
-        { "letter": "A", "text": "Loosen your grip on the steering wheel.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Loosen your grip on the steering wheel.",
+          "isCorrect": false
+        },
         { "letter": "B", "text": "Increase speed.", "isCorrect": false },
         { "letter": "C", "text": "Reduce speed.", "isCorrect": true }
       ]
@@ -53,8 +73,16 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q05.jpg",
       "options": [
         { "letter": "A", "text": "The brakes overheating.", "isCorrect": true },
-        { "letter": "B", "text": "Air in the brake fluid.", "isCorrect": false },
-        { "letter": "C", "text": "The brakes out of adjustment.", "isCorrect": false }
+        {
+          "letter": "B",
+          "text": "Air in the brake fluid.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "The brakes out of adjustment.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -63,9 +91,21 @@
       "stem": "Accident with vehicle from the side can happen at",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q06.jpg",
       "options": [
-        { "letter": "A", "text": "Straight road and bends only.", "isCorrect": false },
-        { "letter": "B", "text": "Car park and roundabout only.", "isCorrect": false },
-        { "letter": "C", "text": "Intersection, roundabout, where two roads merge and car park exists.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Straight road and bends only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Car park and roundabout only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Intersection, roundabout, where two roads merge and car park exists.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -74,8 +114,16 @@
       "stem": "In a car equipped with rear seat belt, a child under 8 years old in the rear seat should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q07.jpg",
       "options": [
-        { "letter": "A", "text": "Sit between adult passengers.", "isCorrect": false },
-        { "letter": "B", "text": "Have a soft cushion behind him/her.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Sit between adult passengers.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Have a soft cushion behind him/her.",
+          "isCorrect": false
+        },
         { "letter": "C", "text": "Use a child restraint.", "isCorrect": true }
       ]
     },
@@ -85,9 +133,21 @@
       "stem": "Car A intends to pass a lorry B. Car A should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q08.jpg",
       "options": [
-        { "letter": "A", "text": "Pass the lorry B after the junction.", "isCorrect": true },
-        { "letter": "B", "text": "Speed up to pass lorry B on the left.", "isCorrect": false },
-        { "letter": "C", "text": "Pass the lorry B on the right.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Pass the lorry B after the junction.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Speed up to pass lorry B on the left.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Pass the lorry B on the right.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -119,8 +179,16 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q11.jpg",
       "options": [
         { "letter": "A", "text": "2 seconds behind.", "isCorrect": false },
-        { "letter": "B", "text": "More than 2 seconds behind.", "isCorrect": true },
-        { "letter": "C", "text": "Less than 2 seconds behind.", "isCorrect": false }
+        {
+          "letter": "B",
+          "text": "More than 2 seconds behind.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Less than 2 seconds behind.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -152,7 +220,11 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q14.jpg",
       "options": [
         { "letter": "A", "text": "Slow down quickly.", "isCorrect": false },
-        { "letter": "B", "text": "Pull to the side and stop if necessary.", "isCorrect": true },
+        {
+          "letter": "B",
+          "text": "Pull to the side and stop if necessary.",
+          "isCorrect": true
+        },
         { "letter": "C", "text": "Increase your speed.", "isCorrect": false }
       ]
     },
@@ -162,9 +234,21 @@
       "stem": "When pedestrians are facing away from traffic, vehicles should keep a gap of at least",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q15.jpg",
       "options": [
-        { "letter": "A", "text": "0.5 metre from the pedestrians.", "isCorrect": false },
-        { "letter": "B", "text": "1 metre from the pedestrians.", "isCorrect": false },
-        { "letter": "C", "text": "1.5 metres from pedestrians.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "0.5 metre from the pedestrians.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "1 metre from the pedestrians.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "1.5 metres from pedestrians.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -173,9 +257,21 @@
       "stem": "How should you deal with floods?",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q16.jpg",
       "options": [
-        { "letter": "A", "text": "Drive through as fast as possible to avoid stopping.", "isCorrect": false },
-        { "letter": "B", "text": "Drive through slowly in 1st gear.", "isCorrect": true },
-        { "letter": "C", "text": "Drive through in the highest gear.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Drive through as fast as possible to avoid stopping.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive through slowly in 1st gear.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive through in the highest gear.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -185,8 +281,16 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q17.jpg",
       "options": [
         { "letter": "A", "text": "Select a higher gear.", "isCorrect": false },
-        { "letter": "B", "text": "Select a lower gear manually.", "isCorrect": false },
-        { "letter": "C", "text": "Provide quick acceleration when needed.", "isCorrect": true }
+        {
+          "letter": "B",
+          "text": "Select a lower gear manually.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Provide quick acceleration when needed.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -195,9 +299,21 @@
       "stem": "On the expressway, what kind of drivers pose a serious hazard?",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q18.jpg",
       "options": [
-        { "letter": "A", "text": "Drivers who maintain a constant speed of 90 km/h.", "isCorrect": false },
-        { "letter": "B", "text": "Pick-up and van drivers.", "isCorrect": false },
-        { "letter": "C", "text": "Drivers who hog the centre lane at 40 km/h and slower.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Drivers who maintain a constant speed of 90 km/h.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Pick-up and van drivers.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Drivers who hog the centre lane at 40 km/h and slower.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -207,8 +323,16 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q19.jpg",
       "options": [
         { "letter": "A", "text": "Keep to the left lane.", "isCorrect": true },
-        { "letter": "B", "text": "Keep to the outer lane.", "isCorrect": false },
-        { "letter": "C", "text": "Not overtake another vehicle.", "isCorrect": false }
+        {
+          "letter": "B",
+          "text": "Keep to the outer lane.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Not overtake another vehicle.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -218,7 +342,11 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q20.jpg",
       "options": [
         { "letter": "A", "text": "Greater than 2nd gear.", "isCorrect": false },
-        { "letter": "B", "text": "The same with the 2nd gear.", "isCorrect": false },
+        {
+          "letter": "B",
+          "text": "The same with the 2nd gear.",
+          "isCorrect": false
+        },
         { "letter": "C", "text": "Lesser than 2nd gear.", "isCorrect": true }
       ]
     },
@@ -229,8 +357,16 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q21.jpg",
       "options": [
         { "letter": "A", "text": "With the gear engaged.", "isCorrect": true },
-        { "letter": "B", "text": "With the clutch depressed.", "isCorrect": false },
-        { "letter": "C", "text": "With the gear lever in 'Neutral'.", "isCorrect": false }
+        {
+          "letter": "B",
+          "text": "With the clutch depressed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "With the gear lever in 'Neutral'.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -239,9 +375,21 @@
       "stem": "A lower gear has",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q22.jpg",
       "options": [
-        { "letter": "A", "text": "More power and less speed than a higher gear.", "isCorrect": true },
-        { "letter": "B", "text": "More speed and less power than a higher gear.", "isCorrect": false },
-        { "letter": "C", "text": "Less power and less speed than a higher gear.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "More power and less speed than a higher gear.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "More speed and less power than a higher gear.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Less power and less speed than a higher gear.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -250,9 +398,21 @@
       "stem": "After engaging the first gear and the clutch pedal is released to the 'biting point', there is",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q23.jpg",
       "options": [
-        { "letter": "A", "text": "A slight drop in the engine revolution.", "isCorrect": true },
-        { "letter": "B", "text": "A slight increase in the engine revolution.", "isCorrect": false },
-        { "letter": "C", "text": "No change in the engine revolution.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "A slight drop in the engine revolution.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "A slight increase in the engine revolution.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "No change in the engine revolution.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -261,9 +421,21 @@
       "stem": "At a sharp bend you should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q24.jpg",
       "options": [
-        { "letter": "A", "text": "Not overtake other vehicles.", "isCorrect": true },
-        { "letter": "B", "text": "Overtake, if the speed of the vehicle in front is slow.", "isCorrect": false },
-        { "letter": "C", "text": "Follow closely behind the front car.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Not overtake other vehicles.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Overtake, if the speed of the vehicle in front is slow.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Follow closely behind the front car.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -273,8 +445,16 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q25.jpg",
       "options": [
         { "letter": "A", "text": "Engage the 1st gear.", "isCorrect": true },
-        { "letter": "B", "text": "Engage the reverse gear.", "isCorrect": false },
-        { "letter": "C", "text": "Shift the gear to neutral.", "isCorrect": false }
+        {
+          "letter": "B",
+          "text": "Engage the reverse gear.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Shift the gear to neutral.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -283,8 +463,16 @@
       "stem": "When two vehicles moving in opposite directions meet on a slope where the road is narrow, which vehicle should give way?",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q26.jpg",
       "options": [
-        { "letter": "A", "text": "The vehicle that is going up slope.", "isCorrect": false },
-        { "letter": "B", "text": "The vehicle that is going down slope.", "isCorrect": true },
+        {
+          "letter": "A",
+          "text": "The vehicle that is going up slope.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The vehicle that is going down slope.",
+          "isCorrect": true
+        },
         { "letter": "C", "text": "The smaller vehicle.", "isCorrect": false }
       ]
     },
@@ -294,9 +482,21 @@
       "stem": "If a motorcyclist is trying to overtake you, you should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q27.jpg",
       "options": [
-        { "letter": "A", "text": "Drive faster to prevent the rider from overtaking you.", "isCorrect": false },
-        { "letter": "B", "text": "Slow down and assist the rider to overtake safely.", "isCorrect": true },
-        { "letter": "C", "text": "Signal the rider to overtake on the left.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Drive faster to prevent the rider from overtaking you.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and assist the rider to overtake safely.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Signal the rider to overtake on the left.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -316,8 +516,16 @@
       "stem": "Before you reverse, you must make sure that there are no",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q29.jpg",
       "options": [
-        { "letter": "A", "text": "Other vehicles behind you.", "isCorrect": false },
-        { "letter": "B", "text": "Children, pedestrians and obstruction in the blind area.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Other vehicles behind you.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Children, pedestrians and obstruction in the blind area.",
+          "isCorrect": false
+        },
         { "letter": "C", "text": "Both answers above.", "isCorrect": true }
       ]
     },
@@ -327,9 +535,21 @@
       "stem": "On a rainy day, less tread on your tyres will",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q30.jpg",
       "options": [
-        { "letter": "A", "text": "Increase your braking distance.", "isCorrect": true },
-        { "letter": "B", "text": "Decrease your braking distance.", "isCorrect": false },
-        { "letter": "C", "text": "Not affect your braking distance.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Increase your braking distance.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Decrease your braking distance.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Not affect your braking distance.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -349,9 +569,17 @@
       "stem": "If you increase your speed when going round a bend, it will be",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q32.jpg",
       "options": [
-        { "letter": "A", "text": "Difficult for you to keep your intended path.", "isCorrect": true },
+        {
+          "letter": "A",
+          "text": "Difficult for you to keep your intended path.",
+          "isCorrect": true
+        },
         { "letter": "B", "text": "Safer for you.", "isCorrect": false },
-        { "letter": "C", "text": "Easier for you to control your car.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Easier for you to control your car.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -372,8 +600,16 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q34.jpg",
       "options": [
         { "letter": "A", "text": "Apply only the brakes.", "isCorrect": false },
-        { "letter": "B", "text": "Apply the brakes and clutch together.", "isCorrect": true },
-        { "letter": "C", "text": "Apply the clutch first and then the brakes.", "isCorrect": false }
+        {
+          "letter": "B",
+          "text": "Apply the brakes and clutch together.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Apply the clutch first and then the brakes.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -382,7 +618,11 @@
       "stem": "On a sharp bend at night, to avoid dazzling oncoming traffic, you should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q35.jpg",
       "options": [
-        { "letter": "A", "text": "Switch off your lights.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Switch off your lights.",
+          "isCorrect": false
+        },
         { "letter": "B", "text": "Dip your headlights.", "isCorrect": true },
         { "letter": "C", "text": "Switch on high beam.", "isCorrect": false }
       ]
@@ -393,9 +633,21 @@
       "stem": "The purpose of using dipped headlights whilst driving is to",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q36.jpg",
       "options": [
-        { "letter": "A", "text": "Save the battery's electrical energy.", "isCorrect": false },
-        { "letter": "B", "text": "Light up the road immediately in front of you.", "isCorrect": false },
-        { "letter": "C", "text": "Avoid dazzling drivers of oncoming vehicles.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Save the battery's electrical energy.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Light up the road immediately in front of you.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Avoid dazzling drivers of oncoming vehicles.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -404,9 +656,21 @@
       "stem": "When following a car driven by an elderly driver, you should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q37.jpg",
       "options": [
-        { "letter": "A", "text": "Flash your lights and overtake.", "isCorrect": false },
-        { "letter": "B", "text": "Be aware that the driver's reactions may not be as fast as yours.", "isCorrect": true },
-        { "letter": "C", "text": "Expect the driver to drive badly.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Flash your lights and overtake.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Be aware that the driver's reactions may not be as fast as yours.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Expect the driver to drive badly.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -415,9 +679,21 @@
       "stem": "When the traffic light turns green at a junction, you should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q38.jpg",
       "options": [
-        { "letter": "A", "text": "Depress the accelerator hard and move off quickly.", "isCorrect": false },
-        { "letter": "B", "text": "Check traffic from right and left before moving off.", "isCorrect": true },
-        { "letter": "C", "text": "Only move off when other vehicles move.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Depress the accelerator hard and move off quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Check traffic from right and left before moving off.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Only move off when other vehicles move.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -426,9 +702,21 @@
       "stem": "When you see a vehicle slowing down at a pedestrian crossing, you should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q39.jpg",
       "options": [
-        { "letter": "A", "text": "Overtake the slow moving vehicle.", "isCorrect": false },
-        { "letter": "B", "text": "Maintain your normal speed.", "isCorrect": false },
-        { "letter": "C", "text": "Slow down and be ready to stop.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Overtake the slow moving vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Maintain your normal speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and be ready to stop.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -437,9 +725,21 @@
       "stem": "Before overtaking a large vehicle you should keep a longer distance. The reason is",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q40.jpg",
       "options": [
-        { "letter": "A", "text": "To offer others a gap if they wanted to overtake you.", "isCorrect": false },
-        { "letter": "B", "text": "To get the best view of the road ahead.", "isCorrect": true },
-        { "letter": "C", "text": "To leave a gap in case the vehicle stops abruptly and rolls back.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "To offer others a gap if they wanted to overtake you.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "To get the best view of the road ahead.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "To leave a gap in case the vehicle stops abruptly and rolls back.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -448,9 +748,17 @@
       "stem": "In slow moving traffic, you should always",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q41.jpg",
       "options": [
-        { "letter": "A", "text": "Sound the horn so that vehicles in front will move faster.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Sound the horn so that vehicles in front will move faster.",
+          "isCorrect": false
+        },
         { "letter": "B", "text": "Stay in your lane.", "isCorrect": true },
-        { "letter": "C", "text": "Move quickly to another lane with a shorter queue.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Move quickly to another lane with a shorter queue.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -470,9 +778,21 @@
       "stem": "If you are involved in an accident and someone is injured, you should",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q43.jpg",
       "options": [
-        { "letter": "A", "text": "Move your vehicle to the side to avoid causing obstruction.", "isCorrect": false },
-        { "letter": "B", "text": "Not move the vehicles involved until the police arrive.", "isCorrect": true },
-        { "letter": "C", "text": "First inform your insurance company.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Move your vehicle to the side to avoid causing obstruction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Not move the vehicles involved until the police arrive.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "First inform your insurance company.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -482,8 +802,16 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q44.jpg",
       "options": [
         { "letter": "A", "text": "Clutch control.", "isCorrect": false },
-        { "letter": "B", "text": "Steering control and braking efficiency.", "isCorrect": true },
-        { "letter": "C", "text": "Gear control and accelerating efficiency.", "isCorrect": false }
+        {
+          "letter": "B",
+          "text": "Steering control and braking efficiency.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Gear control and accelerating efficiency.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -493,7 +821,11 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q45.jpg",
       "options": [
         { "letter": "A", "text": "Try not to react.", "isCorrect": true },
-        { "letter": "B", "text": "Flash your headlights several times.", "isCorrect": false },
+        {
+          "letter": "B",
+          "text": "Flash your headlights several times.",
+          "isCorrect": false
+        },
         { "letter": "C", "text": "Sound your horn.", "isCorrect": false }
       ]
     },
@@ -504,8 +836,16 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q46.jpg",
       "options": [
         { "letter": "A", "text": "A fine.", "isCorrect": false },
-        { "letter": "B", "text": "To be charged in court.", "isCorrect": false },
-        { "letter": "C", "text": "A fine with demerit points.", "isCorrect": true }
+        {
+          "letter": "B",
+          "text": "To be charged in court.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "A fine with demerit points.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -515,7 +855,11 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q47.jpg",
       "options": [
         { "letter": "A", "text": "Overtake on the right.", "isCorrect": false },
-        { "letter": "B", "text": "Give the cyclist plenty of room.", "isCorrect": true },
+        {
+          "letter": "B",
+          "text": "Give the cyclist plenty of room.",
+          "isCorrect": true
+        },
         { "letter": "C", "text": "Give a horn warning.", "isCorrect": false }
       ]
     },
@@ -525,9 +869,21 @@
       "stem": "How should you overtake cyclists?",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q48.jpg",
       "options": [
-        { "letter": "A", "text": "Use your horn just once to warn them.", "isCorrect": false },
-        { "letter": "B", "text": "Drive slowly and leave plenty of room.", "isCorrect": true },
-        { "letter": "C", "text": "Overtake them as quickly as possible.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Use your horn just once to warn them.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive slowly and leave plenty of room.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Overtake them as quickly as possible.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -537,7 +893,11 @@
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q49.jpg",
       "options": [
         { "letter": "A", "text": "Signal your intention.", "isCorrect": false },
-        { "letter": "B", "text": "Look out for other road users especially those in front and behind.", "isCorrect": false },
+        {
+          "letter": "B",
+          "text": "Look out for other road users especially those in front and behind.",
+          "isCorrect": false
+        },
         { "letter": "C", "text": "Both A and B.", "isCorrect": true }
       ]
     },
@@ -547,9 +907,21 @@
       "stem": "If you have to downshift for a turn, you should do it",
       "imageRef": "FTT/FTT Test 4/FTT_E_P4_Q50.jpg",
       "options": [
-        { "letter": "A", "text": "Before you start the turn.", "isCorrect": true },
-        { "letter": "B", "text": "Just as you begin the turn.", "isCorrect": false },
-        { "letter": "C", "text": "While you are in the turn.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Before you start the turn.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Just as you begin the turn.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "While you are in the turn.",
+          "isCorrect": false
+        }
       ]
     }
   ]

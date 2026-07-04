@@ -19,9 +19,17 @@
       "stem": "If the medicines prescribed by the doctor are likely to affect your driving, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q02.jpg",
       "options": [
-        { "letter": "A", "text": "Drive only if someone is with you.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Drive only if someone is with you.",
+          "isCorrect": false
+        },
         { "letter": "B", "text": "Not drive yourself.", "isCorrect": true },
-        { "letter": "C", "text": "Avoid driving on the expressway.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Avoid driving on the expressway.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -30,9 +38,21 @@
       "stem": "If you are feeling very tired and sleepy whilst driving on an expressway, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q03.jpg",
       "options": [
-        { "letter": "A", "text": "Make an exit and stop at a safe place to rest.", "isCorrect": true },
-        { "letter": "B", "text": "Stop at the road shoulder to rest.", "isCorrect": false },
-        { "letter": "C", "text": "Switch on hazard lights and drive slowly along the road shoulder.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Make an exit and stop at a safe place to rest.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Stop at the road shoulder to rest.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Switch on hazard lights and drive slowly along the road shoulder.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -43,7 +63,11 @@
       "options": [
         { "letter": "A", "text": "More to the left.", "isCorrect": false },
         { "letter": "B", "text": "More to the right.", "isCorrect": true },
-        { "letter": "C", "text": "At the centre of the course.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "At the centre of the course.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -63,9 +87,21 @@
       "stem": "Some of the common vehicle defects that can cause accidents are",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q06.jpg",
       "options": [
-        { "letter": "A", "text": "Faulty seat belts, seats, child restraint and alarm system.", "isCorrect": false },
-        { "letter": "B", "text": "Faulty tyres, brakes, shock absorbers and windscreen wipers.", "isCorrect": true },
-        { "letter": "C", "text": "Dull paint, dented bumpers and old seats.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Faulty seat belts, seats, child restraint and alarm system.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Faulty tyres, brakes, shock absorbers and windscreen wipers.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Dull paint, dented bumpers and old seats.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -86,8 +122,16 @@
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q08.jpg",
       "options": [
         { "letter": "A", "text": "Stop to ensure safety.", "isCorrect": false },
-        { "letter": "B", "text": "Wait for the green traffic signal light to come on.", "isCorrect": false },
-        { "letter": "C", "text": "Not to stop or wait for the green traffic signal light to come on.", "isCorrect": true }
+        {
+          "letter": "B",
+          "text": "Wait for the green traffic signal light to come on.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Not to stop or wait for the green traffic signal light to come on.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -96,9 +140,17 @@
       "stem": "Both cars are turning right at this intersection. What path should they take?",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q09.jpg",
       "options": [
-        { "letter": "A", "text": "Both cars pass in front of each other.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Both cars pass in front of each other.",
+          "isCorrect": false
+        },
         { "letter": "B", "text": "Pass behind each other.", "isCorrect": true },
-        { "letter": "C", "text": "Choose either depending on the traffic flow.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Choose either depending on the traffic flow.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -107,9 +159,21 @@
       "stem": "A person will be disqualified from driving if he is caught",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q10.jpg",
       "options": [
-        { "letter": "A", "text": "Driving with a blood alcohol concentration over 80 mg of alcohol/100ml of blood.", "isCorrect": true },
-        { "letter": "B", "text": "Failing to obey a 'Stop' traffic sign.", "isCorrect": false },
-        { "letter": "C", "text": "Failing to give way to an ambulance with its siren on.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Driving with a blood alcohol concentration over 80 mg of alcohol/100ml of blood.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Failing to obey a 'Stop' traffic sign.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Failing to give way to an ambulance with its siren on.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -118,9 +182,21 @@
       "stem": "The Two-second Rule is a simple check to ensure",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q11.jpg",
       "options": [
-        { "letter": "A", "text": "A safe distance for you to move off from a junction.", "isCorrect": false },
-        { "letter": "B", "text": "A safe distance between your vehicle and the vehicle in front.", "isCorrect": true },
-        { "letter": "C", "text": "A safe length of time to signal before your manoeuvre.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "A safe distance for you to move off from a junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "A safe distance between your vehicle and the vehicle in front.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "A safe length of time to signal before your manoeuvre.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -140,9 +216,21 @@
       "stem": "A qualified driver with more than 1 year driving experience will be suspended from driving if he has accumulated",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q13.jpg",
       "options": [
-        { "letter": "A", "text": "12 demerit points within 12 months.", "isCorrect": false },
-        { "letter": "B", "text": "24 demerit points within 24 months.", "isCorrect": true },
-        { "letter": "C", "text": "36 demerit points within 36 months.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "12 demerit points within 12 months.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "24 demerit points within 24 months.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "36 demerit points within 36 months.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -162,9 +250,21 @@
       "stem": "When pedestrians are facing traffic on a road without pavement, vehicle should keep a gap of at least",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q15.jpg",
       "options": [
-        { "letter": "A", "text": "0.5 metre from the pedestrian.", "isCorrect": false },
-        { "letter": "B", "text": "0.75 metre from the pedestrian.", "isCorrect": false },
-        { "letter": "C", "text": "1 metre from the pedestrian.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "0.5 metre from the pedestrian.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "0.75 metre from the pedestrian.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "1 metre from the pedestrian.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -173,9 +273,21 @@
       "stem": "After your vehicle passed through a flood, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q16.jpg",
       "options": [
-        { "letter": "A", "text": "Stop on a slope to drain water out of the brakes.", "isCorrect": false },
-        { "letter": "B", "text": "Drive faster to allow the brakes to dry quickly.", "isCorrect": false },
-        { "letter": "C", "text": "Apply intermittent braking to dry the brake drums at low speed.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Stop on a slope to drain water out of the brakes.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive faster to allow the brakes to dry quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Apply intermittent braking to dry the brake drums at low speed.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -184,9 +296,21 @@
       "stem": "As you approach a bend, an automatic car will sometimes 'change up' because there is less pressure on the accelerator. To prevent this happening, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q17.jpg",
       "options": [
-        { "letter": "A", "text": "Slow down before the bend and accelerate gently as you turn.", "isCorrect": true },
-        { "letter": "B", "text": "Brake as you go round the bend.", "isCorrect": false },
-        { "letter": "C", "text": "Brake and accelerate at the same time.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Slow down before the bend and accelerate gently as you turn.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Brake as you go round the bend.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Brake and accelerate at the same time.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -206,9 +330,17 @@
       "stem": "On an expressway with more than two lanes, the extreme right lane is for",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q19.jpg",
       "options": [
-        { "letter": "A", "text": "Fast moving vehicles only.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Fast moving vehicles only.",
+          "isCorrect": false
+        },
         { "letter": "B", "text": "Overtaking.", "isCorrect": true },
-        { "letter": "C", "text": "Vehicles travelling at the maximum speed limit of the road.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Vehicles travelling at the maximum speed limit of the road.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -217,9 +349,21 @@
       "stem": "When you use engine-brake with the 3rd gear, its effectiveness will be",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q20.jpg",
       "options": [
-        { "letter": "A", "text": "Greater than with the 2nd gear.", "isCorrect": false },
-        { "letter": "B", "text": "The same as with the 2nd gear.", "isCorrect": false },
-        { "letter": "C", "text": "Lesser than with the 2nd gear.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Greater than with the 2nd gear.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The same as with the 2nd gear.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Lesser than with the 2nd gear.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -228,9 +372,17 @@
       "stem": "It is better to use engine-brake rather than foot-brake when driving down a long steep slope because",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q21.jpg",
       "options": [
-        { "letter": "A", "text": "The brake linings will not overheat.", "isCorrect": true },
+        {
+          "letter": "A",
+          "text": "The brake linings will not overheat.",
+          "isCorrect": true
+        },
         { "letter": "B", "text": "You will save petrol.", "isCorrect": false },
-        { "letter": "C", "text": "Your battery will last longer.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Your battery will last longer.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -239,7 +391,11 @@
       "stem": "When you want to make a left turn, you should slow down and change to 3rd or 2nd gear",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q22.jpg",
       "options": [
-        { "letter": "A", "text": "Before you begin the turn.", "isCorrect": true },
+        {
+          "letter": "A",
+          "text": "Before you begin the turn.",
+          "isCorrect": true
+        },
         { "letter": "B", "text": "While you are turning.", "isCorrect": false },
         { "letter": "C", "text": "After turning.", "isCorrect": false }
       ]
@@ -250,9 +406,21 @@
       "stem": "Which of the following actions can cause the engine to stall?",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q23.jpg",
       "options": [
-        { "letter": "A", "text": "A sudden release of the brake pedal.", "isCorrect": false },
-        { "letter": "B", "text": "A sudden release of the handbrake.", "isCorrect": false },
-        { "letter": "C", "text": "A sudden release of the clutch.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "A sudden release of the brake pedal.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "A sudden release of the handbrake.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "A sudden release of the clutch.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -261,9 +429,21 @@
       "stem": "After going round a gradual bend, you should increase your acceleration",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q24.jpg",
       "options": [
-        { "letter": "A", "text": "Before the steering wheel returns to its straight-ahead position.", "isCorrect": false },
-        { "letter": "B", "text": "As the steering wheel is returning to its straight-ahead position.", "isCorrect": true },
-        { "letter": "C", "text": "After the steering wheel has returned to its straight-ahead position.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Before the steering wheel returns to its straight-ahead position.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "As the steering wheel is returning to its straight-ahead position.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "After the steering wheel has returned to its straight-ahead position.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -272,9 +452,21 @@
       "stem": "In order to have a better view while entering a sharp right hand bend as shown in the scenario, you should position your car",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q25.jpg",
       "options": [
-        { "letter": "A", "text": "Close to the left of the road.", "isCorrect": true },
-        { "letter": "B", "text": "In the middle of your lane.", "isCorrect": false },
-        { "letter": "C", "text": "Close to the centre line.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Close to the left of the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "In the middle of your lane.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Close to the centre line.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -284,8 +476,16 @@
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q26.jpg",
       "options": [
         { "letter": "A", "text": "Engage the 1st gear.", "isCorrect": false },
-        { "letter": "B", "text": "Engage the reverse gear.", "isCorrect": true },
-        { "letter": "C", "text": "Shift the gear to neutral.", "isCorrect": false }
+        {
+          "letter": "B",
+          "text": "Engage the reverse gear.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Shift the gear to neutral.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -316,9 +516,17 @@
       "stem": "When you are reversing into the parking lot, the front part of your car swings out, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q29.jpg",
       "options": [
-        { "letter": "A", "text": "Look out for other traffic including cyclists and pedestrians.", "isCorrect": true },
+        {
+          "letter": "A",
+          "text": "Look out for other traffic including cyclists and pedestrians.",
+          "isCorrect": true
+        },
         { "letter": "B", "text": "Look behind only.", "isCorrect": false },
-        { "letter": "C", "text": "Look at the side mirrors.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Look at the side mirrors.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -360,9 +568,17 @@
       "stem": "Using intermittent (on/off) braking to stop a car will",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q33.jpg",
       "options": [
-        { "letter": "A", "text": "Give repeated signals to vehicles behind.", "isCorrect": true },
+        {
+          "letter": "A",
+          "text": "Give repeated signals to vehicles behind.",
+          "isCorrect": true
+        },
         { "letter": "B", "text": "Confuse other drivers.", "isCorrect": false },
-        { "letter": "C", "text": "Reduce the braking effect.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Reduce the braking effect.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -371,9 +587,21 @@
       "stem": "When applying an emergency stop, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q34.jpg",
       "options": [
-        { "letter": "A", "text": "Avoid braking too hard to prevent the wheels from locking.", "isCorrect": true },
-        { "letter": "B", "text": "Brake hard to lock the wheels so that it can stop faster.", "isCorrect": false },
-        { "letter": "C", "text": "Apply the clutch before the engine stalls.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Avoid braking too hard to prevent the wheels from locking.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Brake hard to lock the wheels so that it can stop faster.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Apply the clutch before the engine stalls.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -393,9 +621,21 @@
       "stem": "In which situation should you switch on the high beam?",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q36.jpg",
       "options": [
-        { "letter": "A", "text": "When driving on a bumpy road.", "isCorrect": false },
-        { "letter": "B", "text": "When there are oncoming vehicles.", "isCorrect": false },
-        { "letter": "C", "text": "When the road is poorly lighted and there is no traffic ahead.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "When driving on a bumpy road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "When there are oncoming vehicles.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "When the road is poorly lighted and there is no traffic ahead.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -415,9 +655,21 @@
       "stem": "When approaching a traffic light junction with the amber light flashing, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q38.jpg",
       "options": [
-        { "letter": "A", "text": "Slow down and proceed across the junction only when it is safe to do so.", "isCorrect": true },
-        { "letter": "B", "text": "Speed up in order to pass the junction before the light changes.", "isCorrect": false },
-        { "letter": "C", "text": "Stop at the stop-line and wait for the light to change.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Slow down and proceed across the junction only when it is safe to do so.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Speed up in order to pass the junction before the light changes.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Stop at the stop-line and wait for the light to change.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -426,9 +678,21 @@
       "stem": "When the vehicle in front slows down before a pedestrian crossing, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q39.jpg",
       "options": [
-        { "letter": "A", "text": "Sound the horn and overtake it.", "isCorrect": false },
-        { "letter": "B", "text": "Slow down and be prepared to stop.", "isCorrect": true },
-        { "letter": "C", "text": "Follow closely behind it.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Sound the horn and overtake it.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and be prepared to stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Follow closely behind it.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -439,7 +703,11 @@
       "options": [
         { "letter": "A", "text": "Left before turning.", "isCorrect": false },
         { "letter": "B", "text": "Right before turning.", "isCorrect": true },
-        { "letter": "C", "text": "Left then right before turning.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Left then right before turning.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -448,9 +716,21 @@
       "stem": "You may drive along the right-most lane when",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q41.jpg",
       "options": [
-        { "letter": "A", "text": "You are travelling at the speed limits.", "isCorrect": false },
-        { "letter": "B", "text": "The traffic is not heavy.", "isCorrect": false },
-        { "letter": "C", "text": "You are overtaking another vehicle.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "You are travelling at the speed limits.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The traffic is not heavy.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You are overtaking another vehicle.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -459,9 +739,21 @@
       "stem": "To cool an over-heated engine, you should switch off the engine and",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q42.jpg",
       "options": [
-        { "letter": "A", "text": "Open the radiator tank cap immediately.", "isCorrect": false },
-        { "letter": "B", "text": "Wait for the engine to cool by itself.", "isCorrect": true },
-        { "letter": "C", "text": "Pour water on the engine.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Open the radiator tank cap immediately.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Wait for the engine to cool by itself.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Pour water on the engine.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -471,8 +763,16 @@
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q43.jpg",
       "options": [
         { "letter": "A", "text": "Not move your vehicle.", "isCorrect": false },
-        { "letter": "B", "text": "Wait for the police to arrive.", "isCorrect": false },
-        { "letter": "C", "text": "Move your vehicle to the side of the road.", "isCorrect": true }
+        {
+          "letter": "B",
+          "text": "Wait for the police to arrive.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Move your vehicle to the side of the road.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -481,9 +781,21 @@
       "stem": "To prevent skidding when stopping on a slippery road, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q44.jpg",
       "options": [
-        { "letter": "A", "text": "Press hard on the foot-brake.", "isCorrect": false },
-        { "letter": "B", "text": "Apply the foot-brake and the handbrake together.", "isCorrect": false },
-        { "letter": "C", "text": "Step on your foot-brake in an on/off manner.", "isCorrect": true }
+        {
+          "letter": "A",
+          "text": "Press hard on the foot-brake.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Apply the foot-brake and the handbrake together.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Step on your foot-brake in an on/off manner.",
+          "isCorrect": true
+        }
       ]
     },
     {
@@ -514,7 +826,11 @@
       "stem": "At road junctions which of the following are most vulnerable?",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q47.jpg",
       "options": [
-        { "letter": "A", "text": "Cyclists, pedestrians and motorcyclists.", "isCorrect": true },
+        {
+          "letter": "A",
+          "text": "Cyclists, pedestrians and motorcyclists.",
+          "isCorrect": true
+        },
         { "letter": "B", "text": "Car drivers.", "isCorrect": false },
         { "letter": "C", "text": "Lorry drivers.", "isCorrect": false }
       ]
@@ -525,9 +841,21 @@
       "stem": "If a cyclist is travelling in an unsteady manner ahead, you should",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q48.jpg",
       "options": [
-        { "letter": "A", "text": "Refrain from overtaking the cyclist.", "isCorrect": false },
-        { "letter": "B", "text": "Give yourself more time in overtaking the cyclist.", "isCorrect": true },
-        { "letter": "C", "text": "Overtake the cyclist quickly and quietly.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Refrain from overtaking the cyclist.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Give yourself more time in overtaking the cyclist.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Overtake the cyclist quickly and quietly.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -536,9 +864,21 @@
       "stem": "The side mirrors should be adjusted so that",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q49.jpg",
       "options": [
-        { "letter": "A", "text": "Part of the car body can be seen in the mirror.", "isCorrect": true },
-        { "letter": "B", "text": "No part of the car body can be seen in the mirror.", "isCorrect": false },
-        { "letter": "C", "text": "The mirror forms an angle of 45 degree with the car body.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Part of the car body can be seen in the mirror.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "No part of the car body can be seen in the mirror.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "The mirror forms an angle of 45 degree with the car body.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -547,9 +887,21 @@
       "stem": "Before turning, you need to signal and",
       "imageRef": "FTT/FTT Test 3/FTT_E_P3_Q50.jpg",
       "options": [
-        { "letter": "A", "text": "Check your side mirrors only.", "isCorrect": false },
-        { "letter": "B", "text": "Check your mirrors, as well as blind spots.", "isCorrect": true },
-        { "letter": "C", "text": "Use your brake lights to warn other road users.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Check your side mirrors only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Check your mirrors, as well as blind spots.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Use your brake lights to warn other road users.",
+          "isCorrect": false
+        }
       ]
     }
   ]
