@@ -150,12 +150,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Learner sees their score when the quiz ends.
   4. Quiz scoring logic lives in `lib/` (out of route components) and is unit-testable.
 
-**Plans**: 2 plans
+**Plans**: 1/2 plans executed
 **UI hint**: yes
 
 **Wave 0** *(foundation)*
 
-- [ ] 05-01-PLAN.md — Query module (getQuizQuestionsByTopicSlug) + Server Action (saveQuizAttempt) + test scaffolds
+- [x] 05-01-PLAN.md — Query module (getQuizQuestionsByTopicSlug) + Server Action (saveQuizAttempt) + test scaffolds
 
 **Wave 1** *(depends on Wave 0 — UI layer)*
 
@@ -234,7 +234,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
 | 3. Topic Browsing | 3/3 | Complete    | 2026-07-04 |
 | 4. Flashcard Learning | 2/2 | Complete    | 2026-07-04 |
-| 5. Topic Quiz | 0/TBD | Not started | - |
+| 5. Topic Quiz | 1/2 | In Progress|  |
 | 6. Quiz Mistake Review | 0/TBD | Not started | - |
 | 7. Mock Exam | 0/TBD | Not started | - |
 | 8. Exam Mistake Review | 0/TBD | Not started | - |
