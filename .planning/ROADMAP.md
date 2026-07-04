@@ -127,8 +127,15 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Learner can mark a flashcard as "known" or "not known".
   4. Known / not-known marks for a topic persist and are reflected when the learner returns to that topic.
 
-**Plans**: TBD
+**Plans**: 2 plans
 **UI hint**: yes
+**Wave 0** *(foundation)*
+
+- [ ] 04-01-PLAN.md — Query module (getFlashcardSession, getLastSessionSummary), Server Action (saveFlashcardMark), test scaffolds
+
+**Wave 1** *(depends on Wave 0 — UI layer)*
+
+- [ ] 04-02-PLAN.md — FlashcardCard, FlashcardSession, SessionSummary components; page.tsx replacement with return state, empty state, component tests
 
 ### Phase 5: Topic Quiz
 
@@ -218,7 +225,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | 1. Persistence Foundation | 4/4 | Complete    | 2026-07-02 |
 | 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
 | 3. Topic Browsing | 3/3 | Complete    | 2026-07-04 |
-| 4. Flashcard Learning | 0/TBD | Not started | - |
+| 4. Flashcard Learning | 0/2 | Not started | - |
 | 5. Topic Quiz | 0/TBD | Not started | - |
 | 6. Quiz Mistake Review | 0/TBD | Not started | - |
 | 7. Mock Exam | 0/TBD | Not started | - |
