@@ -65,7 +65,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Running the Phase 1 seed command loads the full authored content bank into the database.
   4. Each MCQ records its correct answer and answer options so it can be scored and reviewed later.
 
-**Plans**: 4/15 plans executed
+**Plans**: 12/15 plans executed
 **Wave 1** *(independent — infrastructure + taxonomy)*
 
 - [x] 02-01-PLAN.md — Seed pipeline glob/transaction/RETURNING + compose.yml + Wave 0 test files
@@ -75,14 +75,14 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] 02-03-PLAN.md — Questions Test 1 (re-homes 10 existing + 40 new)
 - [x] 02-04-PLAN.md — Questions Test 2
-- [ ] 02-05-PLAN.md — Questions Test 3
-- [ ] 02-06-PLAN.md — Questions Test 4
-- [ ] 02-07-PLAN.md — Questions Test 5
-- [ ] 02-08-PLAN.md — Questions Test 6
-- [ ] 02-09-PLAN.md — Questions Test 7
-- [ ] 02-10-PLAN.md — Questions Test 8
-- [ ] 02-11-PLAN.md — Questions Test 9
-- [ ] 02-12-PLAN.md — Questions Test 10
+- [x] 02-05-PLAN.md — Questions Test 3
+- [x] 02-06-PLAN.md — Questions Test 4
+- [x] 02-07-PLAN.md — Questions Test 5
+- [x] 02-08-PLAN.md — Questions Test 6
+- [x] 02-09-PLAN.md — Questions Test 7
+- [x] 02-10-PLAN.md — Questions Test 8
+- [x] 02-11-PLAN.md — Questions Test 9
+- [x] 02-12-PLAN.md — Questions Test 10
 - [ ] 02-13-PLAN.md — Flashcards Part 1 (first-half topics)
 - [ ] 02-14-PLAN.md — Flashcards Part 2 (second-half topics)
 
@@ -207,7 +207,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Persistence Foundation | 4/4 | Complete    | 2026-07-02 |
-| 2. Content Bank Authoring | 4/15 | In Progress|  |
+| 2. Content Bank Authoring | 12/15 | In Progress|  |
 | 3. Topic Browsing | 0/TBD | Not started | - |
 | 4. Flashcard Learning | 0/TBD | Not started | - |
 | 5. Topic Quiz | 0/TBD | Not started | - |
