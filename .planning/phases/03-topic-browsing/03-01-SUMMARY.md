@@ -30,9 +30,9 @@ decisions:
   - Keep vitest environment: "node" as default; use per-file // @vitest-environment jsdom pragma
   - tw-animate-css verified as legitimate package (npm registry, GitHub repo, shadcn ecosystem)
 metrics:
-  duration: 66s
+  duration: 68s
   completed_date: 2026-07-04
-  commits: 4
+  commits: 5
 status: complete
 ---
 
@@ -87,6 +87,11 @@ Initialized shadcn UI toolkit with zinc-based theme, created DB query layer with
 - **Commit:** d061474
 - **Details:** Applied Biome formatting (semicolons, trailing commas, import type, trailing newlines) to all modified files.
 
+### Biome Import Fix (verification cleanup)
+
+- **Commit:** *(to be determined)*
+- **Details:** Removed unused `render`, `screen`, `expect` imports from test scaffold files (`topic-list.test.ts`, `topic-detail.test.ts`) to eliminate Biome `noUnusedImports` warnings and achieve clean lint pass.
+
 ## Verification Results
 
 | Check | Result |
@@ -94,7 +99,7 @@ Initialized shadcn UI toolkit with zinc-based theme, created DB query layer with
 | `pnpm vitest run tests/topics/` | PASS — 2 skipped, 7 todo |
 | `pnpm vitest run` | PASS — 3 passed, 5 skipped, 20 passed, 12 skipped, 7 todo |
 | `pnpm exec tsc --noEmit lib/db/queries/topics.ts` | PASS — no type errors |
-| `pnpm biome check .` | PASS — 4 warnings (unused imports in test scaffolds, expected) |
+| `pnpm biome check .` | PASS — 0 warnings |
 | `pnpm build` | PASS |
 | `make verify` | PASS — verification completed |
 
