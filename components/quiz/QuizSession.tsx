@@ -30,6 +30,7 @@ export function QuizSession({
   const [phase, setPhase] = useState<QuizPhase>("answering");
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState<string | null>(null);
+  const [attemptId, setAttemptId] = useState<number | null>(null);
   const q = questions[idx];
   const isLast = idx >= questions.length - 1;
 
@@ -62,6 +63,8 @@ export function QuizSession({
         if ("error" in result) {
           setSaveError(result.error);
           setPhase("feedback");
+        } else {
+          setAttemptId(result.attemptId);
         }
         setSaving(false);
       });
@@ -79,6 +82,8 @@ export function QuizSession({
         score={score}
         total={questions.length}
         onTryAgain={() => router.refresh()}
+        attemptId={attemptId}
+        allCorrect={score === questions.length}
       />
     );
   }

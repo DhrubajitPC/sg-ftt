@@ -234,7 +234,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
 | 3. Topic Browsing | 3/3 | Complete    | 2026-07-04 |
 | 4. Flashcard Learning | 2/2 | Complete    | 2026-07-04 |
-| 5. Topic Quiz | 2/2 | Complete   | 2026-07-04 |
+| 5. Topic Quiz | 2/2 | Complete    | 2026-07-04 |
 | 6. Quiz Mistake Review | 0/TBD | Not started | - |
 | 7. Mock Exam | 0/TBD | Not started | - |
 | 8. Exam Mistake Review | 0/TBD | Not started | - |
