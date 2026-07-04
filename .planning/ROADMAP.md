@@ -207,7 +207,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Persistence Foundation | 4/4 | Complete    | 2026-07-02 |
-| 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
+| 2. Content Bank Authoring | 15/15 | Complete   | 2026-07-04 |
 | 3. Topic Browsing | 0/TBD | Not started | - |
 | 4. Flashcard Learning | 0/TBD | Not started | - |
 | 5. Topic Quiz | 0/TBD | Not started | - |
