@@ -1,8 +1,8 @@
 // Integration tests for flashcard query functions.
 // Skipped when DATABASE_URL is not set — safe to run in CI without a database.
 
-import { describe, it, expect, beforeAll, afterAll } from "vitest";
 import { sql } from "drizzle-orm";
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { db } from "@/lib/db/client";
 import { flashcardReviews } from "@/lib/db/schema";
 
@@ -12,7 +12,6 @@ const hasDB = !!process.env.DATABASE_URL;
 // imported at module scope but the functions it calls need a live connection.
 let getFlashcardSession: typeof import("@/lib/db/queries/flashcards").getFlashcardSession;
 let getLastSessionSummary: typeof import("@/lib/db/queries/flashcards").getLastSessionSummary;
-let FlashcardSessionCard: typeof import("@/lib/db/queries/flashcards").FlashcardSessionCard;
 
 describe.skipIf(!hasDB)("getFlashcardSession", () => {
   const EXISTING_TOPIC = "vehicle-controls";
@@ -22,7 +21,6 @@ describe.skipIf(!hasDB)("getFlashcardSession", () => {
     const mod = await import("@/lib/db/queries/flashcards");
     getFlashcardSession = mod.getFlashcardSession;
     getLastSessionSummary = mod.getLastSessionSummary;
-    FlashcardSessionCard = mod.FlashcardSessionCard;
   });
 
   it("returns flashcards ordered by knowledge state: unknown first, then unreviewed, then known", async () => {
@@ -57,7 +55,9 @@ describe.skipIf(!hasDB)("getFlashcardSession", () => {
     expect(cards.length).toBeGreaterThan(0);
 
     // Add a known-unknown card and verify it doesn't show for a different topic
-    const otherTopicCards = await getFlashcardSession("basic-driving-techniques");
+    const otherTopicCards = await getFlashcardSession(
+      "basic-driving-techniques",
+    );
     const ourIds = new Set(cards.map((c) => c.id));
     const otherIds = new Set(otherTopicCards.map((c) => c.id));
     // Verify no overlap in card IDs between different topics
