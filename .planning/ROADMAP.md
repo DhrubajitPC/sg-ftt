@@ -15,7 +15,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Persistence Foundation** - Postgres + ORM configured with the core learning schema and a single repeatable seed command (completed 2026-07-02)
 - [x] **Phase 2: Content Bank Authoring** - Real FTT topics, flashcards, and MCQs authored from the PDF + past-question images, organized by topic and seeded into the DB
-- [ ] **Phase 3: Topic Browsing** - Learner can browse FTT topics and open a topic to see its study/practice options
+- [x] **Phase 3: Topic Browsing** - Learner can browse FTT topics and open a topic to see its study/practice options (completed 2026-07-04)
 - [ ] **Phase 4: Flashcard Learning** - Learner can study a topic's flashcards, reveal answers, and mark known / not-known with marks persisted
 - [ ] **Phase 5: Topic Quiz** - Learner can take a short per-topic multiple-choice quiz and see their score
 - [ ] **Phase 6: Quiz Mistake Review** - Learner can review the quiz questions they got wrong with correct answers shown
@@ -102,7 +102,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Learner can open a topic and land on a topic page.
   3. The topic page shows the available options for that topic (study flashcards, take quiz), reflecting the content that exists for it.
 
-**Plans**: 2/3 plans executed
+**Plans**: 3/3 plans complete
 **UI hint**: yes
 
 **Wave 0** *(foundation)*
@@ -112,7 +112,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Wave 1** *(parallel — depends on Wave 0)*
 
 - [x] 03-02-PLAN.md — Home page SG-FTT welcome + Browse Topics CTA; /topics page with responsive card grid, TopicCard/TopicGrid/SkeletonCard components, loading skeleton
-- [ ] 03-03-PLAN.md — Topic detail page /topics/[slug] with breadcrumb, stats, CTAs; ComingSoon placeholders for /flashcards and /quiz routes; loading skeleton; not-found page
+- [x] 03-03-PLAN.md — Topic detail page /topics/[slug] with breadcrumb, stats, CTAs; ComingSoon placeholders for /flashcards and /quiz routes; loading skeleton; not-found page
 
 ### Phase 4: Flashcard Learning
 
@@ -217,7 +217,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 |-------|----------------|--------|-----------|
 | 1. Persistence Foundation | 4/4 | Complete    | 2026-07-02 |
 | 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
-| 3. Topic Browsing | 2/3 | In Progress|  |
+| 3. Topic Browsing | 3/3 | Complete    | 2026-07-04 |
 | 4. Flashcard Learning | 0/TBD | Not started | - |
 | 5. Topic Quiz | 0/TBD | Not started | - |
 | 6. Quiz Mistake Review | 0/TBD | Not started | - |
