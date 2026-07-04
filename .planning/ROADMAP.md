@@ -150,8 +150,16 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Learner sees their score when the quiz ends.
   4. Quiz scoring logic lives in `lib/` (out of route components) and is unit-testable.
 
-**Plans**: TBD
+**Plans**: 2 plans
 **UI hint**: yes
+
+**Wave 0** *(foundation)*
+
+- [ ] 05-01-PLAN.md — Query module (getQuizQuestionsByTopicSlug) + Server Action (saveQuizAttempt) + test scaffolds
+
+**Wave 1** *(depends on Wave 0 — UI layer)*
+
+- [ ] 05-02-PLAN.md — QuestionCard, ScoreSummary, QuizSession components; page.tsx replacement; component tests
 
 ### Phase 6: Quiz Mistake Review
 
