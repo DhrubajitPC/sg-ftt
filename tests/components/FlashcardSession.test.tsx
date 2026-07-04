@@ -3,9 +3,7 @@
 import { describe, it } from "vitest";
 
 describe("FlashcardSession", () => {
-  it.todo(
-    "renders first card front initially with card counter 'Card 1 of N'",
-  );
+  it.todo("renders first card front initially with card counter 'Card 1 of N'");
 
   it.todo("reveals back text and shows both mark buttons on card click");
 
