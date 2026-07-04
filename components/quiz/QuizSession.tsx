@@ -26,9 +26,6 @@ export function QuizSession({
   const router = useRouter();
   const [idx, setIdx] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
-  const [feedback, setFeedback] = useState<"correct" | "incorrect" | null>(
-    null,
-  );
   const [answers, setAnswers] = useState<Answer[]>([]);
   const [phase, setPhase] = useState<QuizPhase>("answering");
   const [saving, setSaving] = useState(false);
@@ -42,7 +39,6 @@ export function QuizSession({
     if (!opt) return;
     setSelected(optionId);
     const ok = opt.isCorrect;
-    setFeedback(ok ? "correct" : "incorrect");
     setAnswers((prev) => [
       ...prev,
       { questionId: q.id, selectedOptionId: optionId, isCorrect: ok },
@@ -72,7 +68,6 @@ export function QuizSession({
     } else {
       setIdx((i) => i + 1);
       setSelected(null);
-      setFeedback(null);
       setPhase("answering");
     }
   }
