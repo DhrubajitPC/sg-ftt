@@ -106,7 +106,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **UI hint**: yes
 
 **Wave 0** *(foundation)*
-- [ ] 03-01-PLAN.md — Foundation: shadcn init, DB queries (getTopicsWithCounts, getTopicBySlug), RTL + test scaffolds, layout nav bar
+- [x] 03-01-PLAN.md — Foundation: shadcn init, DB queries (getTopicsWithCounts, getTopicBySlug), RTL + test scaffolds, layout nav bar
 
 **Wave 1** *(parallel — depends on Wave 0)*
 - [ ] 03-02-PLAN.md — Home page SG-FTT welcome + Browse Topics CTA; /topics page with responsive card grid, TopicCard/TopicGrid/SkeletonCard components, loading skeleton
@@ -215,7 +215,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 |-------|----------------|--------|-----------|
 | 1. Persistence Foundation | 4/4 | Complete    | 2026-07-02 |
 | 2. Content Bank Authoring | 15/15 | Complete    | 2026-07-04 |
-| 3. Topic Browsing | 0/3 | Planning | - |
+| 3. Topic Browsing | 1/3 | Executing | - |
 | 4. Flashcard Learning | 0/TBD | Not started | - |
 | 5. Topic Quiz | 0/TBD | Not started | - |
 | 6. Quiz Mistake Review | 0/TBD | Not started | - |

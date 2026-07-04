@@ -3,16 +3,16 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 current_phase: 3
-current_phase_name: Topic Browsing
-status: completed
-last_updated: "2026-07-04T08:30:49.230Z"
+current_phase_name: topic-browsing
+status: executing
+last_updated: "2026-07-04T10:00:06.000Z"
 last_activity: 2026-07-04
-last_activity_desc: Phase 2 complete, transitioned to Phase 3
+last_activity_desc: Plan 01 complete — shadcn init, DB queries, layout, test scaffolds
 progress:
   total_phases: 9
   completed_phases: 2
-  total_plans: 19
-  completed_plans: 19
+  total_plans: 22
+  completed_plans: 20
   percent: 22
 ---
 
@@ -23,14 +23,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-07-02)
 
 **Core value:** Topic-wise learning and quizzes — pick a topic, study its flashcards, and immediately test yourself, quickly seeing what you know and where you're weak.
-**Current focus:** Phase 2 — content-bank-authoring
+**Current focus:** Phase 3 — topic-browsing
 
 ## Current Position
 
-Phase: 3 — Topic Browsing
-Plan: Not started
-Status: Complete
-Last activity: 2026-07-04 — Phase 2 complete, transitioned to Phase 3
+Phase: 3 (topic-browsing) — EXECUTING
+Plan: 2 of 3
+Status: Ready to execute
+Last activity: 2026-07-04 — Phase 3 execution started
 
 Progress: [████████░░] 84%
 
@@ -90,6 +90,10 @@ None yet.
 - Next.js 16.2.10 diverges from common knowledge (HIGH): read `node_modules/next/dist/docs/` before writing framework code (per AGENTS.md). Per-phase implementation concern.
 - No test framework yet (HIGH for the `make verify` gate): introduce a runner + Playwright and wire `test` into `scripts/verify.sh` as flows land — do not bypass the gate.
 - Keep domain logic (scoring, question-set generation, weak-topic aggregation) in `lib/`, out of `app/*/page.tsx` (ARCHITECTURE.md anti-pattern).
+- [Phase 03-01]: Use shadcn v4 base-nova preset with manual zinc CSS variable conversion — v4 uses preset-based init, not --style/--base-color flags
+- [Phase 03-01]: Use countDistinct() from drizzle-orm/sql/functions/aggregate instead of raw sql template for type-safe COUNT(DISTINCT)
+- [Phase 03-01]: Keep vitest environment: "node" as default; per-file // @vitest-environment jsdom pragma for browser-component tests
+- [Phase 03-01]: tw-animate-css verified as legitimate package (wombosvideo maintainer, GitHub repo, npm registry)
 
 ## Deferred Items
 
