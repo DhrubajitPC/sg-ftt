@@ -9,14 +9,26 @@ import { calculateScore } from "@/lib/quiz/scoring";
 import { QuestionCard } from "./QuestionCard";
 import { ScoreSummary } from "./ScoreSummary";
 
-type Answer = { questionId: number; selectedOptionId: number; isCorrect: boolean };
+type Answer = {
+  questionId: number;
+  selectedOptionId: number;
+  isCorrect: boolean;
+};
 type QuizPhase = "answering" | "feedback" | "complete";
 
-export function QuizSession({ questions, topicSlug }: { questions: QuizQuestion[]; topicSlug: string }) {
+export function QuizSession({
+  questions,
+  topicSlug,
+}: {
+  questions: QuizQuestion[];
+  topicSlug: string;
+}) {
   const router = useRouter();
   const [idx, setIdx] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
-  const [feedback, setFeedback] = useState<"correct" | "incorrect" | null>(null);
+  const [feedback, setFeedback] = useState<"correct" | "incorrect" | null>(
+    null,
+  );
   const [answers, setAnswers] = useState<Answer[]>([]);
   const [phase, setPhase] = useState<QuizPhase>("answering");
   const [saving, setSaving] = useState(false);
@@ -31,7 +43,10 @@ export function QuizSession({ questions, topicSlug }: { questions: QuizQuestion[
     setSelected(optionId);
     const ok = opt.isCorrect;
     setFeedback(ok ? "correct" : "incorrect");
-    setAnswers((prev) => [...prev, { questionId: q.id, selectedOptionId: optionId, isCorrect: ok }]);
+    setAnswers((prev) => [
+      ...prev,
+      { questionId: q.id, selectedOptionId: optionId, isCorrect: ok },
+    ]);
     setPhase("feedback");
   }
 
@@ -42,8 +57,16 @@ export function QuizSession({ questions, topicSlug }: { questions: QuizQuestion[
       setSaveError(null);
       startTransition(async () => {
         const { score } = calculateScore(answers);
-        const result = await saveQuizAttempt({ topicSlug, totalQuestions: questions.length, score, answers });
-        if ("error" in result) { setSaveError(result.error); setPhase("feedback"); }
+        const result = await saveQuizAttempt({
+          topicSlug,
+          totalQuestions: questions.length,
+          score,
+          answers,
+        });
+        if ("error" in result) {
+          setSaveError(result.error);
+          setPhase("feedback");
+        }
         setSaving(false);
       });
     } else {
@@ -56,20 +79,44 @@ export function QuizSession({ questions, topicSlug }: { questions: QuizQuestion[
 
   if (phase === "complete") {
     const { score } = calculateScore(answers);
-    return <ScoreSummary score={score} total={questions.length} onTryAgain={() => router.refresh()} />;
+    return (
+      <ScoreSummary
+        score={score}
+        total={questions.length}
+        onTryAgain={() => router.refresh()}
+      />
+    );
   }
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
       <div className="flex justify-between text-sm text-zinc-500">
-        <span>Question {idx + 1} of {questions.length}</span>
+        <span>
+          Question {idx + 1} of {questions.length}
+        </span>
         <span>{answers.filter((a) => a.isCorrect).length} correct</span>
       </div>
-      <QuestionCard stem={q.stem} options={q.options} selectedOptionId={selected} onSelect={select} disabled={phase === "feedback" || saving} />
-      {saveError && <p className="text-sm text-red-600">Failed to save results. {saveError}</p>}
+      <QuestionCard
+        stem={q.stem}
+        options={q.options}
+        selectedOptionId={selected}
+        onSelect={select}
+        disabled={phase === "feedback" || saving}
+      />
+      {saveError && (
+        <p className="text-sm text-red-600">
+          Failed to save results. {saveError}
+        </p>
+      )}
       {phase === "feedback" && (
         <div className="flex justify-end">
-          <Button onClick={next} disabled={saving} className="bg-blue-600 hover:bg-blue-700 text-white">{isLast ? "See Results" : "Next"}</Button>
+          <Button
+            onClick={next}
+            disabled={saving}
+            className="bg-blue-600 hover:bg-blue-700 text-white"
+          >
+            {isLast ? "See Results" : "Next"}
+          </Button>
         </div>
       )}
     </div>
