@@ -173,7 +173,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Each reviewed question shows the learner's answer and the correct answer.
   3. Questions answered correctly are not shown in the mistake review (or are clearly distinguished).
 
-**Plans**: TBD
+**Plans**: 0/1 plans executed
+
+- [ ] 06-01-PLAN.md
+
 **UI hint**: yes
 
 ### Phase 7: Mock Exam
@@ -235,7 +238,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | 3. Topic Browsing | 3/3 | Complete    | 2026-07-04 |
 | 4. Flashcard Learning | 2/2 | Complete    | 2026-07-04 |
 | 5. Topic Quiz | 2/2 | Complete    | 2026-07-04 |
-| 6. Quiz Mistake Review | 0/TBD | Not started | - |
+| 6. Quiz Mistake Review | 0/1 | Planned    |  |
 | 7. Mock Exam | 0/TBD | Not started | - |
 | 8. Exam Mistake Review | 0/TBD | Not started | - |
 | 9. Progress & Weak Topics | 0/TBD | Not started | - |

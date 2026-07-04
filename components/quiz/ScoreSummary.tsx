@@ -10,8 +10,8 @@
 
 "use client";
 
-import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
+import Link from "next/link";
 
 import { Button } from "@/components/ui/button";
 
@@ -23,7 +23,13 @@ export type ScoreSummaryProps = {
   allCorrect?: boolean;
 };
 
-export function ScoreSummary({ score, total, onTryAgain, attemptId, allCorrect }: ScoreSummaryProps) {
+export function ScoreSummary({
+  score,
+  total,
+  onTryAgain,
+  attemptId,
+  allCorrect,
+}: ScoreSummaryProps) {
   return (
     <div className="text-center mt-12">
       <CheckCircle2 className="h-12 w-12 text-emerald-600 mx-auto mb-4" />
@@ -41,9 +47,14 @@ export function ScoreSummary({ score, total, onTryAgain, attemptId, allCorrect }
       </p>
 
       {allCorrect ? (
-        <p className="mt-4 text-emerald-600 font-medium">Perfect score! All answers correct.</p>
+        <p className="mt-4 text-emerald-600 font-medium">
+          Perfect score! All answers correct.
+        </p>
       ) : attemptId ? (
-        <Link href={`review`} className="mt-4 inline-block text-blue-600 hover:underline text-sm">
+        <Link
+          href={`review`}
+          className="mt-4 inline-block text-blue-600 hover:underline text-sm"
+        >
           Review Mistakes →
         </Link>
       ) : null}
