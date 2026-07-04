@@ -16,8 +16,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Topic Browsing
 
-- [ ] **TOPIC-01**: User can browse the list of FTT theory topics
-- [ ] **TOPIC-02**: User can open a topic and see its available study and practice options (flashcards, quiz)
+- [x] **TOPIC-01**: User can browse the list of FTT theory topics
+- [x] **TOPIC-02**: User can open a topic and see its available study and practice options (flashcards, quiz)
 
 ### Flashcard Learning
 
@@ -84,8 +84,8 @@ Which phases cover which requirements. Populated during roadmap creation.
 | DATA-02 | Phase 2 | Complete |
 | DATA-03 | Phase 1 | Complete |
 | DATA-04 | Phase 2 | Complete |
-| TOPIC-01 | Phase 3 | Pending |
-| TOPIC-02 | Phase 3 | Pending |
+| TOPIC-01 | Phase 3 | Complete |
+| TOPIC-02 | Phase 3 | Complete |
 | CARD-01 | Phase 4 | Pending |
 | CARD-02 | Phase 4 | Pending |
 | CARD-03 | Phase 4 | Pending |
