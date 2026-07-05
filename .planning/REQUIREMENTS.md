@@ -38,7 +38,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **EXAM-01**: User can start a full-length mock theory exam with a generated question set drawn from the bank
 - [x] **EXAM-02**: User can answer all exam questions and submit the exam
 - [x] **EXAM-03**: User sees their exam score and whether it passes the FTT threshold
-- [ ] **EXAM-04**: User can review incorrect exam answers with the correct answers shown
+- [x] **EXAM-04**: User can review incorrect exam answers with the correct answers shown
 
 ### Review & Progress
 
@@ -97,7 +97,7 @@ Which phases cover which requirements. Populated during roadmap creation.
 | EXAM-01 | Phase 7 | Complete |
 | EXAM-02 | Phase 7 | Complete |
 | EXAM-03 | Phase 7 | Complete |
-| EXAM-04 | Phase 8 | Pending |
+| EXAM-04 | Phase 8 | Complete |
 | PROG-01 | Phase 9 | Pending |
 | PROG-02 | Phase 9 | Pending |
 

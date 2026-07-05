@@ -26,6 +26,14 @@ export default function Home() {
           Mock Exam
         </Button>
       </div>
+      <div className="mt-4">
+        <Link
+          href="/progress"
+          className="text-sm text-blue-600 hover:underline"
+        >
+          View Your Progress →
+        </Link>
+      </div>
       <ul className="mt-12 text-sm text-zinc-500 dark:text-zinc-400 space-y-2 text-center">
         <li>Topic-wise learning — study one subject at a time</li>
         <li>Interactive flashcards — review key concepts</li>

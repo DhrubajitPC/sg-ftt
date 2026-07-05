@@ -20,7 +20,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 5: Topic Quiz** - Learner can take a short per-topic multiple-choice quiz and see their score (completed 2026-07-04)
 - [x] **Phase 6: Quiz Mistake Review** - Learner can review the quiz questions they got wrong with correct answers shown (completed 2026-07-04)
 - [x] **Phase 7: Mock Exam** - Learner can take a full-length mock exam from a generated question set and see a pass/fail score (completed 2026-07-05)
-- [ ] **Phase 8: Exam Mistake Review** - Learner can review incorrect mock-exam answers with correct answers shown
+- [x] **Phase 8: Exam Mistake Review** - Learner can review incorrect mock-exam answers with correct answers shown (completed 2026-07-05)
 - [ ] **Phase 9: Progress & Weak Topics** - Quiz and exam attempts persist to history and the learner can see their weakest topics
 
 ## Phase Details
@@ -240,5 +240,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | 5. Topic Quiz | 2/2 | Complete    | 2026-07-04 |
 | 6. Quiz Mistake Review | 1/1 | Complete    | 2026-07-04 |
 | 7. Mock Exam | 1/1 | Complete    | 2026-07-05 |
-| 8. Exam Mistake Review | 0/TBD | Not started | - |
+| 8. Exam Mistake Review | 0/0 | Complete    | 2026-07-05 |
 | 9. Progress & Weak Topics | 0/TBD | Not started | - |
