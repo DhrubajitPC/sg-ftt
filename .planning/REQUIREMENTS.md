@@ -31,7 +31,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **QUIZ-01**: User can start a short multiple-choice quiz for a single topic
 - [x] **QUIZ-02**: User can answer each quiz question and advance through the quiz
 - [x] **QUIZ-03**: User sees their score when the quiz ends
-- [ ] **QUIZ-04**: User can review the questions they got wrong, with the correct answers shown
+- [x] **QUIZ-04**: User can review the questions they got wrong, with the correct answers shown
 
 ### Mock Exam
 
@@ -93,7 +93,7 @@ Which phases cover which requirements. Populated during roadmap creation.
 | QUIZ-01 | Phase 5 | Complete |
 | QUIZ-02 | Phase 5 | Complete |
 | QUIZ-03 | Phase 5 | Complete |
-| QUIZ-04 | Phase 6 | Pending |
+| QUIZ-04 | Phase 6 | Complete |
 | EXAM-01 | Phase 7 | Pending |
 | EXAM-02 | Phase 7 | Pending |
 | EXAM-03 | Phase 7 | Pending |

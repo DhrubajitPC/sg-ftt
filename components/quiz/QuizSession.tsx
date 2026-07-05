@@ -84,6 +84,8 @@ export function QuizSession({
         onTryAgain={() => router.refresh()}
         attemptId={attemptId}
         allCorrect={score === questions.length}
+        examMode={topicSlug === "exam"}
+        passThreshold={45}
       />
     );
   }

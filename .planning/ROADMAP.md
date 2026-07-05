@@ -18,7 +18,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 3: Topic Browsing** - Learner can browse FTT topics and open a topic to see its study/practice options (completed 2026-07-04)
 - [x] **Phase 4: Flashcard Learning** - Learner can study a topic's flashcards, reveal answers, and mark known / not-known with marks persisted (completed 2026-07-04)
 - [x] **Phase 5: Topic Quiz** - Learner can take a short per-topic multiple-choice quiz and see their score (completed 2026-07-04)
-- [ ] **Phase 6: Quiz Mistake Review** - Learner can review the quiz questions they got wrong with correct answers shown
+- [x] **Phase 6: Quiz Mistake Review** - Learner can review the quiz questions they got wrong with correct answers shown (completed 2026-07-04)
 - [ ] **Phase 7: Mock Exam** - Learner can take a full-length mock exam from a generated question set and see a pass/fail score
 - [ ] **Phase 8: Exam Mistake Review** - Learner can review incorrect mock-exam answers with correct answers shown
 - [ ] **Phase 9: Progress & Weak Topics** - Quiz and exam attempts persist to history and the learner can see their weakest topics
@@ -175,7 +175,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 **Plans**: 0/1 plans executed
 
-- [ ] 06-01-PLAN.md
+- [x] 06-01-PLAN.md
 
 **UI hint**: yes
 
@@ -238,7 +238,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 →
 | 3. Topic Browsing | 3/3 | Complete    | 2026-07-04 |
 | 4. Flashcard Learning | 2/2 | Complete    | 2026-07-04 |
 | 5. Topic Quiz | 2/2 | Complete    | 2026-07-04 |
-| 6. Quiz Mistake Review | 0/1 | Planned    |  |
+| 6. Quiz Mistake Review | 1/1 | Complete    | 2026-07-04 |
 | 7. Mock Exam | 0/TBD | Not started | - |
 | 8. Exam Mistake Review | 0/TBD | Not started | - |
 | 9. Progress & Weak Topics | 0/TBD | Not started | - |

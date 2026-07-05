@@ -21,6 +21,8 @@ export type ScoreSummaryProps = {
   onTryAgain: () => void;
   attemptId?: number | null;
   allCorrect?: boolean;
+  examMode?: boolean;
+  passThreshold?: number;
 };
 
 export function ScoreSummary({
@@ -29,6 +31,8 @@ export function ScoreSummary({
   onTryAgain,
   attemptId,
   allCorrect,
+  examMode = false,
+  passThreshold = 45,
 }: ScoreSummaryProps) {
   return (
     <div className="text-center mt-12">
@@ -38,6 +42,11 @@ export function ScoreSummary({
         Quiz Complete
       </h2>
 
+      {examMode && (
+        <p className={`mt-2 text-lg font-bold ${score >= passThreshold ? "text-emerald-600" : "text-red-600"}`}>
+          {score >= passThreshold ? "PASSED" : "FAILED"}
+        </p>
+      )}
       <p className="text-base mt-2">
         <span className="text-base text-zinc-500">You got </span>
         <span className="text-emerald-600 font-semibold">{score}</span>

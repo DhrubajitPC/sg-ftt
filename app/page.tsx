@@ -11,12 +11,19 @@ export default function Home() {
       <p className="text-base text-zinc-600 dark:text-zinc-400 mt-3 max-w-lg text-center">
         Study flashcards and test your knowledge across all FTT topics.
       </p>
-      <div className="mt-8">
+      <div className="mt-8 flex gap-4">
         <Button
           render={<Link href="/topics" />}
           className="bg-blue-600 hover:bg-blue-700 text-white"
         >
           Browse Topics
+        </Button>
+        <Button
+          render={<Link href="/exam" />}
+          variant="outline"
+          className="border-blue-600 text-blue-600 hover:bg-blue-50"
+        >
+          Mock Exam
         </Button>
       </div>
       <ul className="mt-12 text-sm text-zinc-500 dark:text-zinc-400 space-y-2 text-center">
