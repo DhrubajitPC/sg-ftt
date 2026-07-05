@@ -6,6 +6,7 @@ export type ExamQuestion = {
   id: number;
   slug: string;
   stem: string;
+  imageRef: string | null;
   options: { id: number; letter: string; text: string; isCorrect: boolean }[];
 };
 
@@ -26,6 +27,7 @@ export async function getExamQuestions(): Promise<ExamQuestion[]> {
       id: questions.id,
       slug: questions.slug,
       stem: questions.stem,
+      imageRef: questions.imageRef,
     })
     .from(questions)
     .where(inArray(questions.id, ids));
@@ -56,6 +58,7 @@ export async function getExamQuestions(): Promise<ExamQuestion[]> {
     id: q.id,
     slug: q.slug,
     stem: q.stem,
+    imageRef: q.imageRef,
     options: oMap.get(q.id) ?? [],
   }));
 }

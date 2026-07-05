@@ -105,6 +105,7 @@ export function QuizSession({
       </div>
       <QuestionCard
         stem={q.stem}
+        imageRef={q.imageRef}
         options={q.options}
         selectedOptionId={selected}
         onSelect={select}

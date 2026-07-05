@@ -45,6 +45,7 @@ export type QuizOption = {
  * - `options`: the set of answer options for this question (typically 3).
  */
 export type QuizQuestion = {
+  imageRef: string | null;
   id: number;
   stem: string;
   options: QuizOption[];
@@ -90,6 +91,7 @@ export async function getQuizQuestionsByTopicSlug(
     .select({
       id: questions.id,
       stem: questions.stem,
+      imageRef: questions.imageRef,
       optionId: questionOptions.id,
       letter: questionOptions.letter,
       text: questionOptions.text,
@@ -107,7 +109,7 @@ export async function getQuizQuestionsByTopicSlug(
     let question = questionMap.get(row.id);
 
     if (!question) {
-      question = { id: row.id, stem: row.stem, options: [] };
+      question = { id: row.id, stem: row.stem, imageRef: row.imageRef, options: [] };
       questionMap.set(row.id, question);
     }
 

@@ -24,6 +24,7 @@ export type QuestionCardOption = {
 
 export type QuestionCardProps = {
   stem: string;
+  imageRef?: string | null;
   options: QuestionCardOption[];
   selectedOptionId: number | null;
   onSelect: (optionId: number) => void;
@@ -32,6 +33,7 @@ export type QuestionCardProps = {
 
 export function QuestionCard({
   stem,
+  imageRef,
   options,
   selectedOptionId,
   onSelect,
@@ -39,7 +41,17 @@ export function QuestionCard({
 }: QuestionCardProps) {
   return (
     <div className="w-full">
-      <p className="text-base text-zinc-950 dark:text-zinc-50 mb-6">{stem}</p>
+      <p className="text-base text-zinc-950 dark:text-zinc-50 mb-4">{stem}</p>
+
+      {imageRef && (
+        <div className="mb-4">
+          <img
+            src={`/questions/${imageRef}`}
+            alt="Question reference image"
+            className="max-w-full h-auto rounded-lg border border-zinc-200"
+          />
+        </div>
+      )}
 
       <div className="flex flex-col gap-3">
         {options.map((option) => {
