@@ -42,8 +42,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Review & Progress
 
-- [ ] **PROG-01**: Quiz and mock-exam attempts are persisted to an attempt history
-- [ ] **PROG-02**: User can see which topics they are weakest in, based on past quiz/exam performance
+- [x] **PROG-01**: Quiz and mock-exam attempts are persisted to an attempt history
+- [x] **PROG-02**: User can see which topics they are weakest in, based on past quiz/exam performance
 
 ## v2 Requirements
 
@@ -98,8 +98,8 @@ Which phases cover which requirements. Populated during roadmap creation.
 | EXAM-02 | Phase 7 | Complete |
 | EXAM-03 | Phase 7 | Complete |
 | EXAM-04 | Phase 8 | Complete |
-| PROG-01 | Phase 9 | Pending |
-| PROG-02 | Phase 9 | Pending |
+| PROG-01 | Phase 9 | Complete |
+| PROG-02 | Phase 9 | Complete |
 
 **Coverage:**
 

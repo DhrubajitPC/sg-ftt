@@ -1,6 +1,6 @@
-import { db } from "@/lib/db/client";
-import { topics, questions, examAttemptAnswers } from "@/lib/db/schema";
 import { eq, sql } from "drizzle-orm";
+import { db } from "@/lib/db/client";
+import { examAttemptAnswers, questions, topics } from "@/lib/db/schema";
 
 export type TopicStat = {
   slug: string;

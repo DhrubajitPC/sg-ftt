@@ -1,5 +1,5 @@
-import { getProgressStats } from "@/lib/db/queries/progress";
 import Link from "next/link";
+import { getProgressStats } from "@/lib/db/queries/progress";
 
 export default async function ProgressPage() {
   const stats = await getProgressStats();
