@@ -23,6 +23,7 @@ export type ScoreSummaryProps = {
   allCorrect?: boolean;
   examMode?: boolean;
   passThreshold?: number;
+  reviewHref?: string;
 };
 
 export function ScoreSummary({
@@ -33,6 +34,7 @@ export function ScoreSummary({
   allCorrect,
   examMode = false,
   passThreshold = 45,
+  reviewHref,
 }: ScoreSummaryProps) {
   return (
     <div className="text-center mt-12">
@@ -63,7 +65,7 @@ export function ScoreSummary({
         </p>
       ) : attemptId ? (
         <Link
-          href={`review`}
+          href={reviewHref ?? `review`}
           className="mt-4 inline-block text-blue-600 hover:underline text-sm"
         >
           Review Mistakes →

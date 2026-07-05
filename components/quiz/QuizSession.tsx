@@ -86,6 +86,11 @@ export function QuizSession({
         allCorrect={score === questions.length}
         examMode={topicSlug === "exam"}
         passThreshold={45}
+        reviewHref={
+          topicSlug === "exam"
+            ? `/exam/review/${attemptId}`
+            : `/topics/${topicSlug}/quiz/${attemptId}/review`
+        }
       />
     );
   }
