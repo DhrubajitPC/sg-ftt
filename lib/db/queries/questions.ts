@@ -109,7 +109,12 @@ export async function getQuizQuestionsByTopicSlug(
     let question = questionMap.get(row.id);
 
     if (!question) {
-      question = { id: row.id, stem: row.stem, imageRef: row.imageRef, options: [] };
+      question = {
+        id: row.id,
+        stem: row.stem,
+        imageRef: row.imageRef,
+        options: [],
+      };
       questionMap.set(row.id, question);
     }
 

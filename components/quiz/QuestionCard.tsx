@@ -47,7 +47,7 @@ export function QuestionCard({
         <div className="mb-4">
           <img
             src={`/questions/${imageRef}`}
-            alt="Question reference image"
+            alt="Question reference visual"
             className="max-w-full h-auto rounded-lg border border-zinc-200"
           />
         </div>
