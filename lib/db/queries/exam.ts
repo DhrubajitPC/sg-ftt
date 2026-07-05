@@ -44,14 +44,12 @@ export async function getExamQuestions(): Promise<ExamQuestion[]> {
   const oMap = new Map<number, ExamQuestion["options"]>();
   for (const r of oRows) {
     if (!oMap.has(r.questionId)) oMap.set(r.questionId, []);
-    oMap
-      .get(r.questionId)!
-      .push({
-        id: r.id,
-        letter: r.letter,
-        text: r.text,
-        isCorrect: r.isCorrect,
-      });
+    oMap.get(r.questionId)!.push({
+      id: r.id,
+      letter: r.letter,
+      text: r.text,
+      isCorrect: r.isCorrect,
+    });
   }
 
   return qRows.map((q) => ({
