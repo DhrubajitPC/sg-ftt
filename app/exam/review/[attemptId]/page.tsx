@@ -1,6 +1,6 @@
-import { getAttemptMistakes } from "@/lib/db/queries/attempts";
+import { CheckCircle2, X } from "lucide-react";
 import Link from "next/link";
-import { X, CheckCircle2 } from "lucide-react";
+import { getAttemptMistakes } from "@/lib/db/queries/attempts";
 
 export default async function ExamReviewPage({
   params,
