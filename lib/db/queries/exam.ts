@@ -1,4 +1,4 @@
-import { eq, sql } from "drizzle-orm";
+import { inArray, sql } from "drizzle-orm";
 import { db } from "@/lib/db/client";
 import { questionOptions, questions } from "@/lib/db/schema";
 
@@ -10,37 +10,54 @@ export type ExamQuestion = {
 };
 
 export async function getExamQuestions(): Promise<ExamQuestion[]> {
-  const allRows = await db
+  // Step 1: Pick 50 random question IDs
+  const picked = await db
+    .select({ id: questions.id })
+    .from(questions)
+    .orderBy(sql`RANDOM()`)
+    .limit(50);
+
+  const ids = picked.map((r) => r.id);
+  if (ids.length === 0) return [];
+
+  // Step 2: Fetch those questions with their options
+  const qRows = await db
     .select({
-      qId: questions.id,
-      qSlug: questions.slug,
-      qStem: questions.stem,
-      oId: questionOptions.id,
-      oLetter: questionOptions.letter,
-      oText: questionOptions.text,
-      oIsCorrect: questionOptions.isCorrect,
+      id: questions.id,
+      slug: questions.slug,
+      stem: questions.stem,
     })
     .from(questions)
-    .innerJoin(questionOptions, eq(questions.id, questionOptions.questionId))
-    .orderBy(sql`RANDOM()`)
-    .limit(150);
+    .where(inArray(questions.id, ids));
 
-  const map = new Map<number, ExamQuestion>();
-  for (const row of allRows) {
-    if (map.size >= 50) break;
-    if (!map.has(row.qId))
-      map.set(row.qId, {
-        id: row.qId,
-        slug: row.qSlug,
-        stem: row.qStem,
-        options: [],
+  const oRows = await db
+    .select({
+      questionId: questionOptions.questionId,
+      id: questionOptions.id,
+      letter: questionOptions.letter,
+      text: questionOptions.text,
+      isCorrect: questionOptions.isCorrect,
+    })
+    .from(questionOptions)
+    .where(inArray(questionOptions.questionId, ids));
+
+  const oMap = new Map<number, ExamQuestion["options"]>();
+  for (const r of oRows) {
+    if (!oMap.has(r.questionId)) oMap.set(r.questionId, []);
+    oMap
+      .get(r.questionId)!
+      .push({
+        id: r.id,
+        letter: r.letter,
+        text: r.text,
+        isCorrect: r.isCorrect,
       });
-    map.get(row.qId)!.options.push({
-      id: row.oId,
-      letter: row.oLetter,
-      text: row.oText,
-      isCorrect: row.oIsCorrect,
-    });
   }
-  return [...map.values()];
+
+  return qRows.map((q) => ({
+    id: q.id,
+    slug: q.slug,
+    stem: q.stem,
+    options: oMap.get(q.id) ?? [],
+  }));
 }
