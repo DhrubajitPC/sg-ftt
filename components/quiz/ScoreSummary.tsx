@@ -43,7 +43,9 @@ export function ScoreSummary({
       </h2>
 
       {examMode && (
-        <p className={`mt-2 text-lg font-bold ${score >= passThreshold ? "text-emerald-600" : "text-red-600"}`}>
+        <p
+          className={`mt-2 text-lg font-bold ${score >= passThreshold ? "text-emerald-600" : "text-red-600"}`}
+        >
           {score >= passThreshold ? "PASSED" : "FAILED"}
         </p>
       )}
