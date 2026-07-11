@@ -30,7 +30,7 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 Phase: 9
 Plan: Not started
 Status: Ready to execute
-Last activity: 2026-07-05 — Phase 9 complete
+Last activity: 2026-07-11 - Completed quick task 260711-l8j: In the quiz UI, when the user selects an incorrect answer, also highlight the correct answer so they can see what the right choice was
 
 Progress: [████████░░] 84%
 
@@ -104,6 +104,12 @@ None yet.
 - [Phase 03-01]: Use countDistinct() from drizzle-orm/sql/functions/aggregate instead of raw sql template for type-safe COUNT(DISTINCT)
 - [Phase 03-01]: Keep vitest environment: "node" as default; per-file // @vitest-environment jsdom pragma for browser-component tests
 - [Phase 03-01]: tw-animate-css verified as legitimate package (wombosvideo maintainer, GitHub repo, npm registry)
+
+### Quick Tasks Completed
+
+| # | Description | Date | Commit | Directory |
+|---|-------------|------|--------|-----------|
+| 260711-l8j | In the quiz UI, when the user selects an incorrect answer, also highlight the correct answer so they can see what the right choice was | 2026-07-11 | 9b24c88 | [260711-l8j-in-the-quiz-ui-when-the-user-selects-an-](./quick/260711-l8j-in-the-quiz-ui-when-the-user-selects-an-/) |
 
 ## Deferred Items
 
