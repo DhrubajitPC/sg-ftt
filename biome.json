@@ -14,7 +14,9 @@
       "!dist",
       "!build",
       "!drizzle",
-      "!public/questions"
+      "!public/questions",
+      "!.claude",
+      "!.impeccable"
     ]
   },
   "formatter": {

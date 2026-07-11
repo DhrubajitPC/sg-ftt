@@ -29,12 +29,12 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-white dark:bg-zinc-950">
-        <header className="border-b border-zinc-200 dark:border-zinc-800">
+      <body className="min-h-full flex flex-col bg-background">
+        <header className="border-b border-zinc-200">
           <nav className="mx-auto flex max-w-4xl items-center px-6 py-4">
             <Link
               href="/"
-              className="text-lg font-semibold text-zinc-950 hover:text-blue-600 dark:text-zinc-50 dark:hover:text-blue-400"
+              className="rounded-sm text-lg font-semibold text-zinc-950 transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
               SG-FTT
             </Link>

@@ -6,7 +6,6 @@
       "slug": "ftt_p7_q01",
       "topicSlug": "driving-in-traffic",
       "stem": "When driving pass a line of parked vehicles on the side of the road, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q01.jpg",
       "options": [
         {
           "letter": "A",
@@ -29,7 +28,6 @@
       "slug": "ftt_p7_q02",
       "topicSlug": "driving-in-traffic",
       "stem": "When passing every side road, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q02.jpg",
       "options": [
         {
           "letter": "A",
@@ -41,17 +39,28 @@
           "text": "Check before driving pass them.",
           "isCorrect": true
         },
-        { "letter": "C", "text": "Accelerate pass them.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Accelerate pass them.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q03",
       "topicSlug": "driving-in-traffic",
       "stem": "When passing minor roads joining from the left and right, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q03.jpg",
       "options": [
-        { "letter": "A", "text": "Speed up.", "isCorrect": false },
-        { "letter": "B", "text": "Drive at normal speed.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Speed up.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive at normal speed.",
+          "isCorrect": false
+        },
         {
           "letter": "C",
           "text": "Ease off the accelerator.",
@@ -63,7 +72,6 @@
       "slug": "ftt_p7_q04",
       "topicSlug": "basic-driving-techniques",
       "stem": "When your vehicle pulled strongly to one side while driving, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q04.jpg",
       "options": [
         {
           "letter": "A",
@@ -86,7 +94,6 @@
       "slug": "ftt_p7_q05",
       "topicSlug": "basic-driving-techniques",
       "stem": "Which statement about steering is true?",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q05.jpg",
       "options": [
         {
           "letter": "A",
@@ -109,7 +116,6 @@
       "slug": "ftt_p7_q06",
       "topicSlug": "courteous-driving",
       "stem": "What should you use the horn for?",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q06.jpg",
       "options": [
         {
           "letter": "A",
@@ -132,14 +138,17 @@
       "slug": "ftt_p7_q07",
       "topicSlug": "driving-in-traffic",
       "stem": "Are you permitted to make a U-turn at traffic lights?",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q07.jpg",
       "options": [
         {
           "letter": "A",
           "text": "No, unless there is a U-turn permitted sign at the intersection.",
           "isCorrect": true
         },
-        { "letter": "B", "text": "Yes, at all times.", "isCorrect": false },
+        {
+          "letter": "B",
+          "text": "Yes, at all times.",
+          "isCorrect": false
+        },
         {
           "letter": "C",
           "text": "Yes, if there is no danger of colliding with another vehicle.",
@@ -151,7 +160,6 @@
       "slug": "ftt_p7_q08",
       "topicSlug": "courteous-driving",
       "stem": "When the car from the side road does not give way to you, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q08.jpg",
       "options": [
         {
           "letter": "A",
@@ -174,7 +182,6 @@
       "slug": "ftt_p7_q09",
       "topicSlug": "driving-in-traffic",
       "stem": "When the oncoming car at the bend has gone across the centre white line on the road towards your direction, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q09.jpg",
       "options": [
         {
           "letter": "A",
@@ -197,18 +204,28 @@
       "slug": "ftt_p7_q10",
       "topicSlug": "traffic-enforcement-cameras",
       "stem": "If you failed to have a proper control of your vehicle, you could be charged for even though your blood alcohol content is below the legal limit.",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q10.jpg",
       "options": [
-        { "letter": "A", "text": "Careless driving.", "isCorrect": false },
-        { "letter": "B", "text": "Drink driving.", "isCorrect": true },
-        { "letter": "C", "text": "Reckless driving.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Careless driving.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drink driving.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Reckless driving.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q11",
       "topicSlug": "basic-driving-techniques",
       "stem": "Before changing lanes, you should check your blind spots by",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q11.jpg",
       "options": [
         {
           "letter": "A",
@@ -231,18 +248,28 @@
       "slug": "ftt_p7_q12",
       "topicSlug": "basic-driving-techniques",
       "stem": "The 'two-second rule' is used in normal driving situation at",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q12.jpg",
       "options": [
-        { "letter": "A", "text": "Certain speed only.", "isCorrect": false },
-        { "letter": "B", "text": "All speed.", "isCorrect": true },
-        { "letter": "C", "text": "Fixed speed only.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Certain speed only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "All speed.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Fixed speed only.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q13",
       "topicSlug": "the-driving-test",
       "stem": "A new driver's licence will be revoked on accumulation of 13 demerit points",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q13.jpg",
       "options": [
         {
           "letter": "A",
@@ -265,7 +292,6 @@
       "slug": "ftt_p7_q14",
       "topicSlug": "driving-in-traffic",
       "stem": "What must you do when a police vehicle with its siren on is behind you?",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q14.jpg",
       "options": [
         {
           "letter": "A",
@@ -277,14 +303,17 @@
           "text": "Slow down and move to the side.",
           "isCorrect": true
         },
-        { "letter": "C", "text": "Speed up.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Speed up.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q15",
       "topicSlug": "driving-in-traffic",
       "stem": "One of the reasons for you to have an accident with the vehicle you are following is that you",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q15.jpg",
       "options": [
         {
           "letter": "A",
@@ -307,9 +336,12 @@
       "slug": "ftt_p7_q16",
       "topicSlug": "basic-driving-techniques",
       "stem": "If you are in doubt of the depth of flood water (whether passable to vehicles), you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q16.jpg",
       "options": [
-        { "letter": "A", "text": "Drive through slowly.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Drive through slowly.",
+          "isCorrect": false
+        },
         {
           "letter": "B",
           "text": "Drive through as quickly as possible.",
@@ -326,7 +358,6 @@
       "slug": "ftt_p7_q17",
       "topicSlug": "basic-driving-techniques",
       "stem": "When driving an automatic car, you would select a lower gear",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q17.jpg",
       "options": [
         {
           "letter": "A",
@@ -338,14 +369,17 @@
           "text": "To slow the car down in normal driving.",
           "isCorrect": false
         },
-        { "letter": "C", "text": "Before stopping.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Before stopping.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q18",
       "topicSlug": "driving-in-traffic",
       "stem": "When entering an expressway, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q18.jpg",
       "options": [
         {
           "letter": "A",
@@ -368,7 +402,6 @@
       "slug": "ftt_p7_q19",
       "topicSlug": "driving-in-traffic",
       "stem": "When joining the expressway, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q19.jpg",
       "options": [
         {
           "letter": "A",
@@ -391,14 +424,17 @@
       "slug": "ftt_p7_q20",
       "topicSlug": "courteous-driving",
       "stem": "Under what circumstances you may not follow the 'keep left rule'?",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q20.jpg",
       "options": [
         {
           "letter": "A",
           "text": "When travelling at the maximum speed limit of the road.",
           "isCorrect": false
         },
-        { "letter": "B", "text": "When traffic is light.", "isCorrect": false },
+        {
+          "letter": "B",
+          "text": "When traffic is light.",
+          "isCorrect": false
+        },
         {
           "letter": "C",
           "text": "When your path is obstructed.",
@@ -410,7 +446,6 @@
       "slug": "ftt_p7_q21",
       "topicSlug": "basic-driving-techniques",
       "stem": "Using engine brake when travelling down slope would prevent",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q21.jpg",
       "options": [
         {
           "letter": "A",
@@ -433,7 +468,6 @@
       "slug": "ftt_p7_q22",
       "topicSlug": "basic-driving-techniques",
       "stem": "We should use engine-brake when travelling downhill because",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q22.jpg",
       "options": [
         {
           "letter": "A",
@@ -456,7 +490,6 @@
       "slug": "ftt_p7_q23",
       "topicSlug": "vehicle-controls",
       "stem": "What is the correct footwork when changing from 2nd gear to 3rd gear?",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q23.jpg",
       "options": [
         {
           "letter": "A",
@@ -479,7 +512,6 @@
       "slug": "ftt_p7_q24",
       "topicSlug": "vehicle-controls",
       "stem": "Pushing the clutch pedal down",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q24.jpg",
       "options": [
         {
           "letter": "A",
@@ -491,17 +523,28 @@
           "text": "Engages the engine with the wheels.",
           "isCorrect": false
         },
-        { "letter": "C", "text": "Stalls the engine.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Stalls the engine.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q25",
       "topicSlug": "basic-driving-techniques",
       "stem": "To maintain a steady speed while negotiating a mild bend, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q25.jpg",
       "options": [
-        { "letter": "A", "text": "Apply half-clutch.", "isCorrect": false },
-        { "letter": "B", "text": "Apply brake lightly.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Apply half-clutch.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Apply brake lightly.",
+          "isCorrect": false
+        },
         {
           "letter": "C",
           "text": "Depress the accelerator pedal lightly.",
@@ -513,18 +556,28 @@
       "slug": "ftt_p7_q26",
       "topicSlug": "basic-driving-techniques",
       "stem": "When driving down a slope, you should use",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q26.jpg",
       "options": [
-        { "letter": "A", "text": "A lower gear.", "isCorrect": true },
-        { "letter": "B", "text": "Higher gear.", "isCorrect": false },
-        { "letter": "C", "text": "The neutral gear.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "A lower gear.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Higher gear.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "The neutral gear.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q27",
       "topicSlug": "basic-driving-techniques",
       "stem": "When driving down a steep slope",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q27.jpg",
       "options": [
         {
           "letter": "A",
@@ -547,7 +600,6 @@
       "slug": "ftt_p7_q28",
       "topicSlug": "courteous-driving",
       "stem": "When a motorcyclist tries to overtake you on the left, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q28.jpg",
       "options": [
         {
           "letter": "A",
@@ -570,14 +622,17 @@
       "slug": "ftt_p7_q29",
       "topicSlug": "basic-driving-techniques",
       "stem": "When reversing, good observation is important. You should look",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q29.jpg",
       "options": [
         {
           "letter": "A",
           "text": "At the kerb and the side.",
           "isCorrect": false
         },
-        { "letter": "B", "text": "Ahead and at the side.", "isCorrect": false },
+        {
+          "letter": "B",
+          "text": "Ahead and at the side.",
+          "isCorrect": false
+        },
         {
           "letter": "C",
           "text": "Through the rear windscreen, where your car is going.",
@@ -589,7 +644,6 @@
       "slug": "ftt_p7_q30",
       "topicSlug": "basic-driving-techniques",
       "stem": "When you are about to reverse, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q30.jpg",
       "options": [
         {
           "letter": "A",
@@ -612,33 +666,50 @@
       "slug": "ftt_p7_q31",
       "topicSlug": "vehicle-maintenance",
       "stem": "When a front tyre punctures, the vehicle will",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q31.jpg",
       "options": [
-        { "letter": "A", "text": "Stop suddenly.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Stop suddenly.",
+          "isCorrect": false
+        },
         {
           "letter": "B",
           "text": "Pull towards the side of the punctured tyre.",
           "isCorrect": true
         },
-        { "letter": "C", "text": "Move faster.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Move faster.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q32",
       "topicSlug": "basic-driving-techniques",
       "stem": "The higher the speed when negotiating a bend, the outward push of the centrifugal force will be",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q32.jpg",
       "options": [
-        { "letter": "A", "text": "Smaller.", "isCorrect": false },
-        { "letter": "B", "text": "Greater.", "isCorrect": true },
-        { "letter": "C", "text": "Unchanged.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Smaller.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Greater.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Unchanged.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q33",
       "topicSlug": "basic-driving-techniques",
       "stem": "The stopping distance of a vehicle comprises the",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q33.jpg",
       "options": [
         {
           "letter": "A",
@@ -661,7 +732,6 @@
       "slug": "ftt_p7_q34",
       "topicSlug": "basic-driving-techniques",
       "stem": "To brake safely on a wet road, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q34.jpg",
       "options": [
         {
           "letter": "A",
@@ -684,7 +754,6 @@
       "slug": "ftt_p7_q35",
       "topicSlug": "basic-driving-techniques",
       "stem": "When making an emergency stop, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q35.jpg",
       "options": [
         {
           "letter": "A",
@@ -707,18 +776,28 @@
       "slug": "ftt_p7_q36",
       "topicSlug": "basic-driving-techniques",
       "stem": "When driving at night, you should use",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q36.jpg",
       "options": [
-        { "letter": "A", "text": "Dipped headlight.", "isCorrect": true },
-        { "letter": "B", "text": "High beam.", "isCorrect": false },
-        { "letter": "C", "text": "Side lights only.", "isCorrect": false }
+        {
+          "letter": "A",
+          "text": "Dipped headlight.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "High beam.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Side lights only.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q37",
       "topicSlug": "courteous-driving",
       "stem": "When you see a child standing beside the road, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q37.jpg",
       "options": [
         {
           "letter": "A",
@@ -741,7 +820,6 @@
       "slug": "ftt_p7_q38",
       "topicSlug": "driving-in-traffic",
       "stem": "When the amber traffic light is flashing continuously, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q38.jpg",
       "options": [
         {
           "letter": "A",
@@ -764,22 +842,28 @@
       "slug": "ftt_p7_q39",
       "topicSlug": "driving-in-traffic",
       "stem": "When the 'amber' traffic light signal is flashing, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q39.jpg",
       "options": [
-        { "letter": "A", "text": "Carry on driving.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Carry on driving.",
+          "isCorrect": false
+        },
         {
           "letter": "B",
           "text": "Slow down and look out for other vehicles before proceeding.",
           "isCorrect": true
         },
-        { "letter": "C", "text": "Call the police.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Call the police.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q40",
       "topicSlug": "courteous-driving",
       "stem": "When you approach a bus signalling to move off from a bus stop, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q40.jpg",
       "options": [
         {
           "letter": "A",
@@ -791,14 +875,17 @@
           "text": "Flash your headlights as you approach.",
           "isCorrect": false
         },
-        { "letter": "C", "text": "Allow it to pull away.", "isCorrect": true }
+        {
+          "letter": "C",
+          "text": "Allow it to pull away.",
+          "isCorrect": true
+        }
       ]
     },
     {
       "slug": "ftt_p7_q41",
       "topicSlug": "driving-in-traffic",
       "stem": "You are following a large lorry on a wet road. Spray makes it difficult to see, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q41.jpg",
       "options": [
         {
           "letter": "A",
@@ -821,7 +908,6 @@
       "slug": "ftt_p7_q42",
       "topicSlug": "courteous-driving",
       "stem": "When caught in a slow moving bumper to bumper rush hour traffic, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q42.jpg",
       "options": [
         {
           "letter": "A",
@@ -844,7 +930,6 @@
       "slug": "ftt_p7_q43",
       "topicSlug": "vehicle-maintenance",
       "stem": "The brake system within a vehicle",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q43.jpg",
       "options": [
         {
           "letter": "A",
@@ -856,21 +941,28 @@
           "text": "May be ignored as long as the vehicle stops safely.",
           "isCorrect": false
         },
-        { "letter": "C", "text": "Neither of these.", "isCorrect": true }
+        {
+          "letter": "C",
+          "text": "Neither of these.",
+          "isCorrect": true
+        }
       ]
     },
     {
       "slug": "ftt_p7_q44",
       "topicSlug": "basic-driving-techniques",
       "stem": "In order to prevent skidding when stopping your vehicle on a wet road, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q44.jpg",
       "options": [
         {
           "letter": "A",
           "text": "Use your brakes gently and early.",
           "isCorrect": true
         },
-        { "letter": "B", "text": "Brake harder.", "isCorrect": false },
+        {
+          "letter": "B",
+          "text": "Brake harder.",
+          "isCorrect": false
+        },
         {
           "letter": "C",
           "text": "Apply both the handbrake and foot brake together.",
@@ -882,7 +974,6 @@
       "slug": "ftt_p7_q45",
       "topicSlug": "basic-driving-techniques",
       "stem": "To prevent skidding when stopping your vehicle on a wet road, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q45.jpg",
       "options": [
         {
           "letter": "A",
@@ -905,24 +996,34 @@
       "slug": "ftt_p7_q46",
       "topicSlug": "courteous-driving",
       "stem": "When you have caused inconvenience to others, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q46.jpg",
       "options": [
         {
           "letter": "A",
           "text": "Just carry on driving as if nothing have happened.",
           "isCorrect": false
         },
-        { "letter": "B", "text": "Indicate you are sorry.", "isCorrect": true },
-        { "letter": "C", "text": "Speed off quickly.", "isCorrect": false }
+        {
+          "letter": "B",
+          "text": "Indicate you are sorry.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Speed off quickly.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q47",
       "topicSlug": "driving-in-traffic",
       "stem": "If your vehicle broke down on the expressway, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q47.jpg",
       "options": [
-        { "letter": "A", "text": "Fix it on the spot.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Fix it on the spot.",
+          "isCorrect": false
+        },
         {
           "letter": "B",
           "text": "Move it to the extreme right lane.",
@@ -939,22 +1040,28 @@
       "slug": "ftt_p7_q48",
       "topicSlug": "courteous-driving",
       "stem": "When you see a young cyclist in front, you should",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q48.jpg",
       "options": [
-        { "letter": "A", "text": "Ride past it quickly.", "isCorrect": false },
+        {
+          "letter": "A",
+          "text": "Ride past it quickly.",
+          "isCorrect": false
+        },
         {
           "letter": "B",
           "text": "Slow down and be prepared to stop.",
           "isCorrect": true
         },
-        { "letter": "C", "text": "Maintain normal speed.", "isCorrect": false }
+        {
+          "letter": "C",
+          "text": "Maintain normal speed.",
+          "isCorrect": false
+        }
       ]
     },
     {
       "slug": "ftt_p7_q49",
       "topicSlug": "basic-driving-techniques",
       "stem": "How should you signal when you want to stop just after a side road to the left?",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q49.jpg",
       "options": [
         {
           "letter": "A",
@@ -977,7 +1084,6 @@
       "slug": "ftt_p7_q50",
       "topicSlug": "vehicle-controls",
       "stem": "When in the car, you should ensure that the handbrake is on",
-      "imageRef": "FTT/FTT Test 7/FTT_E_P7_Q50.jpg",
       "options": [
         {
           "letter": "A",

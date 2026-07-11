@@ -1,5 +1,13 @@
 # SG-FTT Product Overview
 
+## Register
+
+product
+
+## Platform
+
+web
+
 ## Purpose
 
 SG-FTT is a web application for helping learners prepare for the Singapore Final Theory Test (FTT) through flashcards, topic-based quizzes, and mock exams.
@@ -57,4 +65,24 @@ V1 is considered successful if a user can:
 * complete a topic quiz
 * complete a mock exam
 * review their mistakes and scores
+
+## Brand Personality
+
+Calm, focused, confident. The interface stays quiet so attention stays on the current question or card. Voice is plain, direct, and unhurried. Feedback is factual and steady: a wrong answer is information, not a setback. Progress is shown plainly, never celebrated loudly.
+
+## Anti-references
+
+* Gamified Duolingo-style learning apps: no mascots, confetti, XP, streak-pressure mechanics, or cartoon energy. Motivation comes from visible mastery, not game loops.
+
+## Design Principles
+
+1. **The question is the interface.** During a study or quiz session, the current card or question owns the screen; navigation and chrome recede.
+2. **Wrong answers are the product.** Mistake review is where learning happens — review flows get first-class design attention, never bolted on.
+3. **One tap from studying.** Minimal ceremony between opening the app and the first card; frequent short sessions are the usage model.
+4. **Progress without pressure.** Show mastery and weak topics plainly and honestly; no guilt loops or streak anxiety.
+5. **Earned familiarity.** Standard affordances users already know from good tools; consistency over novelty.
+
+## Accessibility & Inclusion
+
+No formal WCAG commitment for V1. Follow good defaults as a craft baseline: readable body-text contrast (≥4.5:1), visible focus states, reduced-motion alternatives for animations, comfortable touch targets for phone study sessions, and never encoding right/wrong by color alone.
 

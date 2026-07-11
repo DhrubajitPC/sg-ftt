@@ -1,6 +1,10 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
+
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { QuizSession } from "@/components/quiz/QuizSession";
 import { getQuizQuestionsByTopicSlug } from "@/lib/db/queries/questions";
+import { getTopicBySlug } from "@/lib/db/queries/topics";
 
 export default async function QuizPage({
   params,
@@ -8,43 +12,48 @@ export default async function QuizPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const questions = await getQuizQuestionsByTopicSlug(slug);
-  if (questions.length === 0) {
-    return (
-      <div className="mx-auto max-w-2xl py-16 text-center">
-        <h2 className="text-xl font-semibold text-zinc-950">
-          No Questions Yet
-        </h2>
-        <p className="mt-2 text-base text-zinc-500">
-          This topic has no quiz questions available.
-        </p>
-        <Link
-          href={`/topics/${slug}`}
-          className="mt-6 inline-block text-sm text-blue-600 hover:underline"
-        >
-          Back to Topic
-        </Link>
-      </div>
-    );
+  const [topic, questions] = await Promise.all([
+    getTopicBySlug(slug),
+    getQuizQuestionsByTopicSlug(slug),
+  ]);
+
+  if (!topic) {
+    notFound();
   }
+
   return (
-    <div className="mx-auto max-w-4xl px-4 py-8">
-      <nav className="mb-6 text-sm text-zinc-500">
-        <Link href="/" className="hover:text-zinc-700">
-          Home
-        </Link>
-        <span className="mx-2">/</span>
-        <Link href="/topics" className="hover:text-zinc-700">
-          Topics
-        </Link>
-        <span className="mx-2">/</span>
-        <Link href={`/topics/${slug}`} className="hover:text-zinc-700">
-          {slug}
-        </Link>
-        <span className="mx-2">/</span>
-        <span className="text-zinc-900">Quiz</span>
-      </nav>
-      <QuizSession questions={questions} topicSlug={slug} />
+    <div className="py-8">
+      <Breadcrumbs
+        items={[
+          { label: "Home", href: "/" },
+          { label: "Topics", href: "/topics" },
+          { label: topic.name, href: `/topics/${slug}` },
+          { label: "Quiz" },
+        ]}
+      />
+      {questions.length === 0 ? (
+        <div className="mt-16 text-center">
+          <h2 className="text-xl font-semibold text-zinc-950">
+            No Questions Yet
+          </h2>
+          <p className="mt-2 text-base text-zinc-500">
+            This topic has no quiz questions available.
+          </p>
+          <Link
+            href={`/topics/${slug}`}
+            className="mt-6 inline-block text-sm font-medium text-primary hover:underline"
+          >
+            Back to {topic.name}
+          </Link>
+        </div>
+      ) : (
+        <>
+          <h1 className="mb-6 text-3xl font-semibold text-zinc-950 text-balance">
+            {topic.name} Quiz
+          </h1>
+          <QuizSession questions={questions} topicSlug={slug} />
+        </>
+      )}
     </div>
   );
 }

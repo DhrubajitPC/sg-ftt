@@ -85,16 +85,14 @@ export function FlashcardSession({
   if (!studying && lastSession) {
     return (
       <div className="text-center mt-12">
-        <h2 className="text-xl font-semibold text-zinc-950 dark:text-zinc-50">
-          Last Session
-        </h2>
+        <h2 className="text-xl font-semibold text-zinc-950">Last Session</h2>
         <p className="text-base mt-2">
           You studied {lastSession.total} cards —{" "}
           <span className="text-emerald-600 font-semibold">
             {lastSession.knownCount}
           </span>{" "}
           known,{" "}
-          <span className="text-zinc-950 dark:text-zinc-50 font-semibold">
+          <span className="text-zinc-950 font-semibold">
             {lastSession.unknownCount}
           </span>{" "}
           unknown.
@@ -143,7 +141,7 @@ export function FlashcardSession({
 
   return (
     <div>
-      <p className="text-sm text-zinc-500 dark:text-zinc-400 text-center mb-4">
+      <p className="text-sm text-zinc-500 text-center mb-4">
         Card {currentIndex + 1} of {cards.length}
       </p>
 
@@ -180,10 +178,7 @@ export function FlashcardSession({
       )}
 
       {saveError && (
-        <p
-          className="mt-2 text-center text-sm text-red-600 dark:text-red-400"
-          role="alert"
-        >
+        <p className="mt-2 text-center text-sm text-red-600" role="alert">
           {saveError}
         </p>
       )}

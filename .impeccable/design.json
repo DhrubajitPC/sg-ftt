@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-09T07:26:07Z",
+  "title": "Design System: SG-FTT",
+  "extensions": {
+    "colorMeta": {
+      "signal-blue": {
+        "role": "primary",
+        "displayName": "Signal Blue",
+        "canonical": "oklch(0.546 0.245 262.881)",
+        "tonalRamp": ["oklch(0.15 0.245 262.881)", "oklch(0.26 0.245 262.881)", "oklch(0.38 0.245 262.881)", "oklch(0.49 0.245 262.881)", "oklch(0.61 0.245 262.881)", "oklch(0.72 0.245 262.881)", "oklch(0.84 0.245 262.881)", "oklch(0.95 0.245 262.881)"]
+      },
+      "signal-blue-deep": {
+        "role": "primary",
+        "displayName": "Signal Blue Deep",
+        "canonical": "oklch(0.488 0.243 264.376)",
+        "tonalRamp": ["oklch(0.15 0.243 264.376)", "oklch(0.26 0.243 264.376)", "oklch(0.38 0.243 264.376)", "oklch(0.49 0.243 264.376)", "oklch(0.61 0.243 264.376)", "oklch(0.72 0.243 264.376)", "oklch(0.84 0.243 264.376)", "oklch(0.95 0.243 264.376)"]
+      },
+      "go-green": {
+        "role": "secondary",
+        "displayName": "Go Green",
+        "canonical": "oklch(0.596 0.145 163.225)",
+        "tonalRamp": ["oklch(0.15 0.145 163.225)", "oklch(0.26 0.145 163.225)", "oklch(0.38 0.145 163.225)", "oklch(0.49 0.145 163.225)", "oklch(0.61 0.145 163.225)", "oklch(0.72 0.145 163.225)", "oklch(0.84 0.145 163.225)", "oklch(0.95 0.145 163.225)"]
+      },
+      "go-green-deep": {
+        "role": "secondary",
+        "displayName": "Go Green Deep",
+        "canonical": "oklch(0.508 0.118 165.612)",
+        "tonalRamp": ["oklch(0.15 0.118 165.612)", "oklch(0.26 0.118 165.612)", "oklch(0.38 0.118 165.612)", "oklch(0.49 0.118 165.612)", "oklch(0.61 0.118 165.612)", "oklch(0.72 0.118 165.612)", "oklch(0.84 0.118 165.612)", "oklch(0.95 0.118 165.612)"]
+      },
+      "go-green-tint": {
+        "role": "secondary",
+        "displayName": "Go Green Tint",
+        "canonical": "oklch(0.979 0.021 166.113)",
+        "tonalRamp": ["oklch(0.15 0.021 166.113)", "oklch(0.26 0.021 166.113)", "oklch(0.38 0.021 166.113)", "oklch(0.49 0.021 166.113)", "oklch(0.61 0.021 166.113)", "oklch(0.72 0.021 166.113)", "oklch(0.84 0.021 166.113)", "oklch(0.95 0.021 166.113)"]
+      },
+      "stop-red": {
+        "role": "tertiary",
+        "displayName": "Stop Red",
+        "canonical": "oklch(0.577 0.245 27.325)",
+        "tonalRamp": ["oklch(0.15 0.245 27.325)", "oklch(0.26 0.245 27.325)", "oklch(0.38 0.245 27.325)", "oklch(0.49 0.245 27.325)", "oklch(0.61 0.245 27.325)", "oklch(0.72 0.245 27.325)", "oklch(0.84 0.245 27.325)", "oklch(0.95 0.245 27.325)"]
+      },
+      "stop-red-deep": {
+        "role": "tertiary",
+        "displayName": "Stop Red Deep",
+        "canonical": "oklch(0.505 0.213 27.518)",
+        "tonalRamp": ["oklch(0.15 0.213 27.518)", "oklch(0.26 0.213 27.518)", "oklch(0.38 0.213 27.518)", "oklch(0.49 0.213 27.518)", "oklch(0.61 0.213 27.518)", "oklch(0.72 0.213 27.518)", "oklch(0.84 0.213 27.518)", "oklch(0.95 0.213 27.518)"]
+      },
+      "stop-red-tint": {
+        "role": "tertiary",
+        "displayName": "Stop Red Tint",
+        "canonical": "oklch(0.971 0.013 17.38)",
+        "tonalRamp": ["oklch(0.15 0.013 17.38)", "oklch(0.26 0.013 17.38)", "oklch(0.38 0.013 17.38)", "oklch(0.49 0.013 17.38)", "oklch(0.61 0.013 17.38)", "oklch(0.72 0.013 17.38)", "oklch(0.84 0.013 17.38)", "oklch(0.95 0.013 17.38)"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(0.141 0.005 285.823)",
+        "tonalRamp": ["oklch(0.15 0.005 285.823)", "oklch(0.26 0.005 285.823)", "oklch(0.38 0.005 285.823)", "oklch(0.49 0.005 285.823)", "oklch(0.61 0.005 285.823)", "oklch(0.72 0.005 285.823)", "oklch(0.84 0.005 285.823)", "oklch(0.95 0.005 285.823)"]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "oklch(0.442 0.017 285.786)",
+        "tonalRamp": ["oklch(0.15 0.017 285.786)", "oklch(0.26 0.017 285.786)", "oklch(0.38 0.017 285.786)", "oklch(0.49 0.017 285.786)", "oklch(0.61 0.017 285.786)", "oklch(0.72 0.017 285.786)", "oklch(0.84 0.017 285.786)", "oklch(0.95 0.017 285.786)"]
+      },
+      "pencil": {
+        "role": "neutral",
+        "displayName": "Pencil",
+        "canonical": "oklch(0.552 0.016 285.938)",
+        "tonalRamp": ["oklch(0.15 0.016 285.938)", "oklch(0.26 0.016 285.938)", "oklch(0.38 0.016 285.938)", "oklch(0.49 0.016 285.938)", "oklch(0.61 0.016 285.938)", "oklch(0.72 0.016 285.938)", "oklch(0.84 0.016 285.938)", "oklch(0.95 0.016 285.938)"]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(0.92 0.004 286.32)",
+        "tonalRamp": ["oklch(0.15 0.004 286.32)", "oklch(0.26 0.004 286.32)", "oklch(0.38 0.004 286.32)", "oklch(0.49 0.004 286.32)", "oklch(0.61 0.004 286.32)", "oklch(0.72 0.004 286.32)", "oklch(0.84 0.004 286.32)", "oklch(0.95 0.004 286.32)"]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Chalk",
+        "canonical": "oklch(0.967 0.001 286.375)",
+        "tonalRamp": ["oklch(0.15 0.001 286.375)", "oklch(0.26 0.001 286.375)", "oklch(0.38 0.001 286.375)", "oklch(0.49 0.001 286.375)", "oklch(0.61 0.001 286.375)", "oklch(0.72 0.001 286.375)", "oklch(0.84 0.001 286.375)", "oklch(0.95 0.001 286.375)"]
+      },
+      "whisper": {
+        "role": "neutral",
+        "displayName": "Whisper",
+        "canonical": "oklch(0.985 0 0)",
+        "tonalRamp": ["oklch(0.15 0 0)", "oklch(0.26 0 0)", "oklch(0.38 0 0)", "oklch(0.49 0 0)", "oklch(0.61 0 0)", "oklch(0.72 0 0)", "oklch(0.84 0 0)", "oklch(0.95 0 0)"]
+      },
+      "desk-white": {
+        "role": "neutral",
+        "displayName": "Desk White",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": ["oklch(0.15 0 0)", "oklch(0.26 0 0)", "oklch(0.38 0 0)", "oklch(0.49 0 0)", "oklch(0.61 0 0)", "oklch(0.72 0 0)", "oklch(0.84 0 0)", "oklch(0.95 0 0)"]
+      }
+    },
+    "typographyMeta": {
+      "headline": { "displayName": "Headline", "purpose": "Page titles; one per screen." },
+      "title": { "displayName": "Title", "purpose": "Card titles — topic names, result headings." },
+      "body": { "displayName": "Body", "purpose": "Question stems, answer options, flashcard faces. The workhorse at 18px." },
+      "label": { "displayName": "Label", "purpose": "Buttons, links, metadata counts. Renders 16px — the scale runs one notch large." }
+    },
+    "shadows": [
+      { "name": "rest-hint", "value": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)", "purpose": "Resting state of clickable cards. Signals pressability, nothing more." },
+      { "name": "hover-lift", "value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)", "purpose": "Hover state of clickable cards. The full extent of elevation in this system." }
+    ],
+    "motion": [
+      { "name": "ease-standard", "value": "cubic-bezier(0.4, 0, 0.2, 1)", "purpose": "Default easing for all state transitions." },
+      { "name": "duration-state", "value": "150ms", "purpose": "Color, border, and shadow state changes. No choreography beyond this." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Signal Blue call to action; dips 1px on press.",
+      "html": "<button class=\"ds-btn-primary\">Browse Topics</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; height: 32px; padding: 0 10px; gap: 6px; background: oklch(0.546 0.245 262.881); color: #ffffff; font-family: Geist, system-ui, sans-serif; font-size: 1rem; font-weight: 500; white-space: nowrap; border: 1px solid transparent; border-radius: 10px; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4,0,0.2,1), transform 150ms cubic-bezier(0.4,0,0.2,1); } .ds-btn-primary:hover { background: oklch(0.488 0.243 264.376); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: none; border-color: oklch(0.623 0.214 259.815); box-shadow: 0 0 0 3px oklch(0.623 0.214 259.815 / 0.5); }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Quiet secondary action on a hairline border.",
+      "html": "<button class=\"ds-btn-outline\">Mock Exam</button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; height: 32px; padding: 0 10px; gap: 6px; background: #ffffff; color: oklch(0.141 0.005 285.823); font-family: Geist, system-ui, sans-serif; font-size: 1rem; font-weight: 500; white-space: nowrap; border: 1px solid oklch(0.92 0.004 286.32); border-radius: 10px; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4,0,0.2,1), transform 150ms cubic-bezier(0.4,0,0.2,1); } .ds-btn-outline:hover { background: oklch(0.967 0.001 286.375); } .ds-btn-outline:active { transform: translateY(1px); } .ds-btn-outline:focus-visible { outline: none; border-color: oklch(0.623 0.214 259.815); box-shadow: 0 0 0 3px oklch(0.623 0.214 259.815 / 0.5); }"
+    },
+    {
+      "name": "Option Row",
+      "kind": "custom",
+      "refersTo": "option-row",
+      "description": "Quiz answer row: letter badge + answer text. The signature component.",
+      "html": "<button class=\"ds-option-row\"><span class=\"ds-option-badge\">A</span><span class=\"ds-option-text\">Slow down and prepare to stop</span></button>",
+      "css": ".ds-option-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 16px; background: #ffffff; border: 1px solid oklch(0.92 0.004 286.32); border-radius: 10px; text-align: left; cursor: pointer; transition: border-color 150ms cubic-bezier(0.4,0,0.2,1), background-color 150ms cubic-bezier(0.4,0,0.2,1); } .ds-option-row:hover { border-color: oklch(0.871 0.006 286.286); background: oklch(0.985 0 0); } .ds-option-row:focus-visible { outline: none; box-shadow: 0 0 0 3px oklch(0.623 0.214 259.815 / 0.5); } .ds-option-badge { flex-shrink: 0; display: flex; align-items: center; justify-content: center; height: 24px; width: 24px; border-radius: 9999px; background: oklch(0.967 0.001 286.375); color: oklch(0.442 0.017 285.786); font-family: Geist, system-ui, sans-serif; font-size: 0.75rem; font-weight: 600; } .ds-option-text { flex: 1; font-family: Geist, system-ui, sans-serif; font-size: 1.125rem; color: oklch(0.141 0.005 285.823); }"
+    },
+    {
+      "name": "Option Row — Correct",
+      "kind": "custom",
+      "refersTo": "option-row-correct",
+      "description": "Go Green verdict: tinted row, filled badge, check icon. Icon + tint + text, never color alone.",
+      "html": "<button class=\"ds-option-correct\"><span class=\"ds-option-correct-badge\">A</span><span class=\"ds-option-correct-text\">Slow down and prepare to stop</span><svg class=\"ds-option-correct-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg></button>",
+      "css": ".ds-option-correct { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 16px; background: oklch(0.979 0.021 166.113); border: 1px solid oklch(0.596 0.145 163.225); border-radius: 10px; text-align: left; cursor: default; } .ds-option-correct-badge { flex-shrink: 0; display: flex; align-items: center; justify-content: center; height: 24px; width: 24px; border-radius: 9999px; background: oklch(0.596 0.145 163.225); color: #ffffff; font-family: Geist, system-ui, sans-serif; font-size: 0.75rem; font-weight: 600; } .ds-option-correct-text { flex: 1; font-family: Geist, system-ui, sans-serif; font-size: 1.125rem; color: oklch(0.508 0.118 165.612); } .ds-option-correct-icon { width: 16px; height: 16px; flex-shrink: 0; color: oklch(0.596 0.145 163.225); }"
+    },
+    {
+      "name": "Option Row — Incorrect",
+      "kind": "custom",
+      "refersTo": "option-row-incorrect",
+      "description": "Stop Red verdict: tinted row, filled badge, X icon.",
+      "html": "<button class=\"ds-option-incorrect\"><span class=\"ds-option-incorrect-badge\">C</span><span class=\"ds-option-incorrect-text\">Speed up to clear the junction</span><svg class=\"ds-option-incorrect-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button>",
+      "css": ".ds-option-incorrect { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 16px; background: oklch(0.971 0.013 17.38); border: 1px solid oklch(0.577 0.245 27.325); border-radius: 10px; text-align: left; cursor: default; } .ds-option-incorrect-badge { flex-shrink: 0; display: flex; align-items: center; justify-content: center; height: 24px; width: 24px; border-radius: 9999px; background: oklch(0.577 0.245 27.325); color: #ffffff; font-family: Geist, system-ui, sans-serif; font-size: 0.75rem; font-weight: 600; } .ds-option-incorrect-text { flex: 1; font-family: Geist, system-ui, sans-serif; font-size: 1.125rem; color: oklch(0.505 0.213 27.518); } .ds-option-incorrect-icon { width: 16px; height: 16px; flex-shrink: 0; color: oklch(0.577 0.245 27.325); }"
+    },
+    {
+      "name": "Topic Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Clickable topic tile: title, description, content counts. Flat at rest, lifts on hover.",
+      "html": "<a class=\"ds-topic-card\" href=\"#\"><h2 class=\"ds-topic-card-title\">Traffic Signals</h2><p class=\"ds-topic-card-desc\">Signals, signs, and markings that control right of way at junctions.</p><div class=\"ds-topic-card-meta\"><span class=\"ds-topic-card-count\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/></svg>12 flashcards</span><span class=\"ds-topic-card-count\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><path d=\"M12 17h.01\"/></svg>8 questions</span></div></a>",
+      "css": ".ds-topic-card { display: block; padding: 16px; background: #ffffff; border: 1px solid oklch(0.92 0.004 286.32); border-radius: 10px; box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1); text-decoration: none; transition: box-shadow 150ms cubic-bezier(0.4,0,0.2,1), border-color 150ms cubic-bezier(0.4,0,0.2,1); } .ds-topic-card:hover { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); border-color: oklch(0.809 0.105 251.813); } .ds-topic-card:focus-visible { outline: none; box-shadow: 0 0 0 3px oklch(0.623 0.214 259.815 / 0.5); } .ds-topic-card-title { font-family: Geist, system-ui, sans-serif; font-size: 1.5rem; font-weight: 600; line-height: 1.3; color: oklch(0.141 0.005 285.823); margin: 0; } .ds-topic-card-desc { font-family: Geist, system-ui, sans-serif; font-size: 1.125rem; line-height: 1.6; color: oklch(0.442 0.017 285.786); margin: 8px 0 0; } .ds-topic-card-meta { display: flex; gap: 16px; margin-top: 16px; } .ds-topic-card-count { display: inline-flex; align-items: center; gap: 4px; font-family: Geist, system-ui, sans-serif; font-size: 1rem; color: oklch(0.552 0.016 285.938); } .ds-topic-card-count svg { width: 14px; height: 14px; }"
+    },
+    {
+      "name": "Flashcard",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Centered study card; tap reveals the answer instantly, presses compress to 99%.",
+      "html": "<div class=\"ds-flashcard\"><p class=\"ds-flashcard-text\">What must you do when approaching an amber traffic light?</p></div>",
+      "css": ".ds-flashcard { max-width: 512px; min-height: 240px; display: flex; align-items: center; justify-content: center; padding: 32px 24px; background: #ffffff; border: 1px solid oklch(0.92 0.004 286.32); border-radius: 14px; box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1); cursor: pointer; transition: box-shadow 150ms cubic-bezier(0.4,0,0.2,1), transform 150ms cubic-bezier(0.4,0,0.2,1); } .ds-flashcard:hover { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); } .ds-flashcard:active { transform: scale(0.99); box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1); } .ds-flashcard-text { font-family: Geist, system-ui, sans-serif; font-size: 1.125rem; line-height: 1.6; color: oklch(0.141 0.005 285.823); text-align: center; margin: 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Study Hall",
+    "overview": "SG-FTT is a distraction-free desk. A learner sits down with one job — pass the Singapore Final Theory Test — and everything on screen either serves the current card or question, or recedes. The room is silent: a single centered column on plain white, hairline borders instead of boxes-in-boxes, one blue that only ever means \"act here\", and type set a full notch larger than framework defaults because study sessions are long and often held at arm's length on a phone. The system speaks the domain's own language for feedback: right and wrong are verdicts delivered in traffic vocabulary — Go Green and Stop Red — always paired with an icon so color is never the only channel. Feedback is factual and steady: a wrong answer is information, not a setback, and a finished quiz gets a plain score, never a celebration.",
+    "keyCharacteristics": [
+      "One quiet column on Desk White; the content column is the whole interface",
+      "One accent with one job: Signal Blue means \"act here\" (actions, links, focus)",
+      "Verdicts in traffic language: Go Green / Stop Red, always icon + tint + text together",
+      "Flat, hairline-bordered surfaces; shadow appears only as interaction feedback",
+      "Large unhurried type (18px body) in a single family, Geist",
+      "Motion is state feedback in ~150ms; no choreography, no ceremony"
+    ],
+    "rules": [
+      { "name": "The Signal Rule", "body": "Signal Blue is spent on exactly three things: primary actions, links, and focus indicators. Its scarcity is what makes \"act here\" legible at a glance. Decorative blue is forbidden.", "section": "colors" },
+      { "name": "The Verdict Rule", "body": "Go Green and Stop Red exist only as verdicts on an answer. They never decorate, never brand, and never appear alone: a verdict is always icon + tinted surface + text together, so color-blind learners get the same answer everyone else does.", "section": "colors" },
+      { "name": "The Reading Distance Rule", "body": "The whole type scale sits one notch larger than framework defaults (base is 18px, small is 16px) because learners study in long sessions on phones. Never reintroduce 12–14px UI text; the only exception is the 12px letter inside option badges, which is a glyph, not prose.", "section": "typography" },
+      { "name": "The Flat-at-Rest Rule", "body": "Shadows are a response, not a property. If an element isn't interactive, it has a border and no shadow. If a shadow is visible without a pointer nearby, something is wrong.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do spend Signal Blue on exactly three things: primary actions, links, focus rings. If it isn't actionable, it isn't blue.",
+      "Do deliver every verdict through three channels at once — icon + tinted surface + text. Never color alone.",
+      "Do keep body text at 1.125rem (18px) or larger, and metadata no lighter than Pencil (≈ #71717b) on white.",
+      "Do keep surfaces flat at rest: 1px Hairline borders define edges; shadows exist only as hover/press feedback on interactive cards.",
+      "Do give every press physical feedback: buttons dip 1px, cards compress to 99%.",
+      "Do keep state transitions to ~150ms color/shadow fades, with a prefers-reduced-motion instant alternative."
+    ],
+    "donts": [
+      "Don't drift toward \"gamified Duolingo-style learning apps: no mascots, confetti, XP, streak-pressure mechanics, or cartoon energy\" (PRODUCT.md, verbatim).",
+      "Don't celebrate. A finished quiz gets a plain factual score, one icon, and next steps. No fireworks, no trophies, no streak banners.",
+      "Don't add a fourth hue. The palette is complete: one action color, one verdict pair, zinc neutrals. A new color must earn a system-level role before it appears anywhere.",
+      "Don't hardcode new color utilities in components; route color through the token layer and reconcile --primary to Signal Blue rather than deepening the drift.",
+      "Don't use side-stripe borders (left/right accent stripes), gradient text, glassmorphism, or nested cards.",
+      "Don't choreograph. No orchestrated page entrances, no staggered section reveals, no flip animations on flashcards.",
+      "Audit test: if a screen would look at home in a mobile game — badges, streaks, bouncing characters — it has failed the Study Hall."
+    ]
+  }
+}

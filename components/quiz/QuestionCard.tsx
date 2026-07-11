@@ -41,7 +41,7 @@ export function QuestionCard({
 }: QuestionCardProps) {
   return (
     <div className="w-full">
-      <p className="text-base text-zinc-950 dark:text-zinc-50 mb-4">{stem}</p>
+      <p className="text-base text-zinc-950 mb-4">{stem}</p>
 
       {imageRef && (
         <div className="mb-4">
@@ -65,20 +65,18 @@ export function QuestionCard({
           if (showFeedback && isSelected) {
             // The selected option gets either correct or incorrect styling
             if (option.isCorrect) {
-              containerClasses +=
-                " border-emerald-600 bg-emerald-50 dark:border-emerald-400 dark:bg-emerald-950";
+              containerClasses += " border-emerald-600 bg-emerald-50";
             } else {
-              containerClasses +=
-                " border-red-600 bg-red-50 dark:border-red-400 dark:bg-red-950";
+              containerClasses += " border-red-600 bg-red-50";
             }
           } else if (showFeedback && !isSelected) {
             // Unselected options after selection are dimmed
             containerClasses +=
-              " border-zinc-200 dark:border-zinc-800 opacity-50 pointer-events-none";
+              " border-zinc-200 opacity-50 pointer-events-none";
           } else {
             // Default — no selection made yet
             containerClasses +=
-              " border-zinc-200 bg-white dark:bg-zinc-950 dark:border-zinc-800 cursor-pointer hover:border-zinc-300 hover:bg-zinc-50 dark:hover:border-zinc-700 dark:hover:bg-zinc-900 focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:outline-none";
+              " border-zinc-200 bg-white cursor-pointer hover:border-zinc-300 hover:bg-zinc-50 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:outline-none";
           }
 
           // Letter badge classes
@@ -92,8 +90,7 @@ export function QuestionCard({
               badgeClasses += " bg-red-600 text-white";
             }
           } else {
-            badgeClasses +=
-              " bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400";
+            badgeClasses += " bg-zinc-100 text-zinc-600";
           }
 
           // Option text classes
@@ -101,12 +98,12 @@ export function QuestionCard({
 
           if (showFeedback && isSelected) {
             if (option.isCorrect) {
-              textClasses += " text-emerald-700 dark:text-emerald-300";
+              textClasses += " text-emerald-700";
             } else {
-              textClasses += " text-red-700 dark:text-red-300";
+              textClasses += " text-red-700";
             }
           } else {
-            textClasses += " text-zinc-950 dark:text-zinc-50";
+            textClasses += " text-zinc-950";
           }
 
           return (

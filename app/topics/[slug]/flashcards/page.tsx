@@ -16,6 +16,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FlashcardSession } from "@/components/flashcards/FlashcardSession";
 import {
   getFlashcardSession,
@@ -42,43 +43,29 @@ export default async function FlashcardsPage({
   }
 
   return (
-    <div className="mx-auto max-w-4xl px-6 py-12">
-      {/* Breadcrumb bar */}
-      <nav className="mb-8 text-sm text-zinc-500 dark:text-zinc-400">
-        <Link
-          href="/"
-          className="text-blue-600 hover:underline dark:text-blue-400"
-        >
-          Home
-        </Link>
-        {" / "}
-        <Link
-          href="/topics"
-          className="text-blue-600 hover:underline dark:text-blue-400"
-        >
-          Topics
-        </Link>
-        {" / "}
-        <span className="text-zinc-700 dark:text-zinc-300">{topic.name}</span>
-        {" / "}
-        <span>Flashcards</span>
-      </nav>
+    <div className="py-8">
+      <Breadcrumbs
+        items={[
+          { label: "Home", href: "/" },
+          { label: "Topics", href: "/topics" },
+          { label: topic.name, href: `/topics/${slug}` },
+          { label: "Flashcards" },
+        ]}
+      />
 
-      <h1 className="text-3xl font-semibold text-zinc-950 dark:text-zinc-50">
-        Flashcards
-      </h1>
+      <h1 className="text-3xl font-semibold text-zinc-950">Flashcards</h1>
 
       {cards.length === 0 ? (
-        <div className="flex flex-col items-center justify-center min-h-[50vh]">
-          <h2 className="text-3xl font-semibold text-zinc-950 dark:text-zinc-50">
+        <div className="mt-16 text-center">
+          <h2 className="text-xl font-semibold text-zinc-950">
             No Flashcards Yet
           </h2>
-          <p className="mt-2 text-base text-zinc-500 dark:text-zinc-400">
+          <p className="mt-2 text-base text-zinc-500">
             This topic doesn&apos;t have any flashcards yet. Check back later.
           </p>
           <Link
             href={`/topics/${slug}`}
-            className="mt-4 text-sm text-blue-600 hover:underline dark:text-blue-400"
+            className="mt-6 inline-block text-sm font-medium text-primary hover:underline"
           >
             Back to {topic.name}
           </Link>

@@ -75,13 +75,27 @@ export function QuizSession({
     }
   }
 
+  // Reset local quiz state, then refresh so the server can deal a fresh
+  // question set — router.refresh() alone preserves client state and would
+  // leave the summary on screen.
+  function restart() {
+    setIdx(0);
+    setSelected(null);
+    setAnswers([]);
+    setPhase("answering");
+    setSaving(false);
+    setSaveError(null);
+    setAttemptId(null);
+    router.refresh();
+  }
+
   if (phase === "complete") {
     const { score } = calculateScore(answers);
     return (
       <ScoreSummary
         score={score}
         total={questions.length}
-        onTryAgain={() => router.refresh()}
+        onTryAgain={restart}
         attemptId={attemptId}
         allCorrect={score === questions.length}
         examMode={topicSlug === "exam"}
@@ -112,17 +126,13 @@ export function QuizSession({
         disabled={phase === "feedback" || saving}
       />
       {saveError && (
-        <p className="text-sm text-red-600">
+        <p className="text-sm text-red-600" role="alert">
           Failed to save results. {saveError}
         </p>
       )}
       {phase === "feedback" && (
         <div className="flex justify-end">
-          <Button
-            onClick={next}
-            disabled={saving}
-            className="bg-blue-600 hover:bg-blue-700 text-white"
-          >
+          <Button onClick={next} disabled={saving}>
             {isLast ? "See Results" : "Next"}
           </Button>
         </div>
