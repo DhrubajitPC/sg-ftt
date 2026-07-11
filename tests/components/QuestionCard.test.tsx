@@ -53,9 +53,7 @@ describe("QuestionCard", () => {
 
     // Icons travel with the verdict: Check on the correct option, X on the
     // wrong pick (color is never the only channel).
-    expect(
-      correctOption.querySelector("svg.lucide-check"),
-    ).not.toBeNull();
+    expect(correctOption.querySelector("svg.lucide-check")).not.toBeNull();
     expect(wrongPick.querySelector("svg.lucide-x")).not.toBeNull();
 
     // The remaining, irrelevant options stay dimmed and non-interactive.
