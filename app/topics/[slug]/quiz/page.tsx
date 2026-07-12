@@ -5,21 +5,26 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { QuizSession } from "@/components/quiz/QuizSession";
 import { getQuizQuestionsByTopicSlug } from "@/lib/db/queries/questions";
 import { getTopicBySlug } from "@/lib/db/queries/topics";
+import { resolveQuizLimit } from "@/lib/quiz/length";
 
 export default async function QuizPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
 }) {
   const { slug } = await params;
-  const [topic, questions] = await Promise.all([
-    getTopicBySlug(slug),
-    getQuizQuestionsByTopicSlug(slug),
-  ]);
+  const { length } = await searchParams;
+
+  const topic = await getTopicBySlug(slug);
 
   if (!topic) {
     notFound();
   }
+
+  const limit = resolveQuizLimit(length, topic.questionCount);
+  const questions = await getQuizQuestionsByTopicSlug(slug, limit);
 
   return (
     <div className="py-8">
