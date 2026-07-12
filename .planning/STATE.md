@@ -4,9 +4,9 @@ milestone: v1.0
 milestone_name: milestone
 current_phase: 9
 status: executing
-last_updated: "2026-07-05T08:07:47.057Z"
-last_activity: 2026-07-05
-last_activity_desc: Phase 9 complete
+last_updated: "2026-07-12T16:28:05.136Z"
+last_activity: 2026-07-11
+last_activity_desc: "Completed quick task 260711-l8j: In the quiz UI, when the user selects an incorrect answer, also highlight the correct answer so they can see what the right choice was"
 progress:
   total_phases: 9
   completed_phases: 7
@@ -30,7 +30,7 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 Phase: 9
 Plan: Not started
 Status: Ready to execute
-Last activity: 2026-07-11 - Completed quick task 260711-l8j: In the quiz UI, when the user selects an incorrect answer, also highlight the correct answer so they can see what the right choice was
+Last activity: 2026-07-13 - Completed quick task 260713-0i9: Allow taking all questions of a topic in a full-length quiz via ?length=full
 
 Progress: [████████░░] 84%
 
@@ -110,6 +110,7 @@ None yet.
 | # | Description | Date | Commit | Directory |
 |---|-------------|------|--------|-----------|
 | 260711-l8j | In the quiz UI, when the user selects an incorrect answer, also highlight the correct answer so they can see what the right choice was | 2026-07-11 | 9b24c88 | [260711-l8j-in-the-quiz-ui-when-the-user-selects-an-](./quick/260711-l8j-in-the-quiz-ui-when-the-user-selects-an-/) |
+| 260713-0i9 | Allow taking all questions of a topic in a full-length quiz via ?length=full | 2026-07-13 | d1327b8 | [260713-0i9-allow-taking-all-questions-of-a-topic-in](./quick/260713-0i9-allow-taking-all-questions-of-a-topic-in/) |
 
 ## Deferred Items
 
@@ -123,7 +124,7 @@ Items acknowledged and carried forward from previous milestone close:
 
 **Resume file:** .planning/phases/07-mock-exam/07-CONTEXT.md
 
-Last session: 2026-07-05T07:28:37.969Z
+Last session: 2026-07-12T16:28:05.117Z
 Stopped at:
 Phase 7 context gathered
 None
