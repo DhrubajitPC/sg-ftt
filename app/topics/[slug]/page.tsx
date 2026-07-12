@@ -65,6 +65,15 @@ export default async function TopicDetailPage({
         >
           Take Quiz
         </Button>
+        {topic.questionCount > 10 && (
+          <Button
+            variant="outline"
+            render={<Link href={`/topics/${topic.slug}/quiz?length=full`} />}
+            nativeButton={false}
+          >
+            Full quiz · all {topic.questionCount} questions
+          </Button>
+        )}
       </div>
     </div>
   );
