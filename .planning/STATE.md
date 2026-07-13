@@ -4,9 +4,9 @@ milestone: v1.0
 milestone_name: milestone
 current_phase: 9
 status: executing
-last_updated: "2026-07-12T16:28:05.136Z"
-last_activity: 2026-07-11
-last_activity_desc: "Completed quick task 260711-l8j: In the quiz UI, when the user selects an incorrect answer, also highlight the correct answer so they can see what the right choice was"
+last_updated: "2026-07-13T03:24:44.784Z"
+last_activity: 2026-07-13
+last_activity_desc: "Completed quick task 260713-0i9: Allow taking all questions of a topic in a full-length quiz via ?length=full"
 progress:
   total_phases: 9
   completed_phases: 7
@@ -30,7 +30,7 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 Phase: 9
 Plan: Not started
 Status: Ready to execute
-Last activity: 2026-07-13 - Completed quick task 260713-0i9: Allow taking all questions of a topic in a full-length quiz via ?length=full
+Last activity: 2026-07-13 - Completed quick task 260713-fbj: Topic-wise learning study view at /topics/[slug]/learn (notes + full question reference)
 
 Progress: [████████░░] 84%
 
@@ -90,6 +90,8 @@ Recent decisions affecting current work:
 - [Phase ?]: Use two-query approach for getFlashcardSession ordering — simpler to read, safe given small per-topic card counts (<50)
 - [Phase ?]: COUNT(*) FILTER (WHERE ...) for getLastSessionSummary — single-pass aggregation over raw sql template
 - [Phase ?]: Server Action returns error object instead of throwing — preserves Next.js 16 single-roundtrip RSC response pattern (RESEARCH.md Pitfall 5)
+- [Phase ?]: Used the-driving-test as the questions-only reference topic instead of light-goods-vehicles (0 questions in current seed data)
+- [Phase ?]: AnswerReference is a server component reusing QuizOption/QuizQuestion types; accessibility relies on visible text content instead of an ARIA overlay on static option rows
 
 ### Pending Todos
 
@@ -111,6 +113,7 @@ None yet.
 |---|-------------|------|--------|-----------|
 | 260711-l8j | In the quiz UI, when the user selects an incorrect answer, also highlight the correct answer so they can see what the right choice was | 2026-07-11 | 9b24c88 | [260711-l8j-in-the-quiz-ui-when-the-user-selects-an-](./quick/260711-l8j-in-the-quiz-ui-when-the-user-selects-an-/) |
 | 260713-0i9 | Allow taking all questions of a topic in a full-length quiz via ?length=full | 2026-07-13 | d1327b8 | [260713-0i9-allow-taking-all-questions-of-a-topic-in](./quick/260713-0i9-allow-taking-all-questions-of-a-topic-in/) |
+| 260713-fbj | Topic-wise learning study view at /topics/[slug]/learn — flashcard notes + full question reference | 2026-07-13 | 8161496 | [260713-fbj-introduce-topic-wise-learning-alongside-](./quick/260713-fbj-introduce-topic-wise-learning-alongside-/) |
 
 ## Deferred Items
 
@@ -124,7 +127,7 @@ Items acknowledged and carried forward from previous milestone close:
 
 **Resume file:** .planning/phases/07-mock-exam/07-CONTEXT.md
 
-Last session: 2026-07-12T16:28:05.117Z
+Last session: 2026-07-13T03:23:57.676Z
 Stopped at:
 Phase 7 context gathered
 None
