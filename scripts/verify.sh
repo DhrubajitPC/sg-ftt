@@ -5,11 +5,7 @@ echo "==> format/lint"
 pnpm biome check .
 
 echo "==> test"
-if [ -n "${DATABASE_URL:-}" ]; then
-  pnpm vitest run
-else
-  pnpm vitest run --passWithNoTests
-fi
+pnpm vitest run
 
 echo "==> build"
 pnpm build

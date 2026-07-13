@@ -13,7 +13,6 @@
       "!.next",
       "!dist",
       "!build",
-      "!drizzle",
       "!public/questions",
       "!.claude",
       "!.impeccable"

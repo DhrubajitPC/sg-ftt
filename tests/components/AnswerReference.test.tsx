@@ -3,7 +3,7 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { AnswerReference } from "@/components/learn/AnswerReference";
-import type { QuizOption } from "@/lib/db/queries/questions";
+import type { QuizOption } from "@/lib/content/types";
 
 // ---------------------------------------------------------------------------
 // Test data

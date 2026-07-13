@@ -2,18 +2,20 @@
 
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
-import type {
-  FlashcardSessionCard,
-  LastSessionSummary,
-} from "@/lib/db/queries/flashcards";
+import type { FlashcardSessionCard } from "@/lib/content/types";
 
-// Mock the Server Action module entirely.
-vi.mock("@/lib/actions/flashcards", () => ({
-  saveFlashcardMark: vi.fn().mockResolvedValue({ success: true }),
+// Mock the Dexie repository module entirely — the component no longer
+// imports a Server Action, so the mock target moves to lib/dexie/repository.
+// saveFlashcardMark now returns void (not { success: true }) on success.
+vi.mock("@/lib/dexie/repository", () => ({
+  saveFlashcardMark: vi.fn().mockResolvedValue(undefined),
 }));
 
-import { FlashcardSession } from "@/components/flashcards/FlashcardSession";
-import { saveFlashcardMark } from "@/lib/actions/flashcards";
+import {
+  FlashcardSession,
+  type LastSessionSummary,
+} from "@/components/flashcards/FlashcardSession";
+import { saveFlashcardMark } from "@/lib/dexie/repository";
 
 // ---------------------------------------------------------------------------
 // Test data
@@ -22,6 +24,7 @@ import { saveFlashcardMark } from "@/lib/actions/flashcards";
 const mockCards: FlashcardSessionCard[] = [
   {
     id: 1,
+    slug: "school-zone-speed-limit",
     front: "What is the speed limit in a school zone?",
     back: "40 km/h",
     lastKnown: null,
@@ -29,6 +32,7 @@ const mockCards: FlashcardSessionCard[] = [
   },
   {
     id: 2,
+    slug: "red-light-meaning",
     front: "What does a red traffic light mean?",
     back: "Stop",
     lastKnown: null,
@@ -40,15 +44,15 @@ const mockLastSession: LastSessionSummary = {
   total: 2,
   knownCount: 1,
   unknownCount: 1,
-  reviewedAt: new Date("2026-07-04T10:00:00Z"),
+  reviewedAt: Date.now(),
 };
 
 // ---------------------------------------------------------------------------
-// Helper: mock saveFlashcardMark to return success for the next call
+// Helper: mock saveFlashcardMark to resolve for the next call
 // ---------------------------------------------------------------------------
 
 function mockSaveSuccess() {
-  vi.mocked(saveFlashcardMark).mockResolvedValueOnce({ success: true });
+  vi.mocked(saveFlashcardMark).mockResolvedValueOnce(undefined);
 }
 
 // ---------------------------------------------------------------------------
@@ -98,6 +102,10 @@ describe("FlashcardSession", () => {
     expect(
       screen.getByText("What does a red traffic light mean?"),
     ).toBeDefined();
+    expect(saveFlashcardMark).toHaveBeenCalledWith(
+      "school-zone-speed-limit",
+      true,
+    );
   });
 
   it("advances to next card after marking unknown", async () => {
@@ -116,6 +124,10 @@ describe("FlashcardSession", () => {
     expect(
       screen.getByText("What does a red traffic light mean?"),
     ).toBeDefined();
+    expect(saveFlashcardMark).toHaveBeenCalledWith(
+      "school-zone-speed-limit",
+      false,
+    );
   });
 
   it("shows session summary after last card", async () => {
@@ -167,9 +179,9 @@ describe("FlashcardSession", () => {
   });
 
   it("shows error message when save fails", async () => {
-    vi.mocked(saveFlashcardMark).mockResolvedValueOnce({
-      error: "Failed to save flashcard mark. Please try again.",
-    });
+    vi.mocked(saveFlashcardMark).mockRejectedValueOnce(
+      new Error("Failed to save flashcard mark. Please try again."),
+    );
 
     render(<FlashcardSession cards={mockCards} lastSession={null} />);
 
@@ -181,9 +193,7 @@ describe("FlashcardSession", () => {
 
     // Should show error message
     expect(
-      await screen.findByText(
-        "Failed to save flashcard mark. Please try again.",
-      ),
+      await screen.findByText("Failed to save. Please try again."),
     ).toBeDefined();
   });
 });
