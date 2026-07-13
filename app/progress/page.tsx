@@ -1,7 +1,11 @@
+"use client";
+
+import { useLiveQuery } from "dexie-react-hooks";
 import Link from "next/link";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { getProgressStats } from "@/lib/db/queries/progress";
+import { db } from "@/lib/dexie/db";
+import { computeProgressStats } from "@/lib/dexie/progress";
 
 /**
  * Accuracy color encodes the verdict tier: strong topics in Go Green,
@@ -14,8 +18,15 @@ function accuracyColor(accuracy: number): string {
   return "text-zinc-950";
 }
 
-export default async function ProgressPage() {
-  const stats = await getProgressStats();
+export default function ProgressPage() {
+  // useLiveQuery is effect-based and returns undefined on first render /
+  // during static prerender (T-fwe-03 — Dexie/IndexedDB does not exist on
+  // the server). The empty-state branch below already tolerates a zero
+  // totalQuestions count, so an undefined answers array (treated as []) is
+  // a safe first paint.
+  const answers = useLiveQuery(() => db.attemptAnswers.toArray());
+  const stats = computeProgressStats(answers ?? []);
+
   return (
     <div className="mx-auto max-w-3xl py-8">
       <Breadcrumbs

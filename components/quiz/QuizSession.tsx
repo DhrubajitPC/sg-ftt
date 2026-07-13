@@ -1,29 +1,49 @@
 "use client";
 
-import { useRouter } from "next/navigation";
-import { startTransition, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { startTransition, useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { saveQuizAttempt } from "@/lib/actions/quiz";
-import type { QuizQuestion } from "@/lib/db/queries/questions";
+import type { QuizQuestion } from "@/lib/content/types";
+import { computeMistakes } from "@/lib/dexie/mistakes";
+import { saveQuizAttempt } from "@/lib/dexie/repository";
+import { resolveQuizLimit } from "@/lib/quiz/length";
 import { calculateScore } from "@/lib/quiz/scoring";
+import { MistakeReview } from "./MistakeReview";
 import { QuestionCard } from "./QuestionCard";
 import { ScoreSummary } from "./ScoreSummary";
 
 type Answer = {
-  questionId: number;
+  questionSlug: string;
   selectedOptionId: number;
+  selectedOptionLetter: string;
   isCorrect: boolean;
 };
 type QuizPhase = "answering" | "feedback" | "complete";
 
 export function QuizSession({
-  questions,
+  questions: allQuestions,
   topicSlug,
 }: {
   questions: QuizQuestion[];
   topicSlug: string;
 }) {
-  const router = useRouter();
+  // The quiz page prerenders the FULL topic question set (request-time
+  // searchParams are unavailable at build under static export — RESEARCH.md
+  // Pitfall 5). This client component reads `?length` itself and slices to
+  // the quick-quiz default unless the full length was requested. The mock
+  // exam page already passes exactly the questions to use, so it never
+  // slices further here (its topicSlug is the literal string "exam", which
+  // never matches a real topic route's `?length` param).
+  const searchParams = useSearchParams();
+  const questions = useMemo(() => {
+    if (topicSlug === "exam") return allQuestions;
+    const limit = resolveQuizLimit(
+      searchParams.get("length") ?? undefined,
+      allQuestions.length,
+    );
+    return allQuestions.slice(0, limit);
+  }, [allQuestions, searchParams, topicSlug]);
+
   const [idx, setIdx] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [answers, setAnswers] = useState<Answer[]>([]);
@@ -31,6 +51,7 @@ export function QuizSession({
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState<string | null>(null);
   const [attemptId, setAttemptId] = useState<number | null>(null);
+  const [showReview, setShowReview] = useState(false);
   const q = questions[idx];
   const isLast = idx >= questions.length - 1;
 
@@ -42,7 +63,12 @@ export function QuizSession({
     const ok = opt.isCorrect;
     setAnswers((prev) => [
       ...prev,
-      { questionId: q.id, selectedOptionId: optionId, isCorrect: ok },
+      {
+        questionSlug: q.slug,
+        selectedOptionId: optionId,
+        selectedOptionLetter: opt.letter,
+        isCorrect: ok,
+      },
     ]);
     setPhase("feedback");
   }
@@ -54,17 +80,26 @@ export function QuizSession({
       setSaveError(null);
       startTransition(async () => {
         const { score } = calculateScore(answers);
-        const result = await saveQuizAttempt({
-          topicSlug,
-          totalQuestions: questions.length,
-          score,
-          answers,
-        });
-        if ("error" in result) {
-          setSaveError(result.error);
-          setPhase("feedback");
-        } else {
+        try {
+          const result = await saveQuizAttempt({
+            topicSlug: topicSlug === "exam" ? null : topicSlug,
+            type: topicSlug === "exam" ? "mock" : "quiz",
+            totalQuestions: questions.length,
+            score,
+            answers: answers.map((a) => ({
+              questionSlug: a.questionSlug,
+              selectedOptionLetter: a.selectedOptionLetter,
+              isCorrect: a.isCorrect,
+            })),
+          });
           setAttemptId(result.attemptId);
+        } catch (err) {
+          setSaveError(
+            err instanceof Error
+              ? err.message
+              : "Failed to save quiz attempt. Please try again.",
+          );
+          setPhase("feedback");
         }
         setSaving(false);
       });
@@ -75,9 +110,12 @@ export function QuizSession({
     }
   }
 
-  // Reset local quiz state, then refresh so the server can deal a fresh
-  // question set — router.refresh() alone preserves client state and would
-  // leave the summary on screen.
+  // Reset local quiz state only. Under static export there is no server to
+  // re-deal a fresh question set via router.refresh() (RESEARCH.md Pitfall
+  // 6 — next/cache's refresh() is unsupported); the component re-renders
+  // from the same `questions` prop, which is an acceptable trade-off since
+  // quiz variety already comes from the shuffle in lib/content/questions.ts
+  // at page load.
   function restart() {
     setIdx(0);
     setSelected(null);
@@ -86,11 +124,30 @@ export function QuizSession({
     setSaving(false);
     setSaveError(null);
     setAttemptId(null);
-    router.refresh();
+    setShowReview(false);
   }
 
   if (phase === "complete") {
     const { score } = calculateScore(answers);
+
+    if (showReview) {
+      return (
+        <MistakeReview
+          mistakes={computeMistakes(
+            answers.map((a) => ({
+              id: 0,
+              attemptId: 0,
+              questionSlug: a.questionSlug,
+              selectedOptionLetter: a.selectedOptionLetter,
+              isCorrect: a.isCorrect,
+            })),
+          )}
+          backLabel={topicSlug === "exam" ? "Back to Exam" : "Back to Quiz"}
+          onBack={() => setShowReview(false)}
+        />
+      );
+    }
+
     return (
       <ScoreSummary
         score={score}
@@ -100,11 +157,7 @@ export function QuizSession({
         allCorrect={score === questions.length}
         examMode={topicSlug === "exam"}
         passThreshold={45}
-        reviewHref={
-          topicSlug === "exam"
-            ? `/exam/review/${attemptId}`
-            : `/topics/${topicSlug}/quiz/${attemptId}/review`
-        }
+        onReviewMistakes={() => setShowReview(true)}
       />
     );
   }

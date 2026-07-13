@@ -1,7 +1,7 @@
 import { BookOpen, HelpCircle } from "lucide-react";
 import Link from "next/link";
 
-import type { TopicWithCounts } from "@/lib/db/queries/topics";
+import type { TopicWithCounts } from "@/lib/content/types";
 
 export default function TopicCard({ topic }: { topic: TopicWithCounts }) {
   return (

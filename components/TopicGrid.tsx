@@ -1,4 +1,4 @@
-import type { TopicWithCounts } from "@/lib/db/queries/topics";
+import type { TopicWithCounts } from "@/lib/content/types";
 
 import TopicCard from "./TopicCard";
 

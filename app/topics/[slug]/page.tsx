@@ -4,7 +4,11 @@ import { notFound } from "next/navigation";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Button } from "@/components/ui/button";
-import { getTopicBySlug } from "@/lib/db/queries/topics";
+import { getTopicBySlug, getTopicsWithCounts } from "@/lib/content/topics";
+
+export function generateStaticParams() {
+  return getTopicsWithCounts().map((t) => ({ slug: t.slug }));
+}
 
 export default async function TopicDetailPage({
   params,
@@ -12,7 +16,7 @@ export default async function TopicDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const topic = await getTopicBySlug(slug);
+  const topic = getTopicBySlug(slug);
 
   if (!topic) {
     notFound();

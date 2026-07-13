@@ -6,7 +6,7 @@
  * read-only reference, not the flashcard review flow.
  */
 
-import type { FlashcardNote } from "@/lib/db/queries/learn";
+import type { FlashcardNote } from "@/lib/content/types";
 
 export type StudyNotesProps = {
   notes: FlashcardNote[];

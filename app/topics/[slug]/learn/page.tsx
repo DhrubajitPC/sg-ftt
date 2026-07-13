@@ -19,8 +19,12 @@ import { StudyNotes } from "@/components/learn/StudyNotes";
 import {
   getTopicFlashcardNotes,
   getTopicQuestionReference,
-} from "@/lib/db/queries/learn";
-import { getTopicBySlug } from "@/lib/db/queries/topics";
+} from "@/lib/content/learn";
+import { getTopicBySlug, getTopicsWithCounts } from "@/lib/content/topics";
+
+export function generateStaticParams() {
+  return getTopicsWithCounts().map((t) => ({ slug: t.slug }));
+}
 
 export default async function LearnPage({
   params,
@@ -29,11 +33,9 @@ export default async function LearnPage({
 }) {
   const { slug } = await params;
 
-  const [topic, notes, questions] = await Promise.all([
-    getTopicBySlug(slug),
-    getTopicFlashcardNotes(slug),
-    getTopicQuestionReference(slug),
-  ]);
+  const topic = getTopicBySlug(slug);
+  const notes = getTopicFlashcardNotes(slug);
+  const questions = getTopicQuestionReference(slug);
 
   if (!topic) {
     notFound();

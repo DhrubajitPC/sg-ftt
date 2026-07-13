@@ -15,7 +15,8 @@
  */
 
 import { Check } from "lucide-react";
-import type { QuizOption } from "@/lib/db/queries/questions";
+import { questionImageSrc } from "@/lib/content/basePath";
+import type { QuizOption } from "@/lib/content/types";
 
 export type AnswerReferenceProps = {
   stem: string;
@@ -42,7 +43,7 @@ export function AnswerReference({
       {imageRef && (
         <div className="mb-4">
           <img
-            src={`/questions/${imageRef}`}
+            src={questionImageSrc(imageRef)}
             alt="Question reference visual"
             className="max-w-full h-auto rounded-lg border border-zinc-200"
           />

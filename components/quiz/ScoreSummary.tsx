@@ -12,7 +12,6 @@
 "use client";
 
 import { CheckCircle2, XCircle } from "lucide-react";
-import Link from "next/link";
 
 import { Button } from "@/components/ui/button";
 
@@ -24,7 +23,7 @@ export type ScoreSummaryProps = {
   allCorrect?: boolean;
   examMode?: boolean;
   passThreshold?: number;
-  reviewHref?: string;
+  onReviewMistakes?: () => void;
 };
 
 export function ScoreSummary({
@@ -35,7 +34,7 @@ export function ScoreSummary({
   allCorrect,
   examMode = false,
   passThreshold = 45,
-  reviewHref,
+  onReviewMistakes,
 }: ScoreSummaryProps) {
   const passed = score >= passThreshold;
   const failedExam = examMode && !passed;
@@ -77,13 +76,14 @@ export function ScoreSummary({
         <p className="mt-4 text-emerald-600 font-medium">
           Perfect score — all answers correct.
         </p>
-      ) : attemptId ? (
-        <Link
-          href={reviewHref ?? `review`}
+      ) : attemptId && onReviewMistakes ? (
+        <button
+          type="button"
+          onClick={onReviewMistakes}
           className="mt-4 inline-block text-primary hover:underline text-sm"
         >
           Review Mistakes →
-        </Link>
+        </button>
       ) : null}
       <div className="mt-8">
         <Button onClick={onTryAgain}>Try Again</Button>

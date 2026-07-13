@@ -1,9 +1,9 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import TopicGrid from "@/components/TopicGrid";
-import { getTopicsWithCounts } from "@/lib/db/queries/topics";
+import { getTopicsWithCounts } from "@/lib/content/topics";
 
-export default async function TopicsPage() {
-  const topics = await getTopicsWithCounts();
+export default function TopicsPage() {
+  const topics = getTopicsWithCounts();
 
   return (
     <div className="py-8">

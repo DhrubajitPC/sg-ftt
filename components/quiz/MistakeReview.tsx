@@ -1,34 +1,35 @@
+/**
+ * components/quiz/MistakeReview.tsx
+ *
+ * Inline mistake-review UI rendered by QuizSession after a quiz/exam
+ * completes — replaces the two deleted `[attemptId]` review routes
+ * (RESEARCH.md Pitfall 1, option b: inline review, lowest churn, no
+ * IndexedDB read latency since QuizSession already holds the answers in
+ * client state). The JSX/styling below is ported verbatim from the deleted
+ * review pages so the visual result is unchanged.
+ */
+
+"use client";
+
 import { CheckCircle2, X } from "lucide-react";
-import Link from "next/link";
-import { notFound } from "next/navigation";
 
-import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { getAttemptMistakes } from "@/lib/db/queries/attempts";
+import type { MistakeItem } from "@/lib/content/types";
 
-export default async function ExamReviewPage({
-  params,
-}: {
-  params: Promise<{ attemptId: string }>;
-}) {
-  const { attemptId } = await params;
-  const id = Number.parseInt(attemptId, 10);
-  if (Number.isNaN(id)) {
-    notFound();
-  }
+export type MistakeReviewProps = {
+  mistakes: MistakeItem[];
+  onBack: () => void;
+  backLabel?: string;
+};
 
-  const mistakes = await getAttemptMistakes(id);
-
+export function MistakeReview({
+  mistakes,
+  onBack,
+  backLabel = "Back to Quiz",
+}: MistakeReviewProps) {
   return (
     <div className="mx-auto max-w-2xl py-8">
-      <Breadcrumbs
-        items={[
-          { label: "Home", href: "/" },
-          { label: "Mock Exam", href: "/exam" },
-          { label: "Review" },
-        ]}
-      />
       <h1 className="text-3xl font-semibold text-zinc-950 mb-6">
-        Exam Mistake Review
+        Mistake Review
       </h1>
       {mistakes.length === 0 ? (
         <div className="text-center py-12">
@@ -39,19 +40,20 @@ export default async function ExamReviewPage({
           <p className="text-lg text-zinc-500">
             No mistakes to review — every answer was correct.
           </p>
-          <Link
-            href="/exam"
+          <button
+            type="button"
+            onClick={onBack}
             className="mt-4 inline-block text-primary hover:underline"
           >
-            Back to Exam
-          </Link>
+            {backLabel}
+          </button>
         </div>
       ) : (
         <>
           <ul className="space-y-6">
             {mistakes.map((m, i) => (
               <li
-                key={`exam-${m.questionStem.slice(0, 20)}-${i}`}
+                key={`${m.questionStem.slice(0, 20)}-${i}`}
                 className="rounded-lg border border-zinc-200 bg-white p-4"
               >
                 <p className="font-medium text-zinc-950">{m.questionStem}</p>
@@ -73,12 +75,13 @@ export default async function ExamReviewPage({
               </li>
             ))}
           </ul>
-          <Link
-            href="/exam"
+          <button
+            type="button"
+            onClick={onBack}
             className="mt-8 inline-block text-primary hover:underline"
           >
-            ← Back to Exam
-          </Link>
+            ← {backLabel}
+          </button>
         </>
       )}
     </div>

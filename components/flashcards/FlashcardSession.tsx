@@ -10,7 +10,7 @@
  *
  * State transitions per UI-SPEC:
  *   1. Front visible → 2. User taps → Back revealed + mark buttons appear
- *   3. User taps mark → Save via Server Action → Auto-advance to next card
+ *   3. User taps mark → Save via Dexie (IndexedDB) → Auto-advance to next card
  *   4. After last card → SessionSummary with known/unknown counts
  *
  * Mark buttons disabled during save (isPending from startTransition) to
@@ -28,27 +28,32 @@ import { useState, useTransition } from "react";
 import { FlashcardCard } from "@/components/flashcards/FlashcardCard";
 import { SessionSummary } from "@/components/flashcards/SessionSummary";
 import { Button } from "@/components/ui/button";
-import { saveFlashcardMark } from "@/lib/actions/flashcards";
-import type {
-  FlashcardSessionCard,
-  LastSessionSummary,
-} from "@/lib/db/queries/flashcards";
+import type { FlashcardSessionCard } from "@/lib/content/types";
+import { saveFlashcardMark } from "@/lib/dexie/repository";
+
+/** Aggregate known/unknown counts for a topic's flashcard reviews. */
+export type LastSessionSummary = {
+  total: number;
+  knownCount: number;
+  unknownCount: number;
+  reviewedAt: number;
+};
 
 export type FlashcardSessionProps = {
   cards: FlashcardSessionCard[];
-  lastSession: LastSessionSummary | null;
+  lastSession?: LastSessionSummary | null;
 };
 
 export function FlashcardSession({
   cards,
-  lastSession,
+  lastSession = null,
 }: FlashcardSessionProps) {
   const [studying, setStudying] = useState(!lastSession);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
-  const [marks, setMarks] = useState<{ flashcardId: number; known: boolean }[]>(
-    [],
-  );
+  const [marks, setMarks] = useState<
+    { flashcardSlug: string; known: boolean }[]
+  >([]);
   const [saveError, setSaveError] = useState<string | null>(null);
   const [isPending, startTransition] = useTransition();
 
@@ -62,18 +67,13 @@ export function FlashcardSession({
 
     startTransition(async () => {
       setSaveError(null);
-      const result = await saveFlashcardMark(card.id, known);
-
-      if ("success" in result && result.success) {
-        setMarks((prev) => [...prev, { flashcardId: card.id, known }]);
+      try {
+        await saveFlashcardMark(card.slug, known);
+        setMarks((prev) => [...prev, { flashcardSlug: card.slug, known }]);
         setRevealed(false);
         setCurrentIndex((i) => i + 1);
-      } else {
-        setSaveError(
-          "error" in result
-            ? result.error
-            : "Failed to save. Please try again.",
-        );
+      } catch {
+        setSaveError("Failed to save. Please try again.");
       }
     });
   };

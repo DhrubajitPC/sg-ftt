@@ -1,30 +1,34 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { QuizSession } from "@/components/quiz/QuizSession";
-import { getQuizQuestionsByTopicSlug } from "@/lib/db/queries/questions";
-import { getTopicBySlug } from "@/lib/db/queries/topics";
-import { resolveQuizLimit } from "@/lib/quiz/length";
+import { getQuizQuestionsByTopicSlug } from "@/lib/content/questions";
+import { getTopicBySlug, getTopicsWithCounts } from "@/lib/content/topics";
+
+export function generateStaticParams() {
+  return getTopicsWithCounts().map((t) => ({ slug: t.slug }));
+}
 
 export default async function QuizPage({
   params,
-  searchParams,
 }: {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
 }) {
   const { slug } = await params;
-  const { length } = await searchParams;
 
-  const topic = await getTopicBySlug(slug);
+  const topic = getTopicBySlug(slug);
 
   if (!topic) {
     notFound();
   }
 
-  const limit = resolveQuizLimit(length, topic.questionCount);
-  const questions = await getQuizQuestionsByTopicSlug(slug, limit);
+  // Request-time `?length=full` search params are unavailable at build under
+  // static export (RESEARCH.md Pitfall 5). Prerender the FULL topic question
+  // set here; QuizSession reads `?length` client-side (useSearchParams) and
+  // slices to the quick-quiz default there.
+  const questions = getQuizQuestionsByTopicSlug(slug, topic.questionCount);
 
   return (
     <div className="py-8">
@@ -56,7 +60,12 @@ export default async function QuizPage({
           <h1 className="mb-6 text-3xl font-semibold text-zinc-950 text-balance">
             {topic.name} Quiz
           </h1>
-          <QuizSession questions={questions} topicSlug={slug} />
+          {/* useSearchParams (inside QuizSession) requires a Suspense
+              boundary under static export — see next docs/use-search-params
+              "Missing Suspense boundary with useSearchParams" build error. */}
+          <Suspense fallback={null}>
+            <QuizSession questions={questions} topicSlug={slug} />
+          </Suspense>
         </>
       )}
     </div>

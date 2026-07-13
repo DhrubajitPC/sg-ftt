@@ -1,14 +1,16 @@
 /**
  * app/topics/[slug]/flashcards/page.tsx
  *
- * Flashcard study page — server component that fetches flashcard data and
- * renders the FlashcardSession client component.
+ * Flashcard study page — server component that reads bundled flashcard
+ * content at build and renders the FlashcardSession client component.
  *
  * States:
  *   - Loading: Handled by Next.js streaming — not needed in server component
  *   - Empty: "No Flashcards Yet" with back link when cards.length === 0
  *   - Error: Handled by Next.js error boundary — not explicit here
- *   - Has content: Renders FlashcardSession with cards and lastSession data
+ *   - Has content: Renders FlashcardSession with cards; lastSession (prior
+ *     review counts) is now a client-only Dexie concern, so it is not
+ *     computed here — FlashcardSession defaults to the "studying" state.
  *
  * Uses params as Promise for Next.js 16 compatibility.
  */
@@ -18,11 +20,12 @@ import { notFound } from "next/navigation";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FlashcardSession } from "@/components/flashcards/FlashcardSession";
-import {
-  getFlashcardSession,
-  getLastSessionSummary,
-} from "@/lib/db/queries/flashcards";
-import { getTopicBySlug } from "@/lib/db/queries/topics";
+import { getFlashcardSession } from "@/lib/content/flashcards";
+import { getTopicBySlug, getTopicsWithCounts } from "@/lib/content/topics";
+
+export function generateStaticParams() {
+  return getTopicsWithCounts().map((t) => ({ slug: t.slug }));
+}
 
 export default async function FlashcardsPage({
   params,
@@ -31,12 +34,8 @@ export default async function FlashcardsPage({
 }) {
   const { slug } = await params;
 
-  // Fetch topic, flashcards, and last session summary in parallel.
-  const [topic, cards, lastSession] = await Promise.all([
-    getTopicBySlug(slug),
-    getFlashcardSession(slug),
-    getLastSessionSummary(slug),
-  ]);
+  const topic = getTopicBySlug(slug);
+  const cards = getFlashcardSession(slug);
 
   if (!topic) {
     notFound();
@@ -72,7 +71,7 @@ export default async function FlashcardsPage({
         </div>
       ) : (
         <div className="mt-8">
-          <FlashcardSession cards={cards} lastSession={lastSession} />
+          <FlashcardSession cards={cards} />
         </div>
       )}
     </div>

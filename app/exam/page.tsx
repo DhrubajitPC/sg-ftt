@@ -1,11 +1,12 @@
 import Link from "next/link";
+import { Suspense } from "react";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { QuizSession } from "@/components/quiz/QuizSession";
-import { getExamQuestions } from "@/lib/db/queries/exam";
+import { getExamQuestions } from "@/lib/content/exam";
 
-export default async function ExamPage() {
-  const questions = await getExamQuestions();
+export default function ExamPage() {
+  const questions = getExamQuestions();
 
   return (
     <div className="py-8">
@@ -35,7 +36,12 @@ export default async function ExamPage() {
           <p className="mb-6 text-sm text-zinc-500">
             50 questions · 45 correct to pass · drawn from all topics
           </p>
-          <QuizSession questions={questions} topicSlug="exam" />
+          {/* useSearchParams (inside QuizSession) requires a Suspense
+              boundary under static export — see next docs/use-search-params
+              "Missing Suspense boundary with useSearchParams" build error. */}
+          <Suspense fallback={null}>
+            <QuizSession questions={questions} topicSlug="exam" />
+          </Suspense>
         </>
       )}
     </div>

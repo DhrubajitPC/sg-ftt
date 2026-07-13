@@ -17,6 +17,7 @@
 "use client";
 
 import { Check, X } from "lucide-react";
+import { questionImageSrc } from "@/lib/content/basePath";
 
 export type QuestionCardOption = {
   id: number;
@@ -49,7 +50,7 @@ export function QuestionCard({
       {imageRef && (
         <div className="mb-4">
           <img
-            src={`/questions/${imageRef}`}
+            src={questionImageSrc(imageRef)}
             alt="Question reference visual"
             className="max-w-full h-auto rounded-lg border border-zinc-200"
           />
