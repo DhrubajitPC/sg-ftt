@@ -30,7 +30,7 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 Phase: 9
 Plan: Not started
 Status: Ready to execute
-Last activity: 2026-07-13 - Completed quick task 260713-fbj: Topic-wise learning study view at /topics/[slug]/learn (notes + full question reference)
+Last activity: 2026-07-13 - Completed quick task 260713-fwe: Migrated to fully static client-side build (Dexie + bundled content) for GitHub Pages
 
 Progress: [████████░░] 84%
 
@@ -109,11 +109,12 @@ None yet.
 
 ### Quick Tasks Completed
 
-| # | Description | Date | Commit | Directory |
-|---|-------------|------|--------|-----------|
-| 260711-l8j | In the quiz UI, when the user selects an incorrect answer, also highlight the correct answer so they can see what the right choice was | 2026-07-11 | 9b24c88 | [260711-l8j-in-the-quiz-ui-when-the-user-selects-an-](./quick/260711-l8j-in-the-quiz-ui-when-the-user-selects-an-/) |
-| 260713-0i9 | Allow taking all questions of a topic in a full-length quiz via ?length=full | 2026-07-13 | d1327b8 | [260713-0i9-allow-taking-all-questions-of-a-topic-in](./quick/260713-0i9-allow-taking-all-questions-of-a-topic-in/) |
-| 260713-fbj | Topic-wise learning study view at /topics/[slug]/learn — flashcard notes + full question reference | 2026-07-13 | 8161496 | [260713-fbj-introduce-topic-wise-learning-alongside-](./quick/260713-fbj-introduce-topic-wise-learning-alongside-/) |
+| # | Description | Date | Commit | Status | Directory |
+|---|-------------|------|--------|--------|-----------|
+| 260711-l8j | In the quiz UI, when the user selects an incorrect answer, also highlight the correct answer so they can see what the right choice was | 2026-07-11 | 9b24c88 | | [260711-l8j-in-the-quiz-ui-when-the-user-selects-an-](./quick/260711-l8j-in-the-quiz-ui-when-the-user-selects-an-/) |
+| 260713-0i9 | Allow taking all questions of a topic in a full-length quiz via ?length=full | 2026-07-13 | d1327b8 | | [260713-0i9-allow-taking-all-questions-of-a-topic-in](./quick/260713-0i9-allow-taking-all-questions-of-a-topic-in/) |
+| 260713-fbj | Topic-wise learning study view at /topics/[slug]/learn — flashcard notes + full question reference | 2026-07-13 | 8161496 | | [260713-fbj-introduce-topic-wise-learning-alongside-](./quick/260713-fbj-introduce-topic-wise-learning-alongside-/) |
+| 260713-fwe | Migrate to fully static client-side build for GitHub Pages — Dexie local user data, bundled content, output export + /sg-ftt basePath, Pages deploy workflow | 2026-07-13 | 92cd1f6 | Verified | [260713-fwe-migrate-to-fully-static-client-side-buil](./quick/260713-fwe-migrate-to-fully-static-client-side-buil/) |
 
 ## Deferred Items
 
