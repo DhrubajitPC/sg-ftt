@@ -1,4 +1,4 @@
-import { BookOpen, HelpCircle } from "lucide-react";
+import { BookOpen, HelpCircle, NotebookText } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -58,6 +58,14 @@ export default async function TopicDetailPage({
           nativeButton={false}
         >
           Study Flashcards
+        </Button>
+        <Button
+          variant="outline"
+          render={<Link href={`/topics/${topic.slug}/learn`} />}
+          nativeButton={false}
+        >
+          <NotebookText aria-hidden="true" className="h-4 w-4" />
+          Study notes
         </Button>
         <Button
           render={<Link href={`/topics/${topic.slug}/quiz`} />}
