@@ -30,7 +30,7 @@ See: .planning/PROJECT.md (updated 2026-07-02)
 Phase: 9
 Plan: Not started
 Status: Ready to execute
-Last activity: 2026-07-13 - Completed quick task 260713-fwe: Migrated to fully static client-side build (Dexie + bundled content) for GitHub Pages
+Last activity: 2026-07-13 - Completed quick task 260713-j72: Topic detail page made mobile friendly (responsive CTA stack)
 
 Progress: [████████░░] 84%
 
@@ -115,6 +115,7 @@ None yet.
 | 260713-0i9 | Allow taking all questions of a topic in a full-length quiz via ?length=full | 2026-07-13 | d1327b8 | | [260713-0i9-allow-taking-all-questions-of-a-topic-in](./quick/260713-0i9-allow-taking-all-questions-of-a-topic-in/) |
 | 260713-fbj | Topic-wise learning study view at /topics/[slug]/learn — flashcard notes + full question reference | 2026-07-13 | 8161496 | | [260713-fbj-introduce-topic-wise-learning-alongside-](./quick/260713-fbj-introduce-topic-wise-learning-alongside-/) |
 | 260713-fwe | Migrate to fully static client-side build for GitHub Pages — Dexie local user data, bundled content, output export + /sg-ftt basePath, Pages deploy workflow | 2026-07-13 | 92cd1f6 | Verified | [260713-fwe-migrate-to-fully-static-client-side-buil](./quick/260713-fwe-migrate-to-fully-static-client-side-buil/) |
+| 260713-j72 | Make the topic detail page mobile friendly — responsive TopicActions CTA stack at small viewports | 2026-07-13 | 22174e8 | | [260713-j72-make-the-topic-detail-page-mobile-friend](./quick/260713-j72-make-the-topic-detail-page-mobile-friend/) |
 
 ## Deferred Items
 
