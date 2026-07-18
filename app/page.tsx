@@ -4,35 +4,65 @@ import { Button } from "@/components/ui/button";
 
 export default function Home() {
   return (
-    <div className="flex flex-col items-center justify-center min-h-[70vh] px-6">
-      <h1 className="text-3xl font-semibold text-zinc-950 text-center text-balance">
-        Prepare for the Singapore Final Theory Test
-      </h1>
-      <p className="text-base text-zinc-600 mt-3 max-w-lg text-center">
-        Study flashcards and test your knowledge across all FTT topics.
+    <div className="mx-auto flex min-h-[70vh] max-w-2xl flex-col justify-center py-8">
+      <p className="text-sm font-medium text-zinc-500">
+        Singapore theory tests
       </p>
-      <div className="mt-8 flex gap-4">
-        <Button render={<Link href="/topics" />} nativeButton={false}>
-          Browse Topics
-        </Button>
-        <Button
-          render={<Link href="/exam" />}
-          nativeButton={false}
-          variant="outline"
-        >
-          Mock Exam
-        </Button>
+      <h1 className="mt-2 text-3xl font-semibold text-zinc-950 text-balance">
+        Study for the theory test you are taking
+      </h1>
+      <p className="mt-3 max-w-xl text-base text-zinc-600">
+        Choose Basic Theory Test or Final Theory Test practice. Your results
+        stay together in one progress view.
+      </p>
+
+      <div className="mt-10 divide-y divide-zinc-200 border-y border-zinc-200">
+        <section className="py-6 sm:flex sm:items-center sm:justify-between sm:gap-8">
+          <div>
+            <h2 className="text-xl font-semibold text-zinc-950">
+              Basic Theory Test
+            </h2>
+            <p className="mt-1 max-w-lg text-base text-zinc-600">
+              Work through six BTT practice papers, including road signs and
+              scenario visuals.
+            </p>
+          </div>
+          <Button
+            className="mt-4 w-full sm:mt-0 sm:w-auto"
+            render={<Link href="/btt" />}
+            nativeButton={false}
+          >
+            Study BTT
+          </Button>
+        </section>
+
+        <section className="py-6 sm:flex sm:items-center sm:justify-between sm:gap-8">
+          <div>
+            <h2 className="text-xl font-semibold text-zinc-950">
+              Final Theory Test
+            </h2>
+            <p className="mt-1 max-w-lg text-base text-zinc-600">
+              Review FTT topics and flashcards, then take a topic quiz or mock
+              exam.
+            </p>
+          </div>
+          <Button
+            className="mt-4 w-full sm:mt-0 sm:w-auto"
+            render={<Link href="/topics" />}
+            nativeButton={false}
+            variant="outline"
+          >
+            Study FTT
+          </Button>
+        </section>
       </div>
-      <div className="mt-4">
-        <Link href="/progress" className="text-sm text-primary hover:underline">
-          View Your Progress →
-        </Link>
-      </div>
-      <ul className="mt-12 text-sm text-zinc-500 space-y-2 text-center">
-        <li>Topic-wise learning — study one subject at a time</li>
-        <li>Interactive flashcards — review key concepts</li>
-        <li>Practice quizzes — test your knowledge</li>
-      </ul>
+
+      <Link
+        href="/progress"
+        className="mt-8 w-fit text-sm font-medium text-primary hover:underline"
+      >
+        View your progress →
+      </Link>
     </div>
   );
 }

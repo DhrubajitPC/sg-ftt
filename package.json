@@ -6,6 +6,7 @@
     "build": "next build",
     "dev": "next dev",
     "format": "biome format --write",
+    "content:btt": "tsx scripts/import-btt.ts",
     "lint": "biome check",
     "start": "next start",
     "test": "vitest run"

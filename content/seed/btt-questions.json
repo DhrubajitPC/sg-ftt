@@ -1,0 +1,6806 @@
+{
+  "topics": [],
+  "flashcards": [],
+  "questions": [
+    {
+      "slug": "btt_p1_q02",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This sign means that",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q02.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You must keep left to allow other vehicles to overtake.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "You must turn left.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "You must look out for traffic from the right before proceeding straight ahead.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q03",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q03.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No waiting.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "No entry.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "No stopping.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q04",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q04.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You cannot drive slower than 50 km/h.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "You cannot drive beyond 50 km/h.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "You must maintain your speed at 50 km/h.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q05",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q05.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and beware of traffic from the left",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Not slow down as you have the right of way",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Stop and give way to traffic from the right and left",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q06",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q06.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and keep left as you are approaching a right bend.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and give way to oncoming traffic before turning right.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and get ready to drive up a steep slope ahead.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q07",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q07.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Not turn left or right but proceed in the directions as shown.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Make a U-turn ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Keep left and beware of oncoming traffic.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q08",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This sign indicates",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q08.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Two-way traffic across a one-way carriageway.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Two-way traffic across a two-way carriageway.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You must turn right or left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q09",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q09.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Road closed on one side slow down, stop and make a U-turn. -",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Road narrows on one side - slow down and keep left, do not make a U-turn.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Lanes merging - give way to vehicles in the right lane.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q10",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This sign applies to",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q10.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "All vehicles.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Motor-cars only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Motor-cycles only.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q11",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This sign means that the road on the right is",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q11.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Leading to a military restricted area, you cannot enter.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Closed to all traffic, you cannot enter.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "A dead end road, you may enter if you wish.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q12",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This sign means that",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q12.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "There is an army barrack ahead, drive in the direction as directed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "There is a barrier ahead, slow down and drive carefully.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "The road is closed to traffic.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q13",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q13.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tunnel ahead.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Expressway ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "A rear view mirror.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q14",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When you see this sign, you",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q14.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Should slow down and be prepared to stop for pedestrians to cross the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Need not slow down if there is no pedestrian at the Crossing.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Should sound your horn to warn the pedestrians of your approach.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q15",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "These arrows marked on the road indicate that",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q15.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "traffic from the two lanes will merge into a single lane ahead.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "all vehicles must either turn right or left ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "there are two bends ahead; one to the right and another to the left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q16",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When you see these zig-zag lines by the side of a road, you should",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q16.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and keep left because the road ahead is narrow and winding.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and be prepared to stop for pedestrians to cross the road at the Crossing.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive carefully as the road is leading to an underground bomb shelter.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q17",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This traffic light signal means",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q17.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "All vehicles must get ready to stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Vehicles turning right must get ready to stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "'Go' for left turn vehicles only.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q18",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This traffic light signal means",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q18.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "All turning vehicles must get ready to stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "All vehicles must stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Vehicles turning right must stop.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q19",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When you see green traffic light signal from a distance,",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Speed up.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Carry on at the same speed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q20",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When approaching a traffic light junction with the amber should",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q20.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and proceed across the junction only when it is safe to do so.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Speed up in order to pass the junction before the light changes.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Stop at the stop-line and wait for the light to change.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q21",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "The signal given by the policeman in the picture means",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q21.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "All vehicles must stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Vehicles approaching policeman from in front and behind him must stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Vehicles approaching from his right and left to stop.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q22",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This Police officer is signalling",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q22.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drivers from his left, front and rear to go.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drivers from his left, front and rear to stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Drivers from his right, front and behind to stop.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q23",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When a driver signals in this manner, it means",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q23.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "He intends to make a U-turn.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "He intends to go around the round-about.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "He intends to move to the left or turn to the left.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q24",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "You may overtake another vehicle on the left",
+      "options": [
+        {
+          "letter": "A",
+          "text": "If it is a heavy vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "If the driver in front signals his intention to turn right.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "If you are certain that the vehicle would not change direction.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q25",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When should you start to keep left after overtaking?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As soon as you are ahead of the overtaken vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "When you can see the overtaken vehicle in your left wing mirror.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "When you can see the overtaken vehicle in your rear view mirror inside the cabin.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q26",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This diagram shows Cars A, B and C turning in the directions indicated at an uncontrolled junction. Which car must give way?",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q26.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Car A must give way to cars B and C.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Car B must give way to cars A and C.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Car C must give way to cars A and B.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q27",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "This diagram shows Cars A, B and C going in the directions indicated at an uncontrolled junction. Which cars should give way?",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q27.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cars A and C should give way to Car B.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Cars A and B should give way to CarC.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Cars B and C should give way to Car A.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q28",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "Driving with a ‘bald’ tyre is dangerous because",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It skids more easily.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "There is greater probability of punctures.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Both answers.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q29",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When you are driving along, you must check your rear every",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q29.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1 to 2 seconds.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "5 to 10 seconds.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "20 to 30 seconds.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q30",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "Reversing from a side road into a main road is",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Allowed if there is no vehicle around.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Not allowed for it is unsafe and could cause road accident.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Allowed during the daytime only.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q31",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "Crossing the double continuous white lines along the",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q31.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Is an offence because it is unsafe to do so.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Is not an offence if you are overtaking another vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Is not an offence if you do not cause inconvenience to others.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q32",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "Your reaction time could be affected when",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You are tired.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Your vehicle is old.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "The traffic is heavy.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q33",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "How does alcohol affect you?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It reduces your concentration.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "It increases your awareness.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "It improves your co-ordination.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q34",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "Drink driving",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Will not affect your reaction time.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "May affect your reaction time.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "May cause you to react faster.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q35",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "Which of the following statements on alcohol and driving",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It is safe to drive as long as you think you are not drunk.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "It is unsafe to drive after consuming alcohol.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "It is safe to drive one hour after having the last drink.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q36",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "A person will be disqualified from driving if he is caught",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Driving with a blood alcohol concentration over 80 mg of alcohol/100ml of blood.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Failing to obey a 'Stop' traffic sign.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Failing to give way to an ambulance with its siren on.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q37",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When passing the stationary bus at the bus- stop, you should",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q37.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sound the horn to warn the bus driver of your presence.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Speed up to overtake the bus before it moves off.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and be ready to stop for pedestrian who may cross the road in front of the pve.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q38",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When a car is stopping in front of a zebra crossing, you should",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q38.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quickly pass the vehicle before any pedestrians come along.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Sound the horn to warn pedestrians.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and be ready to stop for pedestrians to cross the road.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q39",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "To check ‘blind spot' when driving, you must",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Turn your head and look over your shoulder.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Turn your head and look into the wing mirrors.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Turn your head and look into the rear-view mirror.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q40",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "The 'Two-second Rule’ is a sufficient distance between the car in front when road condition is",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q40.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Wet.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Good.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Hazy.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q41",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When you hear the siren of an emergency vehicle, you",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop immediately where you are in order to make way.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Pull over to the left or right side of the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Sound your horn to warn the front vehicles to speed up.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q42",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "When you hear the siren of an emergency vehicle but is coming from, you should",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q42.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue to drive at the same speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Move to the side and stop if necessary.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive faster so as not to obstruct the emergency vehicle.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q43",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "After driving through flood the brakes may malfunction. this, you must",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q43.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop the vehicle on a slope to allow water to flow out from the brakes.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Pump the brake pedal repeatedly to dry the brakes.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive at normal speed to spin-dry the brakes.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q44",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "On a two-lane carriageway, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Keep to the left lane.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Keep to the outer lane.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Not overtake another vehicle.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q45",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "All drivers are required by law to switch on the vehicle's driving between",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q45.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "7.00 pm and 7.00 am.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "7.15 pm and 7.15 am.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "7.30 pm and 7.30 am.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q46",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "Switching on the headlights whilst driving in heavy rain",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q46.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Is advisable because you can be readily seen by others.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Is not advisable because it will shorten the battery life.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Is not advisable because the rain water will reflect the light.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q47",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "At night, when approaching a sharp left bend you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Flash your headlights to attract the attention of other road user.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Speed up so as to pass the danger as quickly as possible.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Keep more to the right to have a better view.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q48",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "The right most outer lane on a three-lane carriageway",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Emergency vehicles and overtaking only.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Vehicles travelling at the maximum speed limit of the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Vehicles which are capable of travelling at high speed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q49",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "During bus lane prohibited hours, motorist is allowed when",
+      "imageRef": "BTT/BTT Test 1/BTT_E_P1_Q49.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It is empty.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The other lanes are congested.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "The driver is trying to avoid a collision.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p1_q50",
+      "topicSlug": "btt-practice-test-1",
+      "stem": "A passenger is exempted from wearing a seat belt if",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1.7 metres in height.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "1.6 metres in height.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "1.5 metres in height.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q01",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This sign means you",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q01.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Can turn left immediately upon reaching the junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Must stop and give way before turning left.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Need not stop and check as you have the right of way.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q02",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q02.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "One way traffic ahead - vehicles may turn right or left.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive straight ahead only - vehicles are not allowed to turn right or left.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Steep slope ahead - drive carefully and do not overtake.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q03",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This sign means 'No Entry’ for vehicles",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q03.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "With overall height exceeding 4.5 metres.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "With overall width exceeding 4.5 metres.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "With overall length exceeding 4.5 metres.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q04",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q04.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You cannot park abreast another car.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "'No Entry' for motor cars.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You cannot overtake another vehicle.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q05",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q05.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and prepare to stop - road ends ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and drive carefully - dual-carriageway ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down, do not overtake - road narrows ahead.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q06",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q06.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and give way to traffic on the right.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and give way to traffic on the left.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Not slow down at all.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q07",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q07.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Two lanes are merging - alternative vehicles have the right of way.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "You must make a U-turn as the road is ending ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You should slow down, keep left and beware of oncoming traffic.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q08",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q08.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Electronic Road Patrol ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Electronic Road Pricing zone ahead.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Electronic Report Panel ahead.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q09",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This sign indicates",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q09.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "That there is a broken down vehicle ahead - slow down and drive carefully.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "That you should change lane and drive faster so as not to obstruct other traffic.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You may drive on at any speed because the road ahead is clear.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q10",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This designated shelter is for",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q10.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Motor-car drivers.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Motor-cyclists.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Pedestrians.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q11",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This sign is applicable",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q11.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Only during peak hours.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Only at night.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "At all times.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q12",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When you see this sign whilst driving, you",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q12.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Are in a single lane traffic, keep left if you are not overtaking.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "May turn right or left if there are side roads.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Cannot turn right or left but must proceed straight ahead.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q13",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "This light signal at the entrance of the tunnel means",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q13.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The lane is reserved for emergency vehicles only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "There is obstruction ahead, proceed slowly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "The lane is closed to traffic.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q14",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q14.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and drive carefully, beware of children crossing the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Drive at the normal speed as the jogging track is on the opposite side of the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Keep a lookout for a children playground ahead.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q15",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q15.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Keep a lookout as there is a school for the blind ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and beware of elderly people crossing the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Stop the car and help the handicapped person to cross the road.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q16",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "The markings (black arrows) indicated in the diagram mean",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q16.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Turning vehicles should remain within the pocket whilst waiting for oncoming traffic to clear.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "It is an offence to drive and wait there in any situation.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You should only drive into the pocket when it is clear for you to turn right.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q17",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When you see a triangular marking on the road, you should",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q17.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Keep left and beware of oncoming traffic.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive past the marking on either side without crossing it.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and give way to traffic on the major road ahead.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q18",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When you see the amber traffic light flashing at a junction, you should",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q18.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Go through the junction quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Maintain your speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and proceed carefully.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q19",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When the green arrow traffic light starts blinking, you should",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q19.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Not proceed if you have not crossed the stop-line.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Speed up to make the turn before the light stops blinking.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Drive on and stop only when the light goes off.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q20",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When the traffic light turns green at a junction, you",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Depress the accelerator hard and move off quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Check traffic from right and left before moving off.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Only move off when other vehicles move.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q21",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "A flashing amber traffic light signal means",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Signal is about to be cancelled.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Stop unless you are so close to the stop-line that you cannot stop safety.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Traffic lights signals are out of order.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q22",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "The Police officer is signalling",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q22.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drivers from his right to go and those from his left to slow down and stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Drivers from his front and rear to go.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Drivers from his left to go and those from his right to stop.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q23",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "The driver is indicating that",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q23.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "He wants to pull over to the right.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) He wants to slow down.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "He wants to stay alongside the next vehicle.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q24",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "The driver is indicating that",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q24.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "He wants to drive up to the multi-storey car park.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "He wants you to overtake him.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "He wants to stop the car.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q25",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Before overtaking another vehicle, you should signal",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Three seconds",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8) Five seconds",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Seven seconds",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q26",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "/f a motorcyclist is trying to overtake you, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive faster to prevent the rider from overtaking you.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Slow down and assist the rider to overtaking safely.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Signal the driver to overtake on the left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q27",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Which car has the right of way?",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q27.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "CarA.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8) CarB.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Whoever gets to the intersection first.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q28",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Crossing the double continuous white lines along the",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Is an offence because it is unsafe to do so.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Is not an offence if you are overtaking another vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Is not an offence if you do not cause inconvenience to others.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q29",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "No parking is allowed within",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12 metres of a junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) 6 metres of a junction.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "9 metres of a junction.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q30",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Parking of vehicle is prohibited within",
+      "options": [
+        {
+          "letter": "A",
+          "text": "15 metres of a bus stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "12 metres of a bus stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "9 metres of a bus stop.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q31",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When approaching a sharp bend or a steep hill, you",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Should not overtake other vehicles.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "May overtake other vehicles.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Should stay close behind the front vehicle.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q32",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When the vehicle you are overtaking suddenly increases should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increase your speed further.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Sound the horn and signal the driver to slow down.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Reduce your speed and return to your original lane.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q33",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When driving through puddles of water on the road,",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive faster.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Drive slower.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Not change speed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q34",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "A driver caught with a blood alcohol concentration over per 100 mi of blood will",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Have to pay a fine.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Be charged in court.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Be jailed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q35",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "After consuming alcohol, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Not drive.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Drive slowly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Drive at normal speed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q36",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Any person caught driving with blood alcohol content prescribed limit will",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Have to pay a fine.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Be charged in court.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Be given a warning.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q37",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Drink driving may cause",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduce the co-ordination of the control of vehicle.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8) Faster reaction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Increase alertness.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q38",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "In the situation shown, the long vehicle is about to turn left and the car is going straight. The car should",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q38.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and stop if necessary.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Maintain its speed and position.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Proceed quickly to pass the junction.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q39",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Car A intends to pass Car B near a side road on the left, Car A should",
+      "imageRef": "BTT/BTT Test 2/BTT_E_P2_Q39.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive faster to pass the junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Pass Car B on the right side.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Pass Car B only after the junction.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q40",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Before changing lanes, you should check your blind",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Looking into the rear view mirror.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Looking over your shoulder.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Looking at the side mirrors.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q41",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "You are on a clear and open road in good weather condition, between you and the vehicle in front should be",
+      "options": [
+        {
+          "letter": "A",
+          "text": "One car's length.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Two car's length.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Two second time gap.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q42",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "You should give way to emergency vehicles approaching",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slowing down.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Moving to the side.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Driving faster.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q43",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When an emergency vehicle behind you sounds its",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Pull to the side and stop if necessary.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Increase your speed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q44",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "After your vehicle passed through a flood, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop on a slope to drain water out of the brakes.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive faster to allow the brakes to dry quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Apply intermittent braking to dry the brake drums at low speed.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q45",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Switching lanes suddenly or abruptly will",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Improve the flow of traffic on the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Cause inconvenience and danger to other motorists.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Cause wear and tear to the vehicle.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q46",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "If the headlight of an oncoming vehicle is blinding you,",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Turn on the high beam.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Look to the right kerb.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Look to the left kerb.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q47",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "At night you should switch on your headlights from",
+      "options": [
+        {
+          "letter": "A",
+          "text": "6 pm to 7 am.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "7pmto6 am.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "7pmto7am.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q48",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "When can you use the right lane of a two-lane carriageway?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "(4) When your path of travel is obstructed by road works or parked vehicles.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "When your speed is higher that the speed limit for the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "When the right lane is free of traffic.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q49",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "On Saturday, all vehicles must avoid the bus lane between",
+      "options": [
+        {
+          "letter": "A",
+          "text": "11.00 am and 2.00 pm.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "11.30 am and 2.00 pm.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "11.30 am and 2.30 pm.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p2_q50",
+      "topicSlug": "btt-practice-test-2",
+      "stem": "Children passenger below of age are required restraint.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10 years",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "9 years",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "8 years",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q01",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "On seeing this sign, you",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q01.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Must turn right ahead.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "May turn left or go straight if you wish.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Must make a U-turn as the road ends on the right.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q02",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q02.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "There is a sharp bend on the left - drive carefully.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "You cannot go straight or turn right.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Keep to the left side of the road.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q03",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q03.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "'No Waiting’ for lorries.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "'No Parking for lorries.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "'No Entry’ for lorries.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q04",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q04.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You can wait for a short while if you are loading or unloading.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "You cannot wait but you can stop to let down or pick up passengers.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "You cannot stop even to let down or pick up passengers.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q05",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q05.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You are about to pass an MRT line.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "You are about to pass an overhead bridge.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You are about to enter the expressway.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q06",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q06.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Switch lane and drive faster to avoid obstruction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and beware of labourers in front.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and beware of open-air hawker stalls.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q07",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "This sign indicates that",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q07.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Driver must slow down and look out for traffic merging from the right or left.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Driver must look out for traffic from the right and left at cross-road in front.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Driver must reduce speed and drive carefully to prevent skidding.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q08",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "On seeing this sign, you should",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q08.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down, do not overtake because there is a heap of sand ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down, do not overtake because there is a road hump ahead.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Slow down, do not overtake because there is a low hill ahead.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q09",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q09.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Overtake slow moving vehicles so that you will not lose speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Overtake slow moving vehicles and build up speed to go up the slope.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Keep left, do not overtake, beware of oncoming traffic.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q10",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "This sign means that",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q10.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No vehicle is allowed to remain in the yellow box under any circumstances.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Turning vehicle are allowed to remain in the yellow box if they do not obstruct other vehicle.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Vehicle going straight are allowed to remain in the yellow box if they do not obstruct other vehicle.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q10_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q11",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "When you see this traffic sign, you should drive,",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q11.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Within the speed limit of the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "At the maximum speed limit of the vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Very slowly.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q12",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q12.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No entry to fire engines.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Explosive area ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "No entry to vehicles carrying dangerous goods.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q13",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Flashing amber light signal before the tunnel warns drivers",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q13.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "That the said lane is closed to traffic",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "To slow down and be prepared to change obstruction ahead)",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "That the lights are out of order.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q14",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Which of these signs mean ‘Bicycle must travel along",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q14_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q14_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q14_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q15",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Which of these signs means 'Designated pedestrian",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q15.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q15_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "A",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q15_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q15_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q16",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "A broken white line on the centre of the road as shown in this diagram means:",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q16.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The area is dangerous, you must not overtake.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Keep to the left of this line.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Parking is not allowed on either side of the road.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q17",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "The single continuous white line along the centre of a two-way road means",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q17.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No Parking on both sides of the road during week-days.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "No Parking on both sides of the road between 7.00 am and 7.00 pm.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "No Parking on both sides of the road at all times.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q18",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "At traffic light junctions, amber lights means",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q18.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prepare to go.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Go if the way is clear.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Stop before the stop-line.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q19",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "What does this traffic light signal indicates?",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q19.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Only vehicles turning right can proceed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Vehicles may go straight and turn right.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "All vehicles must turn right.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q20",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "The light turns red as you approach a traffic junction, should",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q20.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Depress the brake and the clutch pedals simultaneously.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Shift to neutral and step on the brakes.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Brake firmly and depress the clutch pedal as the car comes to a stop.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q21",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "When approaching a junction and the traffic lights signal green to amber, you should",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q21.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop at the stop line unless you are so close that sudden or sharp braking might cause tAl an accident.",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q21_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "Speed up to clear the intersection.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Stop only if a red light camera is in use.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q22",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "The signal given by the Policeman in the picture means",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q22.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vehicles approaching from his left and right to stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Vehicles approaching from in front and behind him to stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Vehicles approaching from all directions to stop.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q23",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Which of these driver's arm signal mean he intends",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q23.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q23_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q24",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Which of these driver's arm signal indicates that he",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q24_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q25",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "If the car you are overtaking is drifting in its lane, you",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Use your horn to warn him.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Signal him with your hand.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Overtake it quickly.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q26",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "To drive in a way where other drivers will not find it you, you should",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q26.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive on the extreme right lane all the time.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Always drive at a speed that match the traffic flow.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive at the maximun speed limit of the road all the time.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q27",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Which car has the right of way?",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q27.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Car A.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Car M.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Either car A or M.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q28",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "In traffic hold-ups, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Try to get ahead of others by overtaking them on the right.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Try to get ahead of others by overtaking them on the left.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Stay in queue and follow the traffic flow.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q29",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "When you see a vehicle slowing down before a Zebra",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q29.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and be prepared to stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Sound the horn before passing the slow moving vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Maintain your speed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q30",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Road hogging",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Allows others to overtake safely.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Holds up the flow of traffic.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Reduces road accident.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q31",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "You want to reverse into a side road. You are not sure your vehicle is clear. What should you do?",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q31.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Carry on, assuming it is clear.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Look through the rear window only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Get out and check.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q32",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Before entering a round about, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Give way to traffic on your right.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Stop first before entering.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Accelerate to merge smoothly with traffic already in the roundabout.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q33",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Before moving off, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Use your mirrors and signal if necessary.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Use your mirrors, check your blind spot and signal.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Signal and move.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q34",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Drinking and driving may cause",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increase confidence.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Loss of proper control of the vehicle.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Greater awareness of danger.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q35",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Generally a small amount of alcohol can make you",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q35.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "False.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Not true, if you were an experience driver.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q36",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "How does the consumption of alcohol affect a person's",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It enables the driver to make better judgements.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "It enables the driver to have better vision of the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "It reduces the driver's reaction.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q37",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "In this scenario Car A should",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q37.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quickly overtake the lorry before the junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and let the lorry complete the turn.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Overtake the lorry on the left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q38",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Which car (X or Y) should exit at points C and D?",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q38.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Car x.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Car Y.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Both vehicles.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q39",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "‘Blind spots’ of a vehicle is an area which cannot be",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The rear view mirror.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Left and right wings mirrors.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Both A and B.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q40",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "The Two-second Rule is a simple check to ensure",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A safe distance for you to move off from a junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "A safe distance between your vehicle and the vehicle in front.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "A safe length of time to signal before your manoeuvre.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q41",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "When you are following another vehicle on a wet road,",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q41.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 seconds behind.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "More than 2 seconds behind.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Less than 2 seconds behind.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q42",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "If a fire engine behind you sounds the siren, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue at normal speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Move to the side, slow down or stop if necessary.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Increase your speed and move to the side.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q43",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "On a one way street, you hear the siren of an emergency you, you should",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q43.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Give way by moving to the left only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Give way by moving to the left or right.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Stop immediately.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q44",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "How should you deal with floods?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive through as fast as possible to avoid stopping.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive through slowly in 1st gear.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive through in the highest gear.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q45",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "To maintain good lane discipline, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Form up correctly into the intended lane before reaching the junction.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Drive between lanes so that you can switch lane easily.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Follow closely to the vehicle in front.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q46",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "In which situation should you switch on the high beam?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "When driving on a bumpy road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "When there are oncoming vehicles.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "When the road is poorly lighted and there is no traffic ahead.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q47",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "On a sharp bend at night, to avoid dazzling oncoming",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q47.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Switch off your lights.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Dip your headlights.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Swith on high beam.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q48",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "You may drive along the right-most lane when",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You are travelling at the speed limits.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The traffic is not heavy.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You are overtaking another vehicle.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q49",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "You are not allowed to drive into a bus lane on Monday",
+      "imageRef": "BTT/BTT Test 3/BTT_E_P3_Q49.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "7.30 am to 9.30 am.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "7.00 am to 9.30 am.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "7.15 am to 10.00 am.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p3_q50",
+      "topicSlug": "btt-practice-test-3",
+      "stem": "Fastening a seat belt can",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduce the chances of a collision.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Reduce the chances of being seriously injured or killed.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Control your body movement when you negotiate a sharp bend.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q01",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q01.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Split traffic - vehicles may pass on either side.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Two-way traffic - beware of traffic from right and left.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Turn either side - vehicles must turn right or left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q02",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When you see this sign,",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q02.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You must stop and give way to traffic on a major road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "You need not stop if there is no traffic on a major road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You need not stop if you are turning left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q03",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q03.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You may stop for a short while so long as you remain in the car.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "You cannot wait but you can stop to let down or pick up passengers.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You cannot stop your vehicle at all.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q04",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When you see this sign, you",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q04.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Must turn left as there are no other roads ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Cannot turn left but may go straight or turn right.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "May turn left on Sundays and Public holidays.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q05",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "On seeing this sign, you should",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q05.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive carefully as there is guard-rail along the road side.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive carefully and look out for level gate closing.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Slow down as there is an Army rocket launching range ahead.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q06",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q06.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and drive carefully in the hospital area.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive carefully and give way to the 'Red Cross' ambulance.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and apply the 'Give-way Rule’ at the cross-road ahead.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q07",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q07.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and give way to traffic from right and left.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and make a U-turn - road ends ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down as there is a Trailer parking area ahead.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q08",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q08.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Not slow down as you have the right of way.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down, beware of traffic from the right.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Not turn right as the road is closed to traffic.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q09",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q09.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Not slow down as you have the right of way.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and beware of traffic from the left.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Not turn left as the road is closed to traffic.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q10",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "This sign means that you are",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q10.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Approaching a Pedestrian Overhead Bridge - beware of jay-walkers.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Entering an Expressway - comply with the expressway rules.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Approaching an MRT station - beware of commuters in the vicinity.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q11",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When you see this traffic sign, you should",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q11.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down on seeing the sign.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Reduce speed after the sign.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Keep within the speed limit of the road.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q12",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "This red signal light before the tunnel means",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q12.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Possible obstruction ahead, be prepared to change lane.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The said lane is closed to traffic.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Light out of order. Proceed with caution.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q13",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When you see this sign, you",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q13.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Should slow down and be prepared to stop for pedestrians to cross the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Need not slow down if there is no pedestrian at the Crossing.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Should sound your horn to warn the pedestrians of your approach.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q14",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q14.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and drive carefully, beware of children crossing the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Drive at the normal speed as the jogging track is on the opposite side of the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Keep a lookout for a children playground ahead.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q15",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "What does a single yellow zig-zag line by the side of the road mean?",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q15.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No waiting except for the immediate picking up and letting down of passengers.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Allowed to wait as long as the driver remains in the car.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "No stopping at all times.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q16",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Are you allowed to alight passengers along the road with double yellow zig-zag lines?",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q16.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Yes.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "No, except Sundays and Public Holidays.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q17",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Which of these traffic lights mean 'Go' for straight and",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q17.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q17_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q17_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q17_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q18",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When approaching a traffic light signal that has turned should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Speed up.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Maintain your speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and stop.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q19",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When the amber traffic light is flashing continuously,",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and proceed with caution.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Stop and wait for it to change to green.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Drive through it quickly.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q20",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When the 'amber' traffic light signal is flashing, you",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Carry on driving.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and look out for other vehicles before proceeding.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Call the police.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q21",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "The signal of this policeman means vehicles approaching:",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q21.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "On his right and left to stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "From his front and behind to go.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "On his right and left to go.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q22",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "The signal of this policeman means vehicles approaching",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q22.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "On his right, front and behind to stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "On his left to stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "On his right to get ready to stop.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q23",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Which of these driver's arm signal mean he intends",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q23_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q24",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When a motorcyclist tries to overtake you on the left,",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increase your speed to race the rider.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Reduce your speed and assist the rider to overtake safely.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Ignore the rider and continue driving at your normal speed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q25",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When another vehicle is overtaking you, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Not speed up but assist him to overtake.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Change lane and keep to the right.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Increase your speed gradually.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q26",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Which car may proceed first?",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q26.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Car A.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Car B.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Carc.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q27",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Which car should give way?",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q27.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Car A.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Car B.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Whoever gets to the intersection first.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q28",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "A tyre needs to be changed when",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It is two years old.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The depth of its tread is less than 1.6 mm.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "It is completely bald.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q29",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "The minimum age requirement for applying for a Basic",
+      "options": [
+        {
+          "letter": "A",
+          "text": "16 years.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "17 years.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "18 years.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q30",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Unless otherwise stated, the maximum speed limit of is",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q30.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "50 km/n.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "60 km/h.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "80 km/h.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q31",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When driving in the rain, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive faster to get home.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Reduce your speed.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive at normal speed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q32",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "How does the car interior lights affect your driving?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It makes you more alert.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "It reduces your vis!",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "It helps you to see better.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q33",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "On a wet road, the braking distance will",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Not increase if the tyres are good.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Not increase if the brakes are efficient.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Increase despite good tyres.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q34",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "If you failed to have a proper control of your vehicle, for even though your blood alcohol content limit.",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q34.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Careless driving.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drink driving.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Reckless driving.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q35",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "If you consume alcohol, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Have a coffee then drive home.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Go home by public transport.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive home carefully.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q36",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "If you had too much alcohol",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Your ability to drive is impaired.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Your reactions are better.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Your vision is improved.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q37",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When passing the stationary bus at the bus-stop, you",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sound the horn to warn the bus driver of your presence.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Speed up to overtake the bus before it moves off.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and be ready to stop for pedestrian who may cross the road in front of the pve.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q38",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When a car is stopping in front of a zebra crossing,",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quickly pass the vehicle before any pedestrians come along.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Sound the horn to warn pedestrians.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and be ready to stop for pedestrians to cross the road.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q39",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Motorcyclists will often look over their right shoulder right. This is because",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q39.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "They need to listen for following traffic.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "They need to check for traffic in their blind area.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Looking around helps them balance as they turn.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q40",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "The 'Two-Second Rule’ of safe following distance applies travelling at",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q40.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow speed only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Fast speed only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Any speed.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q41",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "In order to avoid an accident with the vehicle in front normal conditions you should use the",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q41.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Two-second rule.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Four-second rule.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Two metre rule.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q42",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "What must you do when a police vehicle with its siren",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q42.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue to drive as normal.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and move to the side.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Speed up.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q43",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "If you are in doubt of the depth of flood water (whether vehicles), you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive through slowly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drive through as quickly as possible.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Take an alternative route.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q44",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "To drive through a flood, you should increase acceleration",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Change to a lower gear.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Change to a higher gear.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Apply half clutch.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q45",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Under what circumstances you may not follow the ‘keep",
+      "options": [
+        {
+          "letter": "A",
+          "text": "When travelling at the maximum speed limit of the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "When traffic is light.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "When your path is obstructed.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q46",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "The purpose of using dipped headlights whilst driving",
+      "options": [
+        {
+          "letter": "A",
+          "text": "To save the battery's electrical energy.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "To light up the road immediately in front of you.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "To avoid dazzling drivers of oncoming vehicles.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q47",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "When blinded by the headlights of an oncoming vehicle should",
+      "imageRef": "BTT/BTT Test 4/BTT_E_P4_Q47.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Close your eyes.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down or stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Pull down the sun visor.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q48",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Road hogging",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ensures a smoother flow of traffic.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Causes other vehicles to overtake dangerously on the left.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Causes other vehicles to overtake on the right.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q49",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "You can drive on the bus lane",
+      "options": [
+        {
+          "letter": "A",
+          "text": "When all other lanes are occupied.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Putside the restricted hours.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "When passing another vehicle on the left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p4_q50",
+      "topicSlug": "btt-practice-test-4",
+      "stem": "Seat belt must be worn at all times by",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The driver only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The passengers only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "The driver as well as the passengers.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q01",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q01.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You must stop for children to cross the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8) Children must not cross the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You can proceed as only children have to stop.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q02",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "This sign means",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q02.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You must give way to pedestrians only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Pedestrians must give way to traffic at the junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "You must give way to traffic on the major road.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q03",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "This sign means 'No Entry’ for vehicles",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q03.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Higher than 2.3 metres.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Longer than 2.3 metres.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Wider than 2.3 metres.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q04",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "What does this sign mean?",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q04.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bend to the right.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "No right turn.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Road on the right closed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q05",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q05.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop and give way to traffic from the right and left.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Not slow down as you have the right of way.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and beware of traffic from the left.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q06",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q06.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Not slow down as you have the right of way.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Slow down and beware of traffic from the right.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Slow down and give way to traffic from the right and left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q07",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "If you need to display the 'vehicle breakdown’, it should be placed",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q07.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Just behind the vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "At least 10 metres behind your vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "At least 20 metres behind your vehicle.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q08",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When you approached this warning sign, you should",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q08.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue at the same speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and be prepared to stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Increase speed to beat the lights.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q09",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "Which of these signs indicates a staggered junction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q09_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q09_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q09_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q10",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "What does this sign means?",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q10.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Parking lot for police vehicle only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Parking place for all vehicles.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Parking place for season holders only.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q11",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When you see this traffic sign, you should",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q11.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive on the road shoulder.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Overtake vehicles on the left.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Use the left lane of the road.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q12",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "What does this traffic sign mean?",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q12.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fire engines are prohibited in the tunnel.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Vehicle carrying dangerous goods are not allowed to enter.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Lane closed - vehicle on fire in the tunnel.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q13",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When you see this sign, you should",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q13.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Keep a lookout as there is a school for the blind ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and beware of elderly people crossing the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Stop the car and help the handicapped person to cross the road.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q14",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "Which of these signs mean ‘bicycle must travel along",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q14_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q14_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q14_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q15",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "The zig-zag lines on the road indicate that",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q15.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The road is not even.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The road is slippery.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "There is a zebra crossing ahead.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q16",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "The Parallel continuous yellow lines as shown in the diagram means",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q16.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "(4) No parking on that side of the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "No parking on the opposite side of the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "No overtaking allowed on this side of the road.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q17",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "Which of these traffic light signal means turning right",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a.",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q17_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q17_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q17_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q18",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When the traffic light signal turns ‘green’, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "For oncoming traffic before moving off.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) For oncoming traffic and traffic from the right and left before moving off.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "The rear view mirror before moving off.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q19",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When the traffic lights signal turns amber and you have stop line you should,",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop and reverse back to the stop line.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Continue to drive through the junction.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Stop immediately.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q20",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When the traffic lights signal turns amber, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accelerate and cross the junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and be ready to stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Proceed with caution as the traffic light signals are out of order.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q21",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "This policeman is giving signal to vehicles approaching",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q21.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "From front and behind to go.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) From the right may proceed.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "From the left may proceed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q22",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When you see a police officer giving this hand signal at a junction, you should",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q22.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tum left only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Turn right only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Stop at the stop line.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q23",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "Which of these rider's arm signal mean he intends to",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a)",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "a (8) §",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "co)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q24",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When being overtaken, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Speed up.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Maintain your speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q25",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When the motorcycle you are overtaking suddenly increases should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accelerate more to overtake it quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Slow down and abort overtaking it.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Sound your horn to warn the driver.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q26",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "Which car should give way to Car A?",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q26.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "CarCc.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) CarB.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "CarsB&C.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q27",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "Which car should give way?",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q27.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Car'A' should give way to Car'B'.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8) Car'B' should speed up to allow Car'‘A' to merge.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Car\"B' should stop to allow Car'A' to merge smoothly.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q28",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When driving pass pedestrians or cyclists, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive at normal speed, close to them.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and always give ample side clearance.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive quickly past them.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q29",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When following a bus that pulls up at a bus stop, you",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accelerate past the bus quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Slow down and watch carefully for pedestrians.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Sound the horn and overtake the bus.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q30",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When the ‘Red man’ signal is on and pedestrians are",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Horn the pedestrians to demand the right of way.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Stop and allow pedestrians to cross.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Proceed behind the pedestrians.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q31",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When you see children standing by the side of the road,",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Maintain your normal speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and be prepared to stop if necessary.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Speed pass them.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q32",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "In which of these situations should you avoid overtaking?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Approaching a dip in the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8) Ona 50 km/h road..",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "In a one-way street.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q33",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "What should you use the horn for?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "To signal your annoyance.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "To greet other road users.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "To warn others of danger.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q34",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "If you intend to drive after attending a function, you",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Avoid mixing your alcoholic drinks.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Avoid drinking alcohol.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drink coffee before drinking alcohol.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q35",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "The penalty for a repeat drink driving offender is",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fine, disqualification and a mandatory jail sentence.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Disqualification only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Fine and disqualification only.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q36",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "Drink driving can contribute to accidents because",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drivers' judgement is impaired.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8) Drivers take shorter time to react.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Drivers' vision is improved.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q37",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "In the situation shown, the long vehicle is about to turn left and the car is going straight. The car should",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q37.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and stop if necessary.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Maintain its speed and position.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Proceed quickly to pass the junction.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q38",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "Car A intends to pass Car B near a side road on the left, Car A should",
+      "imageRef": "BTT/BTT Test 5/BTT_E_P5_Q38.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive faster to pass the junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Pass Car B on the right side.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Pass Car B only after the junction.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q39",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "Before you make a U-turn on the road, you should check",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Looking at the rear view mirror.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Looking over your shoulder.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Looking at the side mirrors.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q40",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "The ‘two-second rule’ is used in normal driving situation",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Certain speed only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "All speed.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Fixed speed only.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q41",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "In order to avoid an accident with the vehicle in front normal condition, you should use the",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Two- second rule.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8) Four- second rule.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Two metres rule.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q42",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When being followed by a police vehicle with its siren",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accelerate quickly to get away from it.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Pull over safely, as soon as possible to let it pass.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Brake quickly and stop to let it pass.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q43",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When approaching a road that is flooded but passable should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Engage a higher gear to go through the flood.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Engage a lower gear to go through the flood.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Drive through as fast as possible.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q44",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When driving along a two-way street, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Always keep near the centre line of the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Not cross the centre line at bends.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Not overtake at all times.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q45",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When turning right at a one-way street, you should position",
+      "options": [
+        {
+          "letter": "A",
+          "text": "In the right hand lane.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8) Just left of the centre of the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "In any lane depending on the traffic conditions.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q46",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When driving at night, dip your headlights",
+      "options": [
+        {
+          "letter": "A",
+          "text": "To light up the road immediately in front you.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "So as not to dazzle drivers of oncoming vehicles.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "To prolong the life of the car battery.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q47",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When driving at night, you should use",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dipped headlight.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "High beam.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Side lights only.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q48",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "When should you use the right outer most lane of a",
+      "options": [
+        {
+          "letter": "A",
+          "text": "(4) When driving at the maximum speed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "When overtaking.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "When all other lanes are occupied.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q49",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "During bus lane prohibited hours, motorist is allowed when",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It is empty.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The other lanes are congested.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "The driver is trying to avoid a collision.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p5_q50",
+      "topicSlug": "btt-practice-test-5",
+      "stem": "A child is required to use a child restraint if the child",
+      "options": [
+        {
+          "letter": "A",
+          "text": "7 years old.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "9 years old.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "11 years old.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q01",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "What does this sign mean?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q01.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You must turn left ahead.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "You are approaching a junction with a one-way street to the left.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Hazard ahead. Keep more to the left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q02",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these signs is a Mandatory Sign?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q02_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q02_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q02_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q03",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "What does this sign mean?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q03.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cannot drive slower than 80 km/h.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Cannot drive beyond 80 km/h.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Maintain your speed at 80 km/h.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q04",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these signs prohibit you to turn left?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q04_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "Ly -",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q04_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q04_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q05",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these signs is a warning sign?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q05_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "A",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q05_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q05_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q06",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these signs means ‘lanes merging’?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "(Ay A",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q06_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q06_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q06_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q07",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these signs means slow down, there is a series",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q07.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q07_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q07_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "4",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q07_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q08",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these signs means ‘uneven road’ ahead?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q08_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "A",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q08_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q08_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q09",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "What does this sign means?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q09.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Parking place for buses only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "(8) Bus terminus ahead.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Bus stop.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q10",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When you approached this traffic sign, you should",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q10.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Speed up to merge with traffic on the expressway.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down as you are leaving the expressway.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Stop and make a U-turn as road is ending.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q11",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these signs mean 'Sharp deviation'?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "«Ke",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q11_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "() Rica i",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q11_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "oN",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q11_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q12",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these signs mean you are approaching a tunnel?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q12_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "A",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q12_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q12_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q13",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When you see this sign, you",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q13.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Should slow down and be prepared to stop for pedestrians to cross the road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Need not slow down if there is no pedestrian at the Crossing.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Should sound your horn to warn the pedestrians of your approach.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q14",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these signs means 'Designated pedestrian",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q14.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q14_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "A",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q14_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q14_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q15",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "What does this road marking in this diagram means?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q15.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Do not cross the lines.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "No stopping allowed.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Parking allowed on Sundays and Public holidays only.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q16",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "You are driving towards a zebra crossing. Pedestrians you should",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q16.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue on your way",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Be prepared to stop",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Wave to the people to wait",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q17",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these traffic lights means only vehicles turning",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q17.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q17_option_A.jpg"
+        },
+        {
+          "letter": "B",
+          "text": "See reference image.",
+          "isCorrect": false,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q17_option_B.jpg"
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": true,
+          "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q17_option_C.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q18",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When you approach a ‘green’ traffic light signal at a",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q18.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accelerate hard.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and be ready to stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Maintain your speed.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q19",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When you approach this traffic light junction, you should",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q19.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and be ready to stop when the light changes.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Speed up to pass the junction before the light changes.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Maintain a high speed so as not to disrupt the traffic flow.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q20",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "The signal given by the policeman in the picture means",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q20.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "All vehicles must stop.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Vehicles approaching policeman from in front and behind him must stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Vehicles approaching from his right and left to stop.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q21",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "This Police officer is signalling",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q21.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drivers from his left, front and rear to go.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Drivers from his left, front and rear to stop.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Drivers from his right, front and behind to stop.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q22",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When a driver signals in this manner, it means",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q22.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "He intends to make a U-turn.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "He intends to go around the round-about.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "He intends to move to the left or turn to the left.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q23",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these rider's arm signal mean he intends to right?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q23.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "See reference image.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "(8)",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "See reference image.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q24",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When you have moved to the right hand side of the another vehicle, you should",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Maintain your normal speed and overtake as usual.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Accelerate and overtake as quickly as possible.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Decelerate and change to a higher gear.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q25",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "While overtaking another vehicle, the vehicle suddenly should",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q25.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accelerate hard to overtake quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and move safely back to your lane.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Sound the horn continuously to warn the other driver.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q26",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which car should go first?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q26.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Car A.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Car B.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Carc.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q27",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which car(s) should give way to car B?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q27.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Car C only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Car A only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Neither Cars A or C to give way to Car B.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q28",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "You are driving pass a line of parked cars. You notice into the road ahead, you should",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q28.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue driving at the same speed and sound your horn.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and be prepared to stop for children.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Continue driving at the same speed and try to avoid the ball.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q29",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "You are turning left into a side road. Pedestrians are the junction. You should",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q29.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Wave them on.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Wait for them to cross.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Sound your horn.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q30",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "You need a longer distance to stop your vehicle when",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ona dry road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Ona wet road.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Ona hard and dry ground.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q31",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "You see two elderly pedestrians about to cross the",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q31.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Expect them to wait for you to pass.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Speed up to pass them quickly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Be careful, they may misjudge your speed.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q32",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When driving in heavy rain, you should turn on",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The hazard lights.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "The headlights and hazard lights.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "The headlights and tail lights.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q33",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "You must signal your intention at least",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 seconds in advance.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "3 seconds in advance.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "5 seconds in advance.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q34",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "What advice should you give to a driver who has a few party?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q34.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drive home carefully and slowly.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Go home by public transport.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Wait a short while and then drive home.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q35",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of the following sentences is TRUE?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Alcohol makes you a better driver.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Alcohol has no effect on the way you drive.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Alcohol slows down your reactions when driving.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q36",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of the following statement on alcohol is true?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You may decline a breath or blood test.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Alcohol will not be detected by the breath test after peppermints have been eaten.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Even a small amount of alcohol tends to increase the chance of an accident.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q37",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which of these can affect your reaction time?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Drugs.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Contact lenses.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Tinted windows.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q38",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "In this scenario Car A should",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q38.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quickly overtake the lorry before the junction.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Slow down and let the lorry complete the turn.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Overtake the lorry on the left.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q39",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "Which car (X or Y) should exit at points C and D?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q39.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Car x.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Car Y.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Both vehicles.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q40",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "It is important to check the ‘blind spot' before",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Changing lanes.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Changing gear.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slowing down.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q41",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "The 'Two second rule’ is used in normal driving situation",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Certain speed only.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "All speed.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Fixed speed only.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q42",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When you cannot confirm the direction of the approach vehicle, you should",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q42.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Maintain your speed and position.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Increase the speed of your vehicle.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Slow down your speed and move to the left lane.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q43",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "While driving and you hear the siren of an ambulance should",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q43.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop immediately to let the ambulance overtake or pass.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Keep left, slow down and stop if necessary.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Speed up in order not to obstruct the ambulance.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q44",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When driving in heavy rain and passing through water, test your",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q44.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Horn.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Brakes from time to time.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Signals.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q45",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "You are driving on a three-lane carriageway at 80 km/h ahead. Which lane should you use?",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q45.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Any lane.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Middle lane.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Left lane.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q46",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When facing oncoming traffic at night, which lights",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dipped headlights.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "High beam headlights.",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Spot lights.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q47",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "When the oncoming car refuses to dim its headlights,",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow down and look at the left side of the kerb.",
+          "isCorrect": true
+        },
+        {
+          "letter": "B",
+          "text": "Retaliate by turning on your high beam",
+          "isCorrect": false
+        },
+        {
+          "letter": "C",
+          "text": "Maintain your speed and the headlight status.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q48",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "You should dip your headlights when",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Driving in a dark area.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "Facing oncoming traffic.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Approaching a blind corner.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q49",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "You are permitted to use the outer most right lane on carriageway when",
+      "imageRef": "BTT/BTT Test 6/BTT_E_P6_Q49.jpg",
+      "options": [
+        {
+          "letter": "A",
+          "text": "You are travelling at the maximum legal speed limit of the road.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "You intend to turn right ahead.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "Emergency vehicles are not using it.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "slug": "btt_p6_q50",
+      "topicSlug": "btt-practice-test-6",
+      "stem": "On Saturday, all vehicles must avoid the bus lane between",
+      "options": [
+        {
+          "letter": "A",
+          "text": "11.00 am and 2.00 pm.",
+          "isCorrect": false
+        },
+        {
+          "letter": "B",
+          "text": "11.30 am and 2.00 pm.",
+          "isCorrect": true
+        },
+        {
+          "letter": "C",
+          "text": "11.30 am and 2.30 pm.",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

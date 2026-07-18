@@ -27,6 +27,8 @@ export function QuizSession({
   questions: QuizQuestion[];
   topicSlug: string;
 }) {
+  const isExam = topicSlug === "exam" || topicSlug === "btt-exam";
+
   // The quiz page prerenders the FULL topic question set (request-time
   // searchParams are unavailable at build under static export — RESEARCH.md
   // Pitfall 5). This client component reads `?length` itself and slices to
@@ -36,13 +38,13 @@ export function QuizSession({
   // never matches a real topic route's `?length` param).
   const searchParams = useSearchParams();
   const questions = useMemo(() => {
-    if (topicSlug === "exam") return allQuestions;
+    if (isExam) return allQuestions;
     const limit = resolveQuizLimit(
       searchParams.get("length") ?? undefined,
       allQuestions.length,
     );
     return allQuestions.slice(0, limit);
-  }, [allQuestions, searchParams, topicSlug]);
+  }, [allQuestions, isExam, searchParams]);
 
   const [idx, setIdx] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
@@ -82,8 +84,8 @@ export function QuizSession({
         const { score } = calculateScore(answers);
         try {
           const result = await saveQuizAttempt({
-            topicSlug: topicSlug === "exam" ? null : topicSlug,
-            type: topicSlug === "exam" ? "mock" : "quiz",
+            topicSlug: isExam ? null : topicSlug,
+            type: isExam ? "mock" : "quiz",
             totalQuestions: questions.length,
             score,
             answers: answers.map((a) => ({
@@ -142,7 +144,7 @@ export function QuizSession({
               isCorrect: a.isCorrect,
             })),
           )}
-          backLabel={topicSlug === "exam" ? "Back to Exam" : "Back to Quiz"}
+          backLabel={isExam ? "Back to Exam" : "Back to Quiz"}
           onBack={() => setShowReview(false)}
         />
       );
@@ -155,7 +157,7 @@ export function QuizSession({
         onTryAgain={restart}
         attemptId={attemptId}
         allCorrect={score === questions.length}
-        examMode={topicSlug === "exam"}
+        examMode={isExam}
         passThreshold={45}
         onReviewMistakes={() => setShowReview(true)}
       />

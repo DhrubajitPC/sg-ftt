@@ -20,6 +20,7 @@ import type {
   FlashcardSessionCard,
   QuizOption,
   QuizQuestion,
+  TheoryCourse,
   TopicWithCounts,
 } from "@/lib/content/types";
 
@@ -28,6 +29,7 @@ type SeedOption = {
   letter: string;
   text: string;
   isCorrect: boolean;
+  imageRef?: string;
 };
 
 type SeedQuestion = {
@@ -47,6 +49,7 @@ type SeedFlashcard = {
 
 type SeedTopic = {
   slug: string;
+  course?: TheoryCourse;
   name: string;
   description?: string;
 };
@@ -57,6 +60,8 @@ type SeedFile = {
   questions: SeedQuestion[];
 };
 
+import bttQuestionsSeed from "@/content/seed/btt-questions.json";
+import bttTopicsSeed from "@/content/seed/btt-topics.json";
 // Explicit static import list — required so bundlers can inline the JSON
 // at build time (dynamic fs reads are unavailable in a static export).
 import flashcardsSeed from "@/content/seed/flashcards.json";
@@ -75,6 +80,8 @@ import topicsSeed from "@/content/seed/topics.json";
 const SEED_FILES: SeedFile[] = [
   topicsSeed as SeedFile,
   flashcardsSeed as SeedFile,
+  bttTopicsSeed as SeedFile,
+  bttQuestionsSeed as SeedFile,
   questionsTest1Seed as SeedFile,
   questionsTest2Seed as SeedFile,
   questionsTest3Seed as SeedFile,
@@ -106,6 +113,7 @@ for (const file of SEED_FILES) {
 const ALL_TOPICS: TopicWithCounts[] = mergedTopics.map((t, index) => ({
   id: index,
   slug: t.slug,
+  course: t.course ?? "ftt",
   name: t.name,
   description: t.description ?? null,
   flashcardCount: mergedFlashcards.filter((f) => f.topicSlug === t.slug).length,
@@ -127,6 +135,7 @@ function toQuizQuestion(q: SeedQuestion, id: number): QuizQuestion {
     letter: o.letter,
     text: o.text,
     isCorrect: o.isCorrect,
+    imageRef: o.imageRef ?? null,
   }));
 
   return {
@@ -189,6 +198,21 @@ export function findFlashcardNoteBySlug(
 /** Map from question slug -> its topicSlug (for progress aggregation). */
 export function questionTopicSlug(slug: string): string | undefined {
   return sortedQuestions.find((q) => q.slug === slug)?.topicSlug;
+}
+
+/** Determine the course that owns a topic. */
+export function topicCourse(topicSlug: string): TheoryCourse | undefined {
+  return (
+    mergedTopics.find((topic) => topic.slug === topicSlug)?.course ??
+    (mergedTopics.some((topic) => topic.slug === topicSlug) ? "ftt" : undefined)
+  );
+}
+
+/** Return the question pool for one theory-test course. */
+export function questionsForCourse(course: TheoryCourse): SeedQuestion[] {
+  return sortedQuestions.filter(
+    (question) => topicCourse(question.topicSlug) === course,
+  );
 }
 
 // Internal — used by topics.ts/questions.ts/flashcards.ts/learn.ts/exam.ts to

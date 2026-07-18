@@ -5,8 +5,8 @@
  * merged question pool and takes up to 50 for the mock exam.
  */
 
-import { allQuestions } from "@/lib/content/_seed";
-import type { ExamQuestion } from "@/lib/content/types";
+import { allQuestions, questionsForCourse } from "@/lib/content/_seed";
+import type { ExamQuestion, TheoryCourse } from "@/lib/content/types";
 
 /** Fisher-Yates shuffle — does not mutate the input array. */
 function shuffle<T>(items: T[]): T[] {
@@ -19,6 +19,13 @@ function shuffle<T>(items: T[]): T[] {
 }
 
 /** Fetch a shuffled selection of up to 50 questions drawn from every topic. */
-export function getExamQuestions(): ExamQuestion[] {
-  return shuffle(allQuestions()).slice(0, 50);
+export function getExamQuestions(course: TheoryCourse = "ftt"): ExamQuestion[] {
+  const bySlug = new Map(
+    allQuestions().map((question) => [question.slug, question]),
+  );
+  return shuffle(
+    questionsForCourse(course)
+      .map((question) => bySlug.get(question.slug))
+      .filter((question): question is ExamQuestion => question !== undefined),
+  ).slice(0, 50);
 }

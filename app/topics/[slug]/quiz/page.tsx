@@ -35,7 +35,12 @@ export default async function QuizPage({
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: "Topics", href: "/topics" },
+          ...(topic.course === "btt"
+            ? [
+                { label: "Basic Theory Test", href: "/btt" },
+                { label: "Practice papers", href: "/btt/topics" },
+              ]
+            : [{ label: "Topics", href: "/topics" }]),
           { label: topic.name, href: `/topics/${slug}` },
           { label: "Quiz" },
         ]}

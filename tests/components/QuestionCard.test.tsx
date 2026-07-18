@@ -12,10 +12,28 @@ import {
 // ---------------------------------------------------------------------------
 
 const mockOptions: QuestionCardOption[] = [
-  { id: 1, letter: "A", text: "Stop and give way", isCorrect: false },
-  { id: 2, letter: "B", text: "Proceed with caution", isCorrect: true },
-  { id: 3, letter: "C", text: "Accelerate through", isCorrect: false },
-  { id: 4, letter: "D", text: "Reverse", isCorrect: false },
+  {
+    id: 1,
+    letter: "A",
+    text: "Stop and give way",
+    isCorrect: false,
+    imageRef: null,
+  },
+  {
+    id: 2,
+    letter: "B",
+    text: "Proceed with caution",
+    isCorrect: true,
+    imageRef: null,
+  },
+  {
+    id: 3,
+    letter: "C",
+    text: "Accelerate through",
+    isCorrect: false,
+    imageRef: null,
+  },
+  { id: 4, letter: "D", text: "Reverse", isCorrect: false, imageRef: null },
 ];
 
 const noop = vi.fn();

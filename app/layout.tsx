@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SG-FTT — Singapore Final Theory Test",
+  title: "SG Theory — Singapore Basic & Final Theory Tests",
   description:
-    "Prepare for the Singapore Final Theory Test with topic-wise learning and practice quizzes.",
+    "Prepare for Singapore's Basic and Final Theory Tests with focused practice questions and quizzes.",
 };
 
 export default function RootLayout({
@@ -36,7 +36,13 @@ export default function RootLayout({
               href="/"
               className="rounded-sm text-lg font-semibold text-zinc-950 transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
-              SG-FTT
+              SG Theory
+            </Link>
+            <Link
+              href="/progress"
+              className="ml-auto rounded-sm text-sm font-medium text-zinc-600 transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            >
+              Progress
             </Link>
           </nav>
         </header>

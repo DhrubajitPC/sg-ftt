@@ -26,7 +26,12 @@ export default async function TopicDetailPage({
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: "Topics", href: "/topics" },
+          ...(topic.course === "btt"
+            ? [
+                { label: "Basic Theory Test", href: "/btt" },
+                { label: "Practice papers", href: "/btt/topics" },
+              ]
+            : [{ label: "Topics", href: "/topics" }]),
           { label: topic.name },
         ]}
       />
@@ -42,11 +47,13 @@ export default async function TopicDetailPage({
       )}
 
       <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
-        <span className="inline-flex items-center gap-1.5 text-base text-zinc-700">
-          <BookOpen aria-hidden="true" className="h-4 w-4" />
-          {topic.flashcardCount}{" "}
-          {topic.flashcardCount === 1 ? "flashcard" : "flashcards"}
-        </span>
+        {topic.flashcardCount > 0 && (
+          <span className="inline-flex items-center gap-1.5 text-base text-zinc-700">
+            <BookOpen aria-hidden="true" className="h-4 w-4" />
+            {topic.flashcardCount}{" "}
+            {topic.flashcardCount === 1 ? "flashcard" : "flashcards"}
+          </span>
+        )}
         <span className="inline-flex items-center gap-1.5 text-base text-zinc-700">
           <HelpCircle aria-hidden="true" className="h-4 w-4" />
           {topic.questionCount}{" "}
@@ -54,7 +61,11 @@ export default async function TopicDetailPage({
         </span>
       </div>
 
-      <TopicActions slug={topic.slug} questionCount={topic.questionCount} />
+      <TopicActions
+        slug={topic.slug}
+        questionCount={topic.questionCount}
+        flashcardCount={topic.flashcardCount}
+      />
     </div>
   );
 }

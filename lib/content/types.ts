@@ -25,7 +25,12 @@ export type QuizOption = {
   letter: string;
   text: string;
   isCorrect: boolean;
+  /** A sign or diagram that is part of this answer choice. */
+  imageRef: string | null;
 };
+
+/** A Singapore theory-test course supported by the learning experience. */
+export type TheoryCourse = "ftt" | "btt";
 
 /**
  * A quiz question with its answer options.
@@ -54,6 +59,7 @@ export type ExamQuestion = QuizQuestion;
 export type TopicWithCounts = {
   id: number;
   slug: string;
+  course: TheoryCourse;
   name: string;
   description: string | null;
   flashcardCount: number;

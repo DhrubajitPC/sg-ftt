@@ -20,11 +20,13 @@ export default function TopicCard({ topic }: { topic: TopicWithCounts }) {
         <div className="mt-2" />
       )}
       <div className="flex gap-4 mt-4">
-        <span className="inline-flex items-center gap-1 text-sm text-zinc-500">
-          <BookOpen aria-hidden="true" className="h-3.5 w-3.5" />
-          {topic.flashcardCount}{" "}
-          {topic.flashcardCount === 1 ? "flashcard" : "flashcards"}
-        </span>
+        {topic.flashcardCount > 0 && (
+          <span className="inline-flex items-center gap-1 text-sm text-zinc-500">
+            <BookOpen aria-hidden="true" className="h-3.5 w-3.5" />
+            {topic.flashcardCount}{" "}
+            {topic.flashcardCount === 1 ? "flashcard" : "flashcards"}
+          </span>
+        )}
         <span className="inline-flex items-center gap-1 text-sm text-zinc-500">
           <HelpCircle aria-hidden="true" className="h-3.5 w-3.5" />
           {topic.questionCount}{" "}

@@ -25,5 +25,6 @@ export type {
   MistakeItem,
   QuizOption,
   QuizQuestion,
+  TheoryCourse,
   TopicWithCounts,
 } from "@/lib/content/types";

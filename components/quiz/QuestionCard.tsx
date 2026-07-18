@@ -24,6 +24,7 @@ export type QuestionCardOption = {
   letter: string;
   text: string;
   isCorrect: boolean;
+  imageRef: string | null;
 };
 
 export type QuestionCardProps = {
@@ -127,7 +128,16 @@ export function QuestionCard({
             >
               <span className={badgeClasses}>{option.letter}</span>
 
-              <span className={textClasses}>{option.text}</span>
+              <span className={textClasses}>
+                {option.imageRef && (
+                  <img
+                    src={questionImageSrc(option.imageRef)}
+                    alt={`Reference visual for option ${option.letter}`}
+                    className="mb-2 h-auto max-h-20 max-w-40 rounded border border-zinc-200 bg-white"
+                  />
+                )}
+                {option.text}
+              </span>
 
               {showsCorrectVerdict && (
                 <Check className="h-4 w-4 text-emerald-600 flex-shrink-0" />
